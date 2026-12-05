@@ -1,0 +1,142 @@
+# Locators for P2 (Glass ionomer vs resin sealants; PRR / conservative sealant restoration; 10m predicted) and P3 (Sealant vs fluoride varnish; re-apply or repair; 7m predicted). Keys prefixed p2_ and p3_.
+import os
+T = os.environ.get('MDS_TEXTBOOKS', '/home/user/mds-textbooks/')
+B = T + 'Operative_and_Dental_Materials_Textbooks/'
+_PG = B + 'Pickards_Guide_to_Minimally_Invasive_Operative_Dentistry.md'
+_ST = B + 'Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md'
+_SU = B + 'Summitts_Fundamentals_of_Operative_Dentistry.md'
+_MO = B + 'Preservation_and_Restoration_of_Tooth_Structure_Mount.md'
+_MP = B + 'Modern_Operative_Dentistry.md'
+_CR = B + 'Craigs_Restorative_Dental_Materials.md'
+_KI = B + 'Essentials_of_Dental_Caries_4th.md'
+def _src(pfx):
+    return {
+ # Pickard's Guide to MID, 10th ed (Banerjee and Watson, OUP 2015). Offset 11 confirmed at PDF 67 (56), 68 (57), 142 (131), 143 (132), 144 (133).
+ pfx+'pg': (_PG, 11, 'Banerjee and Watson, 2015'),
+ # Sturdevant's 2nd South Asia ed (Ritter, Boushell, Walter; Elsevier 2019). Offset 19 confirmed at PDF 85 (66), 86 (67), 87 (68), 516 (497), 517 (498).
+ pfx+'st': (_ST, 19, 'Ritter et al., 2019'),
+ # Summitt's 4th ed (Hilton, Ferracane, Broome eds; Quintessence 2013), Ch. Direct Posterior Esthetic Restorations (Hilton and Broome). No printed page numbers: offset None.
+ pfx+'su': (_SU, None, 'Hilton and Broome, 2013'),
+ # Mount et al 3rd ed (Wiley 2016) Ch.14 Caries in Young Children (Seow and Ngo). Offset 16 confirmed at PDF 245 (229), 246 (230), 247 (231), 249 (233).
+ pfx+'mo': (_MO, 16, 'Seow and Ngo, 2016'),
+ # Torres (ed) Modern Operative Dentistry (Springer 2020) Ch.16 (Borges, Torres, Schlueter). Offset 6 confirmed at PDF 650 (644), 651 (645), 653 (647), 655 (649), 656 (650).
+ pfx+'mp': (_MP, 6, 'Borges et al., 2020'),
+ # Craig's 14th ed (Sakaguchi, Ferracane, Powers eds; Elsevier 2019) Ch.8 Preventive and Intermediary Materials: the front-matter contributors list credits Ch.8 to Ferracane and Khajotia (chapter's first page names no author). Offset 11 confirmed at PDF 135 (124), 136 (125), 137 (126), 138 (127).
+ pfx+'cr': (_CR, 11, 'Ferracane and Khajotia, 2019'),
+ # Kidd and Fejerskov, Essentials of Dental Caries 4th ed (OUP 2016). Offset 13 confirmed at PDF 119 (106), 120 (107), 121 (108).
+ pfx+'ki': (_KI, 13, 'Kidd and Fejerskov, 2016'),
+}
+F_EXTRA = {}
+F_EXTRA.update(_src('p2_')); F_EXTRA.update(_src('p3_'))
+L = {
+ # ---------- P2 ----------
+ 'p2_ki_def': ('p2_ki', 'Fissure sealants cover the fissures with a flowable resin or highly viscous glass ionomer cement'),
+ 'p2_ki_equal': ('p2_ki', 'Clinical trials show both are equally effective.'),
+ 'p2_ki_moist': ('p2_ki', 'Exclusion of saliva is essential to the success of the resin material, but glass ionomer cements can tolerate some dampness.'),
+ 'p2_ki_gic': ('p2_ki', 'A glass ionomer material would be specifically selected if there is any anticipated difficulty with moisture control.'),
+ 'p2_ki_lost': ('p2_ki', 'sealants may be lost without the patient realizing this has happened, and the lesion will then progress again'),
+ 'p2_ki_bact': ('p2_ki', 'This is of no consequence because the sealed bacteria either die or become dormant with changed metabolism.'),
+ 'p2_cr_resin': ('p2_cr', 'The viscous Bis-GMA resin is mixed with a diluent, such as triethylene glycol dimethacrylate'),
+ 'p2_cr_gicc': ('p2_cr', 'The powder is an ion-leachable aluminosilicate glass, and the liquid is a water solution of polymers and copolymers of acrylic acid.'),
+ 'p2_cr_ret': ('p2_cr', 'significantly lower retention rates than resin sealants but greater fluoride deposition in the enamel surfaces'),
+ 'p2_cr_visc': ('p2_cr', 'Glass ionomers are generally viscous, and it is difficult to gain penetration to the depth of a fissure.'),
+ 'p2_cr_brit': ('p2_cr', 'They are also more brittle and less resistant to occlusal wear.'),
+ 'p2_pg_bond': ('p2_pg', 'GICs can be used to bond chemically to the 10% polyacrylic acid-conditioned enamel surface'),
+ 'p2_pg_sol': ('p2_pg', 'These materials are more soluble than the resin-based systems, but do leach fluoride ions'),
+ 'p2_pg_nodiff': ('p2_pg', 'no clinically significant advantage of one sealant type over another'),
+ 'p2_pg_long': ('p2_pg', 'the resin-based sealants show an increased longevity in clinical use'),
+ 'p2_pg_gicrec': ('p2_pg', 'GIC-based fissure sealants may still be recommended'),
+ 'p2_mo_adh': ('p2_mo', 'its ability to adhere chemically to both enamel and dentine'),
+ 'p2_mo_fl': ('p2_mo', 'glass-ionomer cements show caries-preventive effects'),
+ 'p2_mo_oper': ('p2_mo', 'GIC is the material of choice when sealing partially erupted teeth, with the operculum still present, because the material is more tolerant to moisture contamination.'),
+ 'p2_mo_sup': ('p2_mo', 'that glass-ionomer sealants give superior protection against caries compared to resin sealants'),
+ 'p2_mo_first': ('p2_mo', 'material of first choice for a fissure sealant should be resin-based'),
+ 'p2_mo_prot': ('p2_mo', 'Protect the immature glass-ionomer cement with a thin coat of unfilled resin to prevent surface drying and crazing'),
+ 'p2_mo_nolight': ('p2_mo', 'When light curing is not available, glass-ionomer cement sealant is a suitable alternative.'),
+ 'p2_mo_rep': ('p2_mo', 'Repair of glass-ionomer cements may be possible, at a later date'),
+ 'p2_mp_fl': ('p2_mp', 'fluoride release by the resin-based sealants is minimal and there is no advantage over the sealants without fluoride'),
+ 'p2_mp_giclim': ('p2_mp', 'GICs are generally used in terms of a temporary treatment, in particular in situations where sealants are indicated, but adequate isolation cannot be achieved'),
+ 'p2_mp_nocav': ('p2_mp', 'Resin-based material is recommended'),
+ 'p2_mp_nogic': ('p2_mp', 'glass ionomers should not be used as a tight sealing cannot be ensured'),
+ 'p2_mp_dent': ('p2_mp', 'Non-cavitated dentin caries lesion can be sealed and arrested.'),
+ 'p2_mp_periodic': ('p2_mp', 'In all cases of sealing carious lesions, a periodic evaluation is essential'),
+ 'p2_mp_leak': ('p2_mp', 'sealants placed over dentin lesions, even in combination with adhesive systems, present more micro-leakage and less retention than sealants in sound fissures'),
+ 'p2_mp_cav': ('p2_mp', 'In case of cavitation, however, an invasive treatment is not avoidable.'),
+ 'p2_mp_hist': ('p2_mp', 'Simonsen and Stallard wrote the first reports about minimally invasive or conservative preparations'),
+ 'p2_mp_ccr': ('p2_mp', 'Today this kind of procedure is called a “conservative composite restoration”'),
+ 'p2_mp_flow': ('p2_mp', 'a flowable composite can be used both for restoring the prepared cavity and for sealing the occlusal pit and fissures'),
+ 'p2_mp_s1': ('p2_mp', 'The preparation has to involve only the carious tissue'),
+ 'p2_mp_s2': ('p2_mp', 'for 15 s in dentin and for 30 s in enamel margins and the entire fissure system adjacent to the cavity'),
+ 'p2_mp_s3': ('p2_mp', 'If the depth of the preparation is more than 2 mm, the incremental technique has to be used'),
+ 'p2_mp_s4': ('p2_mp', 'As a final step of filling, the sealant is applied on the entire adjacent pit and fissure system'),
+ 'p2_su_def': ('p2_su', 'The PRR limits preparation to pits and fissures that are carious.'),
+ 'p2_su_why': ('p2_su', 'was developed to overcome problems associated with traditional “extension for prevention”'),
+ 'p2_su_narrow': ('p2_su', 'If the resultant preparation is restricted to a narrow and shallow opening of the fissure, a resin sealant (or flowable resin composite material) is placed.'),
+ 'p2_su_deeper': ('p2_su', 'If additional tooth structure is removed, a posterior resin composite is placed in that area'),
+ 'p2_su_ind': ('p2_su', 'A PRR is indicated when some areas of the fissure system of a tooth are associated with carious dentin and others are not.'),
+ 'p2_su_nobevel': ('p2_su', 'No bevels should be placed on the occlusal margins of the preparation.'),
+ 'p2_su_incr': ('p2_su', 'cured in increments no greater than 2 mm in thickness'),
+ 'p2_su_reetch': ('p2_su', 'The entire fissure system, including the resin composite and sealant, should be re-etched'),
+ 'p2_su_amal': ('p2_su', 'the average occlusal amalgam occupied 25% of the occlusal surface compared to just 5% for an average PRR'),
+ 'p2_su_loss': ('p2_su', 'will tend to be lost at a rate of 5% to 10% per year'),
+ 'p2_su_rmgi': ('p2_su', 'Clinical studies of RMGI sealants show good caries prevention but very poor mechanical retention compared with resin sealants.'),
+ 'p2_pg_micro': ('p2_pg', 'the FS is retained micro-mechanically to the enamel'),
+ 'p2_pg_prr': ('p2_pg', 'This is placed after the minimally invasive excavation of occlusal caries, up to or just beyond the enamel–dentine junction.'),
+ 'p2_pg_prr2': ('p2_pg', 'The PRR restores the cavity with a suitable adhesive restorative material (resin composite or GIC)'),
+ 'p2_pg_prr3': ('p2_pg', 'followed by an overlying preventive resin-based fissure sealant'),
+ 'p2_pg_ther': ('p2_pg', 'after the incipient lesions present have been debrided thoroughly, perhaps remineralized, but not excavated physically'),
+ 'p2_pg_arrest': ('p2_pg', 'will cause the early lesion to become inactive/arrest'),
+ 'p2_pg_tind': ('p2_pg', 'Same as for FS, but evidence of enamel demineralization (mICDAS 1, 2)'),
+ 'p2_pg_tex': ('p2_pg', 'Enamel fissure lesion excavated with 330 TC bur, air turbine'),
+ 'p2_pg_tetch': ('p2_pg', 'Resin composite: 37% orthophosphoric acid-etch enamel fissures (20 s), wash and dry (10 s)'),
+ 'p2_pg_tgic': ('p2_pg', 'wash and dry (10 s) GIC: 10% polyacrylic acid conditioning of enamel fissures (15 s)'),
+ 'p2_pg_tcure': ('p2_pg', 'Composite: resin flowed into widened fissure, light cure (470 nm) for 20 s'),
+ 'p2_pg_tfin': ('p2_pg', 'The occlusion is checked using articulating paper and finished using polishing points and cups'),
+ 'p2_st_ind': ('p2_st', 'Sealants should be used primarily for the prevention of caries rather than for the treatment of existing caries lesions.'),
+ 'p2_st_sites1': ('p2_st', 'Caries-free pits and fissures'),
+ 'p2_st_sites2': ('p2_st', 'Incipient lesions in enamel not extending to the DEJ'),
+ 'p2_st_cav': ('p2_st', 'a preventive resin restoration (Chapter 19) or conservative composite restoration of the active cavitated lesion is recommended'),
+ 'p2_st_prr': ('p2_st', 'conservative restoration when restoring minimally carious pits and fissures on a previously unrestored tooth'),
+ 'p2_st_term': ('p2_st', 'This kind of restoration is now also termed as conservative composite restoration.'),
+ 'p2_st_s1': ('p2_st', 'a conservative preparation of the suspicious area is performed with a small bur or diamond to determine the extent of the suspected fault'),
+ 'p2_st_s2': ('p2_st', 'etched with 35%–40% phosphoric acid for 15–30 s'),
+ 'p2_st_s3': ('p2_st', 'The etched surfaces then are treated with an adhesive and restored with a flowable composite'),
+ 'p2_st_s4': ('p2_st', 'The adjacent etched pits and fissures, if judged to be at risk, can be sealed using a pit-and-fissure sealant or the same flowable composite'),
+ 'p2_st_carious': ('p2_st', 'the preparation depth is extended until all of the soft carious dentin is removed'),
+ # ---------- P3 ----------
+ 'p3_cr_uptake': ('p3_cr', 'Pits and fissures on the occlusal surfaces of posterior teeth, however, are more resistant to fluoride uptake because of the irregular morphology of the occlusal surface.'),
+ 'p3_st_less': ('p3_st', 'Although fluoride treatments are most effective in preventing smooth-surface caries, they are less effective in preventing pit-and-fissure caries.'),
+ 'p3_st_block': ('p3_st', 'The sealant blocks bacterial accumulation occurring in otherwise non self-cleansing locations'),
+ 'p3_su_35': ('p3_su', 'sealed fissures have demonstrated a 35% reduction in fissure caries lesions during a'),
+ 'p3_su_43': ('p3_su', 'and a 55% reduction over 7'),
+ 'p3_su_fail': ('p3_su', 'sealants tend to fail at a rate of 5% to 10% per year'),
+ 'p3_su_equal': ('p3_su', 'in many cases equaling the caries rate of unsealed'),
+ 'p3_su_key': ('p3_su', 'The key to resin sealant success in preventing caries lesions is total retention of the sealant.'),
+ 'p3_su_recall': ('p3_su', 'Annual recall of patients and repair of partially or totally lost sealants improves effectiveness.'),
+ 'p3_pg_vt': ('p3_pg', 'by a third, and that in the permanent dentition by nearly half'),
+ 'p3_pg_rep': ('p3_pg', 'Professional application must be repeated at 3-monthly'),
+ 'p3_pg_tox': ('p3_pg', 'the varnish is potentially toxic to a small child if swallowed'),
+ 'p3_pg_site': ('p3_pg', 'it takes only seconds to apply varnish to fissures, over contact points, cervical margins buccally and lingually, and exposed root surfaces'),
+ 'p3_st_res': ('p3_st', 'The high concentration of surface fluoride also may provide a reservoir for fluoride'),
+ 'p3_st_iso': ('p3_st', 'The tooth is isolated with a rubber dam'),
+ 'p3_st_vmoist': ('p3_st', 'Because the fluoride varnish sets when contacting moisture, thorough isolation of the area is not required.'),
+ 'p3_st_vcol': ('p3_st', 'The main disadvantage of fluoride varnish is that a temporary change in tooth colour may occur.'),
+ 'p3_st_vhigh': ('p3_st', 'For high-risk patients of caries, fluoride varnish should be applied every 3 months.'),
+ 'p3_st_vmod': ('p3_st', 'For moderate-risk patients, application every 6 months is indicated.'),
+ 'p3_mp_v': ('p3_mp', 'The effect of varnishes is given with 20–75% caries reduction'),
+ 'p3_mp_comb': ('p3_mp', 'Fissure sealing should always be accompanied by other preventive measures, i.e., nutrition recommendations, oral hygiene education, and fluoride application.'),
+ 'p3_mp_repair': ('p3_mp', 'it should be repaired or replaced if necessary, in particular when the patient still presents high caries risk or when the sealant was applied on teeth with enamel demineralization'),
+ 'p3_mp_partial': ('p3_mp', 'the areas below the partially retained material will hardly come into contact with saliva and fluorides'),
+ 'p3_mp_reetch': ('p3_mp', 'If contamination was the case, the acid etching procedure including rinsing and drying has to be repeated before applying additional material.'),
+ 'p3_pg_chip': ('p3_pg', 'When FS chip or wear away they will need refurbishing, repair, or replacement'),
+ 'p3_pg_trap': ('p3_pg', 'it would represent a plaque trap that would be difficult for the patient to clean, and it would need to be at least repaired'),
+ 'p3_pg_grey': ('p3_pg', 'In the LR6 the FS appears intact, but there is a grey shadow evident.'),
+ 'p3_pg_norepl': ('p3_pg', 'the GIC FS was not replaced when it finally failed'),
+ 'p3_cr_retreat': ('p3_cr', 'Defects can be covered at this time by repeating the entire application procedure, including the acid etch, and applying fresh sealant only to those areas with insufficient coverage.'),
+ 'p3_cr_study': ('p3_cr', 'In a continuing study with retreatment of all defective sealant surfaces at 6-month recalls, the teeth were maintained caries free for a 5-year period.'),
+ 'p3_cr_18': ('p3_cr', 'The retreatment rate was highest (18%) at 6 months'),
+ 'p3_ki_lost': ('p3_ki', 'sealants may be lost without the patient realizing this has happened, and the lesion will then progress again'),
+ 'p3_st_fail': ('p3_st', 'The sealant failed, and caries progressed slowly during the next 5 years'),
+ 'p3_mo_rep': ('p3_mo', 'Repair of glass-ionomer cements may be possible, at a later date'),
+ 'p3_mo_rev': ('p3_mo', 'After placement, sealants should be reviewed regularly for integrity of the seal.'),
+}

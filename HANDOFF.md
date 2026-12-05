@@ -2,6 +2,8 @@
 
 > **PUBLISHING MOVED (2026-11-04):** all answers from Niranjan, Medhinir and Roseline are now published to the private Answer Bank site https://mds-answer-bank.pages.dev (repo `endoking5792/mds-answer-bank`, `scripts/add_answers.py`, steps in WORKFLOW.md Rule 7 and the site repo's `PUBLISHING.md`). The claude.ai Answer Bank artifact is full and frozen at Version 65; do not publish to it.
 
+## Status (2026-12-05, pit_fissure_sealants topic): REVIEWED AND PUBLISHED (Medhinir). 4 canonical answers (Q01 10m + P1-P3 predicted) in `pit_fissure_sealants/canonical/`; 302 locators, missing 0; published to the Answer Bank site (Conservative Dentistry, manifest 728 -> 732, 0 lost). §24B nanotechnology/nanomaterials (2 x 50m) not drafted. See `pit_fissure_sealants/HANDOFF_pit_fissure_sealants.md`.
+
 ## Status (2026-11-22, conservative_miscellaneous topic): REVIEWED AND PUBLISHED (Medhinir). 19 canonical answers (Q01-Q16 + P1-P3) in `conservative_miscellaneous/canonical/`; 1320 locators, missing 0; published to the Answer Bank site (Conservative Dentistry, manifest 709 -> 728, 0 lost). Not drafted: matrices/proximal contacts (§13), pulp capping/VPT (§14), foundations, resin-bonded prosthesis, restorative multidisciplinary. See `conservative_miscellaneous/HANDOFF_conservative_miscellaneous.md`.
 
 ## Status (2026-11-17, endodontic_miscellaneous topic): REVIEWED AND PUBLISHED (Medhinir). 14 canonical answers (Q01-Q11 + P1-P3) in `endodontic_miscellaneous/canonical/`; 807 locators, missing 0; published to the Answer Bank site (Endodontics). Not drafted: pulp capping/vital pulp therapy (own topic, unclaimed) and geriatric endodontics (§30). See `endodontic_miscellaneous/HANDOFF_endodontic_miscellaneous.md`.
