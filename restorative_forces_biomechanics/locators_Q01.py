@@ -42,6 +42,7 @@ L = {
  'q01_c4_pl': ('q01_c4', 'defined as the highest stress at which the stress-strain curve is a straight line'),
  'q01_c4_e': ('q01_c4', 'The elastic modulus represents the stiffness of a material within the elastic range.'),
  'q01_c4_nu': ('q01_c4', 'amalgam, and dental composite, exhibit a Poisson'),
+ 'q01_c4_nu2': ('q01_c4', 'ratio of about 0.3. Brittle substances such as hard gold alloys'),
  'q01_c4_loc': ('q01_c4', 'it is important to consider the location in the arch, opposing dentition, and force-generating capacity of the patient'),
  'q01_c4_fea': ('q01_c4', 'Stress distribution in a finite element model of a molar with a 100-N occlusal load'),
  'q01_c4_brit': ('q01_c4', 'In general, metals tend to be ductile, whereas ceramics tend to be brittle.'),
@@ -111,7 +112,7 @@ L = {
  # ---- Phillips
  'q01_phi_brit': ('q01_phi', 'Because most dental materials are quite brittle, they are highly susceptible to crack initiation in the presence of surface flaws'),
  'q01_phi_wei': ('q01_phi', 'A low Weibull modulus reflects a high variation in measured strength values'),
- 'q01_phi_m': ('q01_phi', 'Most ceramics exhibit m values in the range of 5 to 15'),
+ 'q01_phi_m': ('q01_phi', 'Most ceramics exhibit m values in the range of 5 to 15, and metals, which are ductile, have m values above 20.'),
  'q01_phi_sc': ('q01_phi', 'Surface defects, such as porosity, grinding roughness, and machining damage'),
  'q01_phi_sc3': ('q01_phi', 'a sharp internal angle at the pulpal-axial line angle of a tooth preparation for an amalgam or composite restoration'),
  'q01_phi_sc5': ('q01_phi', 'A Hertzian load (or point contact)'),
@@ -158,7 +159,7 @@ L = {
  'q01_sum_noreinf': ('q01_sum', 'bonded posterior restorations cannot be relied upon to provide long-term reinforcement of tooth structure'),
  'q01_sum_round': ('q01_sum', 'decreases stress concentration associated with sharp line angles'),
  'q01_sum_shrink': ('q01_sum', 'Polymerization shrinkage can also cause cuspal flexure'),
- 'q01_sum_dentin': ('q01_sum', 'Dentin has a tensile strength of 40 MPa'),
+ 'q01_sum_dentin': ('q01_sum', 'Dentin has a tensile strength of 40 MPa (6,000 psi) and a compressive strength of 266 MPa'),
  # ---- Modern Operative Dentistry
  'q01_mod_elong': ('q01_mod', 'the cusp elongation phenomenon occurs'),
  'q01_mod_wedge': ('q01_mod', 'the forces are partially transmitted to the surrounding walls, pushing them and producing cuspal deflection'),
@@ -183,4 +184,10 @@ L = {
  'q01_c5_ms': ('q01_c5', 'Bond strength values are about 20 MPa and the incidence of mixed and cohesive failures is 50%'),
  'q01_c5_tab': ('q01_c5', 'Enamel 384 Dentin 297 Amalgam 189'),
  'q01_c5_tens': ('q01_c5', 'Fatigue tests can be done in tensile, compressive, shear, bending, and torsional modes of testing.'),
+ 'q01_c11_beam': ('q01_c11', 'Below the loading point and above the support points, the beam is in compression'),
+ 'q01_c4_utm': ('q01_c4', 'The load is measured with a force transducer and the deformation is measured with an extensometer clamped over a specified length of the specimen.'),
+ 'q01_vn_comp': ('q01_vn', 'For brittle materials in particular, the tensile test is difficult to carry out, and the results usually show a high degree of scatter.'),
+ 'q01_sum_frc': ('q01_sum', 'In vitro data tend to support the view that FRC posts have a protective effect on the root compared with metallic posts, but clinical evidence is limited.'),
+ 'q01_rc6_flex': ('q01_rc6', 'presented high stresses in the cervical region due to their'),
+ 'q01_c11_more': ('q01_c11', 'Much more research is needed in this area before the numerical values can be accepted without question.'),
 }
