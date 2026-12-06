@@ -9,17 +9,17 @@
 
 ## Retrieval record
 
-- **Sources consulted:** Fan, Stevenson, Berry, Cast Gold Restorations (Ch.20) in Summitt's 4th ed (2013); Sturdevant's 2nd South Asia ed (2019) Ch.11 (primary resistance/retention, PDF 292-293) and Ch.23 (PDF 653-654 splitting forces, skirts/collars/Table 23.3); Sikri, Indirect Restorations 2nd ed (Ch.4, resistance and retention form, PDF 159-168); Garg and Garg 2011 Ch.7 and Ch.12; Craig 14e (forces PDF 41; cementation PDF 284); Singh 2020 Ch.11 (inlay wedging, PDF 243). Also read, not cited: Marzouk Ch.18 (two-column OCR interleaved, not quotable), Phillips 12e Ch.14 (cement retention, year not printed in extract), Powers and Wataha (biting forces 580 N molar), Textbook of Conservative and Restorative Dentistry (binary-flagged).
-- **Existing evidence reused:** none (Amalgam Q08 forces-on-Class-II answer was not reused).
-- **New retrieval performed:** grep across all operative and materials books for displacing/wedging/splitting/tipping/secondary retention/ferrule.
-- **Live literature search:** no (journals not opened).
-- **Limitations:** Sturdevant and Craig 14e chapter bylines not resolved: cited by book authors/editors (verify against printed book). Summitt and Sikri carry no printed page numbers (PDF page cited). Sikri year is the 'First eBook Edition: 2017' line. Garg and Garg: authors Nisha Garg and Amit Garg, 'First Edition: 2011'. Craig OCR: Sikri quote 'Air abrasion ... 50 pm alumina' is OCR for 50 micrometre; not quoted in the answer.
+- **Sources consulted:** Fan, Stevenson, Berry, Cast Gold Restorations, Summitt's 4th ed (2013; PDF 1030-1036 and 1049-1058: retention/resistance, taper, onlay depth cuts, shoulder); Sturdevant's 2nd South Asia ed (2019) Ch.11 (Boushell and Walter; PDF 292-293) and Ch.23 (J.R. Sturdevant; PDF 654-655, 672-674: splitting forces, grooves, taper per wall, skirts, collars, Table 23.3); Sikri, Indirect Restorations 2nd ed Ch.4 (PDF 159-167) and Ch.5 (PDF 187-199) and Ch.13 (PDF 677-684); Garg and Garg 2011 Ch.7; Craig 14e Ch.4 (PDF 40-41) and Ch.13 (PDF 284); Phillips 12e Ch.4 (PDF 83); Marzouk Ch.17 (PDF 313-318); Advanced Operative Dentistry Ch.8 (PDF 114-115) and Ch.12 (PDF 154-155); McCabe and Walls 9e Ch.28 (taper sentence, read, not cited).
+- **Existing evidence reused:** none (Amalgam Q08 not reused).
+- **Retrieval after second reader (U2):** greps of Marzouk, Mount, Phillips, McCabe, Craig 11e, Goldstein, Advanced Operative Dentistry for taper, retention form, resistance form, bite force; see audit/AUDIT_u2.md.
+- **Live literature search:** no.
+- **Limitations:** chapter bylines from the contributors lists: Sturdevant Ch.11 Boushell and Walter, Ch.23 John R. Sturdevant alone; Craig 14e Ch.4 Pfeifer and Sakaguchi, Ch.13 Braga and Mitra (no byline printed on the chapter pages in the extract; verify against the printed books). Phillips title and copyright pages are blank in the extract (edition 12 from the cover; year and imprint not printed, cited n.d.). Marzouk year not printed (n.d.); two-column OCR so only contiguous phrases are used. Summitt and Sikri carry no printed page numbers (PDF page cited). Sikri year is the 'First eBook Edition: 2017' line.
 
 ## Source locator ledger
 
-<!--LOC: q02_su_rr, q02_sk_stab, q02_cr_dir, q02_st_post, u2_ph_mol, u2_ph_pre, u2_ph_inc, q02_cr_force, q02_cr_pre, q02_sk_para, q02_sk_mag, q02_sk_lat, q02_sk_wide, q02_su_contact, q02_st_split, q02_ga_wedge, q02_sk_cem, q02_sk_comp, q02_su_third, q02_su_stiff, q02_su_double, q02_st_prr, q02_st_geom, q02_sk_taper, q02_st_div, q02_st23_div, q02_st23_short, q02_su_345, q02_su_610, u2_mz_taper, u2_mz_10, q02_ga_cast, u2_ao_taper, u2_ao_toc, q02_su_taper2, q02_su_taper, q02_su_len, q02_sk_full, u2_mz_one, q02_st_dove, u2_mz_box, u2_mz_rev, q02_su_box, q02_st_groove, q02_ga_sec, q02_st_round, q02_st_horiz, q02_st_half, q02_st_two3, q02_sk_gold, q02_su_cuts, q02_ga_thick, q02_sk_bevel, q02_su_shoulder, q02_st_metal, q02_sk_torque, q02_sk_equil, u2_ao_46, q02_st_2deg, q02_sk_arc, q02_st23_skwall, q02_st23_skmax, q02_st23_coll, q02_st23_coll2, q02_su_study, q02_sk_path, q02_sk_refab, q02_sk_reprep, q02_cr_lute, q02_sk_order, u2_mz_aux, q02_su_unk, q02_su_prior, q02_sk_film, q02_su_cement-->
+<!--LOC: q02_su_rr, q02_sk_stab, q02_cr_dir, q02_st_post, u2_ph_mol, u2_ph_pre, u2_ph_inc, q02_cr_force, q02_cr_pre, q02_sk_para, q02_sk_lat, q02_sk_wide, q02_su_contact, q02_st_split, q02_ga_wedge, q02_sk_cem, q02_sk_comp, q02_su_third, q02_su_stiff, q02_su_double, q02_st_prr, q02_st_geom, q02_sk_taper, q02_st_div, q02_st23_div, q02_st23_short, q02_su_345, q02_su_610, u2_mz_taper, u2_mz_10, q02_ga_cast, u2_ao_taper, u2_ao_toc, q02_su_taper2, q02_su_taper, q02_su_len, q02_sk_full, u2_mz_one, q02_st_dove, u2_mz_box, u2_mz_rev, q02_su_box, q02_st_groove, q02_st_round, q02_st_horiz, q02_st_half, q02_st_two3, q02_sk_gold, q02_su_cuts, q02_ga_thick, q02_sk_bevel, q02_su_shoulder, q02_st_metal, q02_sk_torque, q02_sk_equil, u2_ao_46, q02_st_2deg, q02_sk_arc, q02_st23_skwall, q02_st23_skmax, q02_st23_coll, q02_st23_coll2, q02_su_study, q02_sk_path, q02_sk_refab, q02_sk_reprep, q02_cr_lute, q02_sk_order, u2_mz_aux, q02_su_unk-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 75, missing 0; quotes not found 0; answer body 998 words (calibration 850-1000 for 25m); cited surnames not in references: none; body numbers without a locator: ['25'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 70, missing 0; quotes not found 0; answer body 999 words (calibration 850-1000 for 25m); cited surnames not in references: none; body numbers without a locator: ['25'].<!--/CHECK-->
 
 The table below is generated by `python3 build_audit.py audit/<this file>`; do not edit it by hand.
 
@@ -36,95 +36,93 @@ The table below is generated by `python3 build_audit.py audit/<this file>`; do n
 | 8 | Pfeifer and Sakaguchi, 2019 | Craigs_Restorative_Dental_Materials.md | PDF p.41 (printed p.30) | "Forces on the first and second molars vary from 400 to 800 N" | Verified |
 | 9 | Pfeifer and Sakaguchi, 2019 | Craigs_Restorative_Dental_Materials.md | PDF p.41 (printed p.30) | "The average force on the premolars, canines, and incisors is about 300, 200, and 150 N, respectively" | Verified |
 | 10 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.159 | "mastication and para-functional activity cause substantial horizontal or oblique forces" | Verified |
-| 11 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.159 | "The magnitude of the dislodging forces depends on the stickiness of food, working and lateral movement of the jaws and surface area of the restoration being pulled" | Verified |
-| 12 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.159 | "Lateral forces tend to displace the restoration by causing rotation around gingival margin" | Verified |
-| 13 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.162 | "wide occlusal table of restoration, crowns on tipped teeth, retainers for cantilever bridge" | Verified |
-| 14 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1050 | "The adjacent proximal contact will not provide long-term retention and resistance because teeth move as a result of periodontal ligament compression under normal occlusal loads" | Verified |
-| 15 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.654 (printed p.635) | "Small inlays may produce a wedging effect on facial or lingual tooth structure and increase the potential for splitting the tooth. Onlays do not have this disadvantage" | Verified |
-| 16 | Garg and Garg, 2011 | Textbook_of_Preclinical_Conservative_Dentistry.md | PDF p.141 (printed p.134) | "the rocking motion of restoration results in wedging force which may result in failure of restoration" | Verified |
-| 17 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.162 | "a retentive failure occurs due to cohesive failure in the cement layer" | Verified |
-| 18 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.162 | "The geometric configuration of tooth structure must place the cement in compression to provide the necessary resistance" | Verified |
-| 19 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1034 | "When an inlay preparation exceeds one-third of the intercuspal (buccal cusp tip to lingual cusp tip) width, an onlay or another extracoronal restoration should be considered" | Verified |
-| 20 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1034 | "restoration has proven to decrease tooth stiffness by 50%" | Verified |
-| 21 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1034 | "They virtually double the resistance to fracture when compared with an intact tooth" | Verified |
-| 22 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.293 (printed p.274) | "Primary retention form is the shape or form of the preparation that prevents displacement or removal of the restoration by tipping or lifting forces" | Verified |
-| 23 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.293 (printed p.274) | "the geometry of tooth preparation is the most important retentive factor for cast restorations" | Verified |
-| 24 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.161 | "A range of 2–6° taper is used since it provides adequate retention and convenience of seating of the casting" | Verified |
-| 25 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.293 (printed p.274) | "appropriate small angle of divergence (2–5 degrees per wall) from the line of draw" | Verified |
-| 26 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.655 (printed p.636) | "may range from 2 to 5 degrees per wall from the line of draw" | Verified |
-| 27 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.655 (printed p.636) | "a maximum of 2 degree occlusal divergence is desirable to increase retention potential" | Verified |
-| 28 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1050 | "degree divergence of the facial and lingual walls (total divergence of 6 to 10" | Verified |
-| 29 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1050 | "total divergence of 6 to 10 degrees" | Verified |
-| 30 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.313 (printed p.314) | "This taper should be on an average of 2-5° from the path of" | Verified |
-| 31 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.313 (printed p.314) | "although it should not exceed 10°" | Verified |
-| 32 | Garg and Garg, 2011 | Textbook_of_Preclinical_Conservative_Dentistry.md | PDF p.142 (printed p.135) | "Close parallelism of the opposing walls with slight occlusal divergence of two to five degrees" | Verified |
-| 33 | Radford and Stevenson, 2011 | Advanced_Operative_Dentistry.md | PDF p.114 (printed p.110) | "The ideal taper has been stated to be in the range" | Verified |
-| 34 | Radford and Stevenson, 2011 | Advanced_Operative_Dentistry.md | PDF p.115 (printed p.111) | "the more realistic range of" | Verified |
-| 35 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "most teeth are prepared with a taper in excess of 12 degrees with clinical success" | Verified |
-| 36 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "a total convergence up to 16 degrees still provides adequate retention" | Verified |
-| 37 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "At a constant taper, retention increases with increasing preparation length, surface area, and preparation diameter" | Verified |
-| 38 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.161 | "The retention of a complete crown is double than that of partial coverage crowns" | Verified |
-| 39 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.313 (printed p.314) | "The preparation will have a single insertion path" | Verified |
-| 40 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.293 (printed p.274) | "an occlusal dovetail may aid in preventing the tipping of the restoration by occlusal forces" | Verified |
-| 41 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.318 (printed p.319) | "It can impart four to twelve times the retention of an external" | Verified |
-| 42 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.318 (printed p.319) | "the restoration and preventing proximal displacement. It always" | Verified |
-| 43 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "The addition of proximal boxes or pins improves both retention and resistance, whereas proximal grooves and slots/potholes mostly enhance resistance form" | Verified |
-| 44 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.672 (printed p.653) | "shallow (0.3-mm deep) retention grooves may be cut in the facioaxial and the linguoaxial line angles" | Verified |
-| 45 | Garg and Garg, 2011 | Textbook_of_Preclinical_Conservative_Dentistry.md | PDF p.142 (printed p.135) | "Use of secondary retention in the form of coves, skirts and dentin slot" | Verified |
-| 46 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "are slightly rounded so as to limit stress concentration in these areas" | Verified |
-| 47 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "help the restoration resist occlusal forces and limit the likelihood of tooth fracture from wedging effects" | Verified |
-| 48 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "Cusp reduction should be considered when the outline form has extended half the distance from a primary groove to a cusp tip" | Verified |
-| 49 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "strongly recommended when the outline form has extended two-thirds the distance" | Verified |
-| 50 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.165 | "Gold alloys—1.5 mm (functional cusp) and 1.0 mm (non-functional cusp)" | Verified |
-| 51 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1057 | "Depth cuts of 1.5 to 2.0 mm are made for the centric (vertical holding) cusp(s), and cuts of 1.0 to 1.5 mm are made for the noncentric cusp(s)" | Verified |
-| 52 | Garg and Garg, 2011 | Textbook_of_Preclinical_Conservative_Dentistry.md | PDF p.141 (printed p.134) | "cast metal requires thickness of 1.0 mm" | Verified |
-| 53 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.166 | "Functional cusp bevel is a bevel on the lingual inclines of the maxillary palatal cusps and the buccal inclines of the mandibular buccal cusps" | Verified |
-| 54 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1058 | "A shoulder is prepared on the external surface of the centric cusp to provide a band of metal (ferrule) to protect the tooth" | Verified |
-| 55 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.672 (printed p.653) | "The desirable metal angle at the margins of onlays is 40 degrees except at the gingivally directed margins, where the metal angle should be 30 degrees" | Verified |
-| 56 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.681 | "Such torque movements are mainly due to premature contacts in lateral excursion" | Verified |
-| 57 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.681 | "The torque is minimized or even eliminated by equilibration of the occlusion and by re-contouring the occlusal table" | Verified |
-| 58 | Radford and Stevenson, 2011 | Advanced_Operative_Dentistry.md | PDF p.115 (printed p.111) | "only 46% of molar preparations have adequate resistance form compared to 96% of" | Verified |
-| 59 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.672 (printed p.653) | "Minimal amount of taper (2 degrees per wall) on the vertical walls of the preparation" | Verified |
-| 60 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.161 | "these features shorten the arc of rotation and hence increase the resistance area" | Verified |
-| 61 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.673 (printed p.654) | "the retention form normally provided by this wall can be developed with a skirt extension of the facial margin" | Verified |
-| 62 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.673 (printed p.654) | "skirts are not placed on the mesiofacial margin of maxillary premolars and first molars" | Verified |
-| 63 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.673 (printed p.654) | "to provide for a collar about 2–3 mm high occlusogingivally" | Verified |
-| 64 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.673 (printed p.654) | "prepare a 0.8-mm deep shoulder" | Verified |
-| 65 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1036 | "from 20 to 8 degrees" | Verified |
-| 66 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.679 | "The torque can be minimized by modifying the preparation so as to have single path of insertion" | Verified |
-| 67 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.681 | "In case of deformity, cause may be any" | Verified |
-| 68 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.681 | "the restoration is to be removed, caries treated and the tooth is to be prepared again" | Verified |
-| 69 | Braga and Mitra, 2019 | Craigs_Restorative_Dental_Materials.md | PDF p.284 (printed p.273) | "Retention may be achieved by friction (or micromechanical interlocking) or by an adhesive joint consisting of the prepared tooth, the cement, and the restoration" | Verified |
-| 70 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.164 | "Adhesive resin > Glass ionomer cement > Zinc phosphate cement > Polycarboxylate > Zinc oxide eugenol" | Verified |
-| 71 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.317 (printed p.318) | "means since none of them can substitute for frictional retention" | Verified |
-| 72 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1037 | "the long-term effectiveness of bonded castings is not yet known" | Verified |
-| 73 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "the retention of a casting prior to cementation is not an indication of its retention postcementation" | Verified |
-| 74 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.164 | "The effect of film thickness of luting agents on retention form is not confirmed" | Verified |
-| 75 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1037 | "Cement thickness should be kept at the minimum level compatible with seating of the restoration" | Verified |
+| 11 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.159 | "Lateral forces tend to displace the restoration by causing rotation around gingival margin" | Verified |
+| 12 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.162 | "wide occlusal table of restoration, crowns on tipped teeth, retainers for cantilever bridge" | Verified |
+| 13 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1050 | "The adjacent proximal contact will not provide long-term retention and resistance because teeth move as a result of periodontal ligament compression under normal occlusal loads" | Verified |
+| 14 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.654 (printed p.635) | "Small inlays may produce a wedging effect on facial or lingual tooth structure and increase the potential for splitting the tooth. Onlays do not have this disadvantage" | Verified |
+| 15 | Garg and Garg, 2011 | Textbook_of_Preclinical_Conservative_Dentistry.md | PDF p.141 (printed p.134) | "the rocking motion of restoration results in wedging force which may result in failure of restoration" | Verified |
+| 16 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.162 | "a retentive failure occurs due to cohesive failure in the cement layer" | Verified |
+| 17 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.162 | "The geometric configuration of tooth structure must place the cement in compression to provide the necessary resistance" | Verified |
+| 18 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1034 | "When an inlay preparation exceeds one-third of the intercuspal (buccal cusp tip to lingual cusp tip) width, an onlay or another extracoronal restoration should be considered" | Verified |
+| 19 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1034 | "restoration has proven to decrease tooth stiffness by 50%" | Verified |
+| 20 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1034 | "They virtually double the resistance to fracture when compared with an intact tooth" | Verified |
+| 21 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.293 (printed p.274) | "Primary retention form is the shape or form of the preparation that prevents displacement or removal of the restoration by tipping or lifting forces" | Verified |
+| 22 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.293 (printed p.274) | "the geometry of tooth preparation is the most important retentive factor for cast restorations" | Verified |
+| 23 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.161 | "A range of 2–6° taper is used since it provides adequate retention and convenience of seating of the casting" | Verified |
+| 24 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.293 (printed p.274) | "appropriate small angle of divergence (2–5 degrees per wall) from the line of draw" | Verified |
+| 25 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.655 (printed p.636) | "may range from 2 to 5 degrees per wall from the line of draw" | Verified |
+| 26 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.655 (printed p.636) | "a maximum of 2 degree occlusal divergence is desirable to increase retention potential" | Verified |
+| 27 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1050 | "degree divergence of the facial and lingual walls (total divergence of 6 to 10" | Verified |
+| 28 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1050 | "total divergence of 6 to 10 degrees" | Verified |
+| 29 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.313 (printed p.314) | "This taper should be on an average of 2-5° from the path of" | Verified |
+| 30 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.313 (printed p.314) | "although it should not exceed 10°" | Verified |
+| 31 | Garg and Garg, 2011 | Textbook_of_Preclinical_Conservative_Dentistry.md | PDF p.142 (printed p.135) | "Close parallelism of the opposing walls with slight occlusal divergence of two to five degrees" | Verified |
+| 32 | Radford and Stevenson, 2011 | Advanced_Operative_Dentistry.md | PDF p.114 (printed p.110) | "The ideal taper has been stated to be in the range" | Verified |
+| 33 | Radford and Stevenson, 2011 | Advanced_Operative_Dentistry.md | PDF p.115 (printed p.111) | "the more realistic range of" | Verified |
+| 34 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "most teeth are prepared with a taper in excess of 12 degrees with clinical success" | Verified |
+| 35 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "a total convergence up to 16 degrees still provides adequate retention" | Verified |
+| 36 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "At a constant taper, retention increases with increasing preparation length, surface area, and preparation diameter" | Verified |
+| 37 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.161 | "The retention of a complete crown is double than that of partial coverage crowns" | Verified |
+| 38 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.313 (printed p.314) | "The preparation will have a single insertion path" | Verified |
+| 39 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.293 (printed p.274) | "an occlusal dovetail may aid in preventing the tipping of the restoration by occlusal forces" | Verified |
+| 40 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.318 (printed p.319) | "It can impart four to twelve times the retention of an external" | Verified |
+| 41 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.318 (printed p.319) | "the restoration and preventing proximal displacement. It always" | Verified |
+| 42 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1035 | "The addition of proximal boxes or pins improves both retention and resistance, whereas proximal grooves and slots/potholes mostly enhance resistance form" | Verified |
+| 43 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.672 (printed p.653) | "shallow (0.3-mm deep) retention grooves may be cut in the facioaxial and the linguoaxial line angles" | Verified |
+| 44 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "are slightly rounded so as to limit stress concentration in these areas" | Verified |
+| 45 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "help the restoration resist occlusal forces and limit the likelihood of tooth fracture from wedging effects" | Verified |
+| 46 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "Cusp reduction should be considered when the outline form has extended half the distance from a primary groove to a cusp tip" | Verified |
+| 47 | Boushell and Walter, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "strongly recommended when the outline form has extended two-thirds the distance" | Verified |
+| 48 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.165 | "Gold alloys—1.5 mm (functional cusp) and 1.0 mm (non-functional cusp)" | Verified |
+| 49 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1057 | "Depth cuts of 1.5 to 2.0 mm are made for the centric (vertical holding) cusp(s), and cuts of 1.0 to 1.5 mm are made for the noncentric cusp(s)" | Verified |
+| 50 | Garg and Garg, 2011 | Textbook_of_Preclinical_Conservative_Dentistry.md | PDF p.141 (printed p.134) | "cast metal requires thickness of 1.0 mm" | Verified |
+| 51 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.166 | "Functional cusp bevel is a bevel on the lingual inclines of the maxillary palatal cusps and the buccal inclines of the mandibular buccal cusps" | Verified |
+| 52 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1058 | "A shoulder is prepared on the external surface of the centric cusp to provide a band of metal (ferrule) to protect the tooth" | Verified |
+| 53 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.672 (printed p.653) | "The desirable metal angle at the margins of onlays is 40 degrees except at the gingivally directed margins, where the metal angle should be 30 degrees" | Verified |
+| 54 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.681 | "Such torque movements are mainly due to premature contacts in lateral excursion" | Verified |
+| 55 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.681 | "The torque is minimized or even eliminated by equilibration of the occlusion and by re-contouring the occlusal table" | Verified |
+| 56 | Radford and Stevenson, 2011 | Advanced_Operative_Dentistry.md | PDF p.115 (printed p.111) | "only 46% of molar preparations have adequate resistance form compared to 96% of" | Verified |
+| 57 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.672 (printed p.653) | "Minimal amount of taper (2 degrees per wall) on the vertical walls of the preparation" | Verified |
+| 58 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.161 | "these features shorten the arc of rotation and hence increase the resistance area" | Verified |
+| 59 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.673 (printed p.654) | "the retention form normally provided by this wall can be developed with a skirt extension of the facial margin" | Verified |
+| 60 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.673 (printed p.654) | "skirts are not placed on the mesiofacial margin of maxillary premolars and first molars" | Verified |
+| 61 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.673 (printed p.654) | "to provide for a collar about 2–3 mm high occlusogingivally" | Verified |
+| 62 | Sturdevant, 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.673 (printed p.654) | "prepare a 0.8-mm deep shoulder" | Verified |
+| 63 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1036 | "from 20 to 8 degrees" | Verified |
+| 64 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.679 | "The torque can be minimized by modifying the preparation so as to have single path of insertion" | Verified |
+| 65 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.681 | "In case of deformity, cause may be any" | Verified |
+| 66 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.681 | "the restoration is to be removed, caries treated and the tooth is to be prepared again" | Verified |
+| 67 | Braga and Mitra, 2019 | Craigs_Restorative_Dental_Materials.md | PDF p.284 (printed p.273) | "Retention may be achieved by friction (or micromechanical interlocking) or by an adhesive joint consisting of the prepared tooth, the cement, and the restoration" | Verified |
+| 68 | Sikri, 2017 | Indirect_Restorations_Sikri.md | PDF p.164 | "Adhesive resin > Glass ionomer cement > Zinc phosphate cement > Polycarboxylate > Zinc oxide eugenol" | Verified |
+| 69 | Marzouk et al, n.d. | Operative_Dentistry_Marzouk.md | PDF p.317 (printed p.318) | "means since none of them can substitute for frictional retention" | Verified |
+| 70 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1037 | "the long-term effectiveness of bonded castings is not yet known" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
 
-- **Interpretation / synthesis:** the sentence that the taper differences are probably per-wall versus total angle is labelled reasoning in the answer. The 'Counter-measure' column of the force table and the closing summary are the drafter's synthesis of the cited passages.
-- **Conflicting sources (taper):** Sturdevant 2-5 degrees per wall (Ch.11) and 2 degrees per wall for extra retention in short onlay preparations (Ch.23 Table 23.3); Garg 2-5 degrees; Sikri 2-6 degrees convergence; Summitt 3-5 degrees per wall (6-10 total) for inlays, textbook 6-12 total, most clinical preparations over 12, up to 16 still adequate. Shown side by side without ranking.
-- **Conflicting sources (thickness):** Sikri gold occlusal reduction 1.5 mm functional / 1.0 mm non-functional vs Summitt onlay depth cuts 1.5-2.0 / 1.0-1.5 mm; Garg gives 1.0 mm minimum cast metal (not used in the answer; different convention). Different measures (metal thickness vs reduction depth): shown side by side.
-- **Numerical claims:** 400-800 N molars and 300/200/150 N (Craig 14e PDF 41); 50% stiffness reduction, one-third intercuspal width, 20 to 8 degrees (Summitt PDF 1034-1036); 0.3 mm grooves, 40/30 degree metal angles (Sturdevant PDF 672-673, Ch.23).
+- **Interpretation / synthesis (reasoning in the answer):** that Craig's premolar-to-incisor figures are averages and Phillips' maxima so the table rows are not directly comparable; that the taper differences are partly per wall versus total angle. The 'Counter-measure' column of the force table, the remedial table headings and the conclusion are synthesis of cited passages.
+- **Conflict (taper), shown side by side:** Sturdevant Ch.11 and Ch.23 2-5 degrees per wall (2 degrees if walls unusually short; Table 23.3 'minimal 2 degrees per wall'; Fig 23.1C 'conventional 4 degree divergence'); Summitt 3-5 per wall (6-10 total), textbook 6-12 combined, most teeth over 12, up to 16 adequate, rapid loss 5 to 10 per wall; Marzouk average 2-5 from the path, not above 10; Garg 2-5 (not stated per wall); Sikri Ch.4 2-6 convergence, Ch.5 2-3 occlusal divergence for the inlay bur; Advanced Operative Dentistry ideal taper 2-5 per wall (TOC 4-10), realistic TOC 10-20; McCabe and Walls 10 total (5 each side) for crowns (not in the answer, crown-specific).
+- **Conflict (force magnitude):** Craig 14e (and 11e) 400-800 N molars, average about 300/200/150 N; 11e also quotes an early study (665/450/220 N molars/bicuspids/incisors). Phillips 12e: maximum 400-890 N molars, 222-445 premolars, 133-334 canines, 89-111 incisors; mean maximum sustainable 756 N (not used). Statement attributed to the right book: Craig 14e Ch.4, Phillips Ch.4.
+- **Conflict (metal thickness):** Sikri gold occlusal reduction 1.5/1.0 mm and Fan depth cuts 1.5-2.0/1.0-1.5 mm are tooth reduction (space for metal); Garg 1.0 mm is metal thickness without cusp distinction; Sturdevant Ch.11 gives 1.5-2 mm (amalgam), 2 mm (glass-ceramic) and none for cast metal.
+- **Conflict (cement weight):** Marzouk: cements auxiliary, none substitutes for frictional retention; Fan: bonding greatly improves resistance, long-term effectiveness unknown, cement film minimal (cut); Sikri: effect of film thickness on retention not confirmed (cut).; Advanced Operative Dentistry Ch.12: gold gains most retention from cavity shape.
+- **Numerical claims:** see ledger; 46%/96% (Advanced Operative Dentistry Ch.8) refers to crown preparations.
 - **Marks:** printed marks 25 (Nov 2001, PI 01-07; same wording Sep 1991). Absorbs 'forces acting on Class II cast restoration' 10m/7m and 'Biomechanics in cast restorations' 10m.
 - **Literature evidence:** none opened.
 
 ## Coverage and overlap
 
 - **Question wording / marks:** "Analyse the forces acting on cast restorations and methods adapted to ensure the retention and stability of the same." 25m.
-- **Related questions:** Dental Materials / Amalgam Q08 (forces on Class II restorations, amalgam and cast gold), Pin-Retained Q04, Cavity Preparation Principles Q05 (resistance and retention form): not reused; this answer stands alone. P1 (failure of cast restorations) shares sources.
-- **Content absorbed or deliberately omitted:** cement-type properties beyond the retention order; finite element detail (P2); casting technique faults.
-- **Cut for length:** Garg 1.0 mm cast-metal thickness; Sturdevant 'horizontal floors' second principle detail; Singh tipping/lifting definition (q02_si_tip) and Summitt on-off taper theory (q02_su_onoff) are in the locator file but not cited. Restore if range allows.
-- **Essential omissions / open points:** Marzouk Ch.18 not quoted (OCR two-column); Textbook of Conservative and Restorative Dentistry not read.
+- **Related questions:** Dental Materials / Amalgam Q08, Pin-Retained Q04, Cavity Preparation Principles Q05: not reused; the answer stands alone. P1 shares sources.
+- **Heading sequence (U2):** Introduction, Forces (magnitude, types), Methods to ensure retention (primary, secondary), Methods to ensure stability (resistance form), Remedial measures when stability is deficient, Role of luting cement, Conclusion. Answers 'forces' then 'retention and stability'.
+- **Cut for length (restore if range allows):** Sikri 2-3 degrees Ch.5 inlay taper; McCabe 10 total for crowns; Garg coves/skirts/dentin slot list; tangent-line analysis with Lewis, Zuckerman, Weed methods; surface roughness/reactive alloy items; torque as separate stability item (now in remedial table); Fan rotational-radius sentence; Sturdevant slot dimensions; Singh tipping/lifting definition and Summitt on-off theory (locators remain, not cited).
+- **Essential omissions / open points:** Textbook of Conservative and Restorative Dentistry not read; Mount has nothing on cast-restoration forces (direct restorations only).
 
 ## Revision history
 
 | Date | Answer version / commit | Change | Audit action |
 |---|---|---|---|
 | 2026-12-06 | v1 | First draft | locators built, build_audit run |
+| 2026-12-06 | v2 (U2) | Added remedial-measures section, Marzouk/Phillips/Advanced Operative Dentistry; citations re-pointed to chapter authors; Sikri cement-film claim removed; taper table corrected (Garg not per wall; Fan 3-5 per wall) | audit/AUDIT_u2.md |
 
 ## Final audit checklist
 

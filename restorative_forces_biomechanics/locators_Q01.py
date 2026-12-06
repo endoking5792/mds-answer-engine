@@ -8,23 +8,27 @@ F_EXTRA = {
  'q01_c4': (O+'Craigs_Restorative_Dental_Materials.md', 11, 'Pfeifer and Sakaguchi, 2019'),
  'q01_c5': (O+'Craigs_Restorative_Dental_Materials.md', 11, 'Braga, Pfeifer and Sakaguchi, 2019'),
  # Craig and Powers (eds), Restorative Dental Materials 11e (Mosby, copyright 2002). Ch.4 Mechanical Properties; chapter author not printed on the chapter pages read: editors cited. Offset 10 confirmed at PDF 79 (69), 99 (89), 121 (111), 122 (112).
- 'q01_c11': (O+'Restorative_Dental_Materials_Craig_Michigan_11th.md', 10, 'Craig and Powers, 2002'),
+ 'q01_c11': (O+'Restorative_Dental_Materials_Craig_Michigan_11th.md', 10, 'Kohn, 2002'),
  # Phillips' Science of Dental Materials 12e (Anusavice, Shen, Rawls eds). Chapter authors not read from the file: editors cited. Ch.4 offset 16 confirmed at PDF 78 (62), 82 (66), 84 (68); Ch.18 offset 16 confirmed at PDF 452 (436), 466 (450).
- 'q01_phi': (O+'Phillips_Science_of_Dental_Materials.md', 16, 'Anusavice, Shen and Rawls, 2013'),
+ 'q01_phi': (O+'Phillips_Science_of_Dental_Materials.md', 16, 'Anusavice, 12th ed.'),
  # McCabe and Walls, Applied Dental Materials 9e (Blackwell, 2008). Offset 9 confirmed at PDF 15 (6), 16 (7), 19 (10).
  'q01_mcw': (O+'Applied_Dental_Materials_McCabe_Walls_9th.md', 9, 'McCabe and Walls, 2008'),
  # van Noort and Barbour, Introduction to Dental Materials 4e (Elsevier 2013). Offset 15 confirmed at PDF 49/50 region (printed 34/35).
- 'q01_vn': (O+'Introduction_to_Dental_Materials_4th.md', 15, 'van Noort and Barbour, 2013'),
+ 'q01_vn': (O+'Introduction_to_Dental_Materials_4th.md', 15, 'van Noort, 2013'),
  # Bhat, Nandish and Jayaprakash, Science of Dental Materials with Clinical Applications 3e (CBS, third eBook edition 2019). Offset 33 confirmed at PDF 57 (24), 62 (29), 63 (30).
  'q01_bha': (O+'Science_of_Dental_Materials.md', 33, 'Bhat, Nandish and Jayaprakash, 2019'),
  # Summitt's Fundamentals of Operative Dentistry 4e (Hilton, Ferracane, Broome eds; Quintessence 2013). No printed page numbers: PDF page only.
- 'q01_sum': (O+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Hilton, Ferracane and Broome, 2013'),
+ 'q01_sum': (O+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Hilton and Broome, 2013'),
+ # Summitt 4e chapter bylines from its Contents page: Biologic Considerations (Fruits, Khajotia, Nicholson); Esthetic Inlays and Onlays (Fasbinder, Neiva, Robbins); Restoration of Endodontically Treated Teeth (Broome, Robbins); Direct Posterior Esthetic Restorations (Hilton, Broome).
+ 'q01_sumb': (O+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Fruits, Khajotia and Nicholson, 2013'),
+ 'q01_sumi': (O+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Fasbinder, Neiva and Robbins, 2013'),
+ 'q01_sume': (O+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Broome and Robbins, 2013'),
  # Torres (ed), Modern Operative Dentistry (Springer 2020) Ch.6 Torres and Schwendicke. Offset 12 confirmed at PDF 209 (197), 210 (198).
  'q01_mod': (O+'Modern_Operative_Dentistry.md', 12, 'Torres and Schwendicke, 2020'),
  # Marzouk, Simonton and Gross, Operative Dentistry: Modern Theory and Practice (year not printed in extract). Offset 3 confirmed at PDF 141 (138) and neighbours.
- 'q01_mar': (O+'Operative_Dentistry_Marzouk.md', 3, 'Marzouk, Simonton and Gross'),
+ 'q01_mar': (O+'Operative_Dentistry_Marzouk.md', 3, 'Marzouk, Simonton and Gross, n.d.'),
  # Mount, Hume, Ngo and Wolff (eds), Preservation and Restoration of Tooth Structure 3e (Wiley 2016). Offset not confirmed: PDF page only.
- 'q01_mou': (O+'Preservation_and_Restoration_of_Tooth_Structure_Mount.md', None, 'Mount, Hume, Ngo and Wolff, 2016'),
+ 'q01_mou': (O+'Preservation_and_Restoration_of_Tooth_Structure_Mount.md', None, 'Kaidonis et al., 2016'),
  # Perdigao (ed), Restoration of Root Canal-Treated Teeth (Springer 2016). Ch.2 Soares, Versluis, Tantbirojn, Kim and Verissimo: offset 11 confirmed at PDF 41 (30), 43 (32), 44 (33). Ch.5 Soares et al.: offset 10 confirmed at PDF 100 (90), 101 (91), 102 (92).
  'q01_rc2': (RCT, 11, 'Soares et al., 2016a'),
  'q01_rc5': (RCT, 10, 'Soares et al., 2016b'),
@@ -145,21 +149,21 @@ L = {
  'q01_bha_cav': ('q01_bha', 'the cavity designed, should have a large volume and no thin sections (ledges) on the occlusal surface'),
  'q01_bha_ft': ('q01_bha', 'The fracture toughness depends on the size of the cracks inside, or notches and flaws on the surface.'),
  # ---- Summitt
- 'q01_sum_fea': ('q01_sum', 'Finite element analysis (FEA) is a mathematic modeling technique that can be used to calculate stress distribution in structures made from materials with differing moduli and strengths.'),
- 'q01_sum_assume': ('q01_sum', 'FEA techniques assume that the materials are homogenous and linearly elastic and that all interfaces are perfectly bonded'),
- 'q01_sum_equiv': ('q01_sum', 'When applied to endodontically treated teeth, the results have been equivocal.'),
- 'q01_sum_vitro': ('q01_sum', 'Predicting clinical performance with in vitro testing is difficult because of the complexity of the system being studied.'),
- 'q01_sum_one': ('q01_sum', 'Most laboratory studies test only one aspect of restoration behavior.'),
- 'q01_sum_thread': ('q01_sum', 'In a photoelastic study, stress concentration was noted at each thread of the screw post.'),
- 'q01_sum_mod': ('q01_sum', 'preparations increase the strain or deflection of facial cusps threefold compared with that of intact control teeth, and coronal stiffness decreases more than 60%'),
- 'q01_sum_flex': ('q01_sum', 'Elastic deformation of the crown and cuspal flexure are factors that can contribute to noncarious cervical lesions'),
- 'q01_sum_endo': ('q01_sum', 'A posterior tooth with an endodontic access preparation retains only a third of the fracture resistance of an intact tooth.'),
+ 'q01_sum_fea': ('q01_sume', 'Finite element analysis (FEA) is a mathematic modeling technique that can be used to calculate stress distribution in structures made from materials with differing moduli and strengths.'),
+ 'q01_sum_assume': ('q01_sume', 'FEA techniques assume that the materials are homogenous and linearly elastic and that all interfaces are perfectly bonded'),
+ 'q01_sum_equiv': ('q01_sume', 'When applied to endodontically treated teeth, the results have been equivocal.'),
+ 'q01_sum_vitro': ('q01_sume', 'Predicting clinical performance with in vitro testing is difficult because of the complexity of the system being studied.'),
+ 'q01_sum_one': ('q01_sume', 'Most laboratory studies test only one aspect of restoration behavior.'),
+ 'q01_sum_thread': ('q01_sume', 'In a photoelastic study, stress concentration was noted at each thread of the screw post.'),
+ 'q01_sum_mod': ('q01_sumb', 'preparations increase the strain or deflection of facial cusps threefold compared with that of intact control teeth, and coronal stiffness decreases more than 60%'),
+ 'q01_sum_flex': ('q01_sumb', 'Elastic deformation of the crown and cuspal flexure are factors that can contribute to noncarious cervical lesions'),
+ 'q01_sum_endo': ('q01_sumb', 'A posterior tooth with an endodontic access preparation retains only a third of the fracture resistance of an intact tooth.'),
  'q01_sum_bonded': ('q01_sum', 'less cuspal flexure occurs with bonded resin composite restorations under subcatastrophic occlusal loads'),
  'q01_sum_notall': ('q01_sum', 'not all studies have found that teeth with bonded restorations have an increased resistance to fracture'),
  'q01_sum_noreinf': ('q01_sum', 'bonded posterior restorations cannot be relied upon to provide long-term reinforcement of tooth structure'),
  'q01_sum_round': ('q01_sum', 'decreases stress concentration associated with sharp line angles'),
- 'q01_sum_shrink': ('q01_sum', 'Polymerization shrinkage can also cause cuspal flexure'),
- 'q01_sum_dentin': ('q01_sum', 'Dentin has a tensile strength of 40 MPa (6,000 psi) and a compressive strength of 266 MPa'),
+ 'q01_sum_shrink': ('q01_sumi', 'Polymerization shrinkage can also cause cuspal flexure'),
+ 'q01_sum_dentin': ('q01_sumb', 'Dentin has a tensile strength of 40 MPa (6,000 psi) and a compressive strength of 266 MPa'),
  # ---- Modern Operative Dentistry
  'q01_mod_elong': ('q01_mod', 'the cusp elongation phenomenon occurs'),
  'q01_mod_wedge': ('q01_mod', 'the forces are partially transmitted to the surrounding walls, pushing them and producing cuspal deflection'),
@@ -187,7 +191,7 @@ L = {
  'q01_c11_beam': ('q01_c11', 'Below the loading point and above the support points, the beam is in compression'),
  'q01_c4_utm': ('q01_c4', 'The load is measured with a force transducer and the deformation is measured with an extensometer clamped over a specified length of the specimen.'),
  'q01_vn_comp': ('q01_vn', 'For brittle materials in particular, the tensile test is difficult to carry out, and the results usually show a high degree of scatter.'),
- 'q01_sum_frc': ('q01_sum', 'In vitro data tend to support the view that FRC posts have a protective effect on the root compared with metallic posts, but clinical evidence is limited.'),
+ 'q01_sum_frc': ('q01_sume', 'In vitro data tend to support the view that FRC posts have a protective effect on the root compared with metallic posts, but clinical evidence is limited.'),
  'q01_rc6_flex': ('q01_rc6', 'presented high stresses in the cervical region due to their'),
  'q01_c11_more': ('q01_c11', 'Much more research is needed in this area before the numerical values can be accepted without question.'),
 }

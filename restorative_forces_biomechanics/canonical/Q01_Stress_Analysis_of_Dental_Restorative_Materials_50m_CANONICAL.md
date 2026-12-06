@@ -8,7 +8,7 @@
 
 ## Why stress analysis is done
 
-**Loads are large and act on small areas.** Maximum biting forces measured by strain gauges, telemetric devices or numerical simulations range from 200 to 3500 N (Kohn, 2002). Maximum molar bite force is 400 to 890 N, and 756 N applied to a cusp tip over 3.9 mm2 gives a compressive stress of 193 MPa, higher if the area is smaller (Anusavice, 12th ed.). Because small areas carry large forces, premature occlusal contacts are very damaging (Pfeifer and Sakaguchi, 2019).
+**Loads are large and act on small areas.** Maximum biting forces measured by strain gauges, telemetric devices or numerical simulations range from 200 to 3500 N (Kohn, 2002). Maximum molar bite force is 400 to 890 N; as a worked example, the average maximum sustainable bite force of 756 N applied to a cusp tip over 3.9 mm2 gives a compressive stress of 193 MPa, higher if the area is smaller (Anusavice, 12th ed.).
 
 **Dental materials are brittle and flaw-sensitive.** Most are highly susceptible to crack initiation at surface flaws under tensile stress. Stress concentrations arise from surface defects, interior voids, abrupt contour changes such as a sharp pulpal-axial line angle, a large modulus or expansion mismatch across a bonded interface, and point (Hertzian) contact (Anusavice, 12th ed.).
 
@@ -27,7 +27,7 @@
 | Experimental stress analysis | Photoelasticity, strain gauges, brittle coating, holography | Stress or strain pattern in a model or structure |
 | Numerical analysis | Finite element analysis | Stress and displacement throughout a modelled structure |
 
-The grouping is this answer's own arrangement; the books list brittle coating, strain gauges, holography, two- and three-dimensional photoelasticity, finite element analysis and other numerical methods as the techniques used on dental structures (Braga, Pfeifer and Sakaguchi, 2019).
+The grouping is this answer's own; the books list brittle coating, strain gauges, holography, two- and three-dimensional photoelasticity, finite element analysis and other numerical methods (Braga, Pfeifer and Sakaguchi, 2019).
 
 ## Mechanical testing methods
 
@@ -57,11 +57,11 @@ Bond strength is a nominal stress (failure load over bonded area), which hides t
 | Microshear | About 20 MPa; mixed or cohesive failure 50% |
 | Push-out | Composite cone pushed through a dentin slice; closer to clinical conditions because composite is placed in a cavity |
 
-**Polymerization stress tests** bond composite between two surfaces, for example the rods of a tensilometer, and measure the load as it shrinks and pulls them together; they rank materials but do not simulate the clinical condition (Braga, Pfeifer and Sakaguchi, 2019).
+**Polymerization stress tests** bond composite between two surfaces, for example the rods of a tensilometer, and measure the load as it shrinks; they rank materials but do not simulate the clinical condition (Braga, Pfeifer and Sakaguchi, 2019).
 
 ## Photoelastic analysis
 
-**Principle.** A transparent isotropic plastic model of the restoration becomes anisotropic when stressed and shows double refraction. Plane-polarized light is converted to circularly polarized light, split along the principal stress directions and travels through the model at different rates; after a second quarter-wave plate, an analyzer produces an interference pattern of isochromatic fringes (Kohn, 2002; Bhat, Nandish and Jayaprakash, 2019).
+**Principle.** A transparent isotropic plastic model of the restoration becomes anisotropic when stressed and shows double refraction. Polarized light is split along the principal stress directions and travels through the model at different rates; a second quarter-wave plate and an analyzer produce an interference pattern of isochromatic fringes (Kohn, 2002; Bhat, Nandish and Jayaprakash, 2019).
 
 **Interpretation.** Along a dark fringe the difference in principal stresses is constant. Closely spaced fringes mean high stress gradients; higher fringe order means higher stress; fringe order multiplied by a constant and divided by model thickness gives the principal stress difference (Kohn, 2002).
 
@@ -129,17 +129,20 @@ Stress analysis combines laboratory strength tests, photoelastic and strain-gaug
 
 ## References
 
-1. Craig RG, Powers JM, editors. Restorative Dental Materials. 11th ed. Mosby; 2002.
-2. Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. Elsevier.
+1. Kohn DH. Mechanical properties. In: Craig RG, Powers JM, editors. Restorative Dental Materials. 11th ed. Mosby; 2002.
+2. Anusavice KJ. Mechanical properties of dental materials (Ch. 4); Dental ceramics (Ch. 18). In: Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. Elsevier (named in the preface; year not printed in the extract).
 3. Pfeifer CS, Sakaguchi RL. Fundamentals of materials science. In: Sakaguchi R, Ferracane J, Powers J, editors. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.
 4. Braga RR, Pfeifer CS, Sakaguchi RL. Testing of dental materials and biomechanics. In: Sakaguchi R, Ferracane J, Powers J, editors. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.
-5. van Noort R, Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.
+5. van Noort R, with contributions by Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.
 6. McCabe JF, Walls AWG. Applied Dental Materials. 9th ed. Blackwell Publishing; 2008.
 7. Bhat VS, Nandish BT, Jayaprakash K. Science of Dental Materials with Clinical Applications. 3rd ed. CBS Publishers and Distributors; 2019.
-8. Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence Publishing; 2013.
-9. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. Year not printed in the extract.
+8. Broome JC, Robbins JW. Restoration of endodontically treated teeth. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence Publishing; 2013.
+9. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. Ishiyaku EuroAmerica; year not printed.
 10. Soares CJ, Versluis A, Tantbirojn D, Kim H-C, Veríssimo C. Effect of endodontic treatment procedures on canal shape and mechanical properties of a tooth. In: Perdigão J, editor. Restoration of Root Canal-Treated Teeth. Springer; 2016.
-11. Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Wiley; 2016.
-12. Torres CRG, Schwendicke F. General principles of tooth preparation and carious tissue removal. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Springer Nature; 2020.
-13. Perdigão J. Fiber-reinforced resin posts (fiber posts). In: Perdigão J, editor. Restoration of Root Canal-Treated Teeth. Springer; 2016.
-14. Soares CJ, Versluis A, Tantbirojn D, Kim H-C, Veríssimo C, Santos-Filho PC. Biomechanical principles of root canal-treated teeth restored with fiber-reinforced resin posts. In: Perdigão J, editor. Restoration of Root Canal-Treated Teeth. Springer; 2016.
+11. Kaidonis J, Townsend GC, McIntyre J, Richards LC, Hume WR. The oral environment and the main causes of tooth structure loss. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. John Wiley and Sons; 2016.
+12. Fruits TJ, Khajotia SS, Nicholson JW. Biologic considerations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence Publishing; 2013.
+13. Torres CRG, Schwendicke F. General principles of tooth preparation and carious tissue removal. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Springer Nature; 2020.
+14. Hilton TJ, Broome JC. Direct posterior esthetic restorations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence Publishing; 2013.
+15. Fasbinder DJ, Neiva G, Robbins JW. Esthetic inlays and onlays. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence Publishing; 2013.
+16. Perdigão J. Fiber-reinforced resin posts (fiber posts). In: Perdigão J, editor. Restoration of Root Canal-Treated Teeth. Springer; 2016.
+17. Soares CJ, Versluis A, Tantbirojn D, Kim H-C, Veríssimo C, Santos-Filho PC. Biomechanical principles of root canal-treated teeth restored with fiber-reinforced resin posts. In: Perdigão J, editor. Restoration of Root Canal-Treated Teeth. Springer; 2016.
