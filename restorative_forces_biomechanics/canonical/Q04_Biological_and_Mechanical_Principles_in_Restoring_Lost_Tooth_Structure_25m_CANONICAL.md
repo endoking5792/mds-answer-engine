@@ -3,7 +3,7 @@
 **Marks:** 25 · Essay
 
 ## Introduction
-The aim is to restore the tooth to its form and function (Sikri, 2017). Preparation is governed by **biological factors** (health of oral tissues), **mechanical factors** (integrity and durability of the restoration) and **esthetic factors** (appearance of the patient) (Sikri, 2017). The design should sacrifice the least tooth tissue, time and expense, use the most indicated material and technique, and create the least irritation to dental tissues (Marzouk et al.).
+The aim is to restore the tooth to its form and function (Sikri, 2017). Preparation is governed by **biological factors** (health of oral tissues), **mechanical factors** (integrity and durability of the restoration) and **esthetic factors** (appearance of the patient) (Sikri, 2017). For a badly broken-down tooth the design should sacrifice the least tooth tissue, time and expense, use the most indicated material and technique, and create the least irritation to dental tissues (Marzouk et al.).
 
 ## Biological principles
 
@@ -23,8 +23,9 @@ Margins within or apical to the junctional epithelium disturb the biologic seal 
 |---|---|
 | Sikri (2017) | Average attachment dimension 2.04 mm: 0.97 mm epithelial plus 1.07 mm connective tissue |
 | Ritter et al. (2019) | About 2 mm connective tissue and junctional epithelium plus 1 mm sulcus; a 3 mm margin-to-bone distance is the minimum needed |
+| Fruits et al. (2013) | Mean 1.91 mm in one dissection study and 2.04 mm in an earlier one; 3.0 mm (2.0 mm plus 1.0 mm sulcus) as a working concept |
 
-The figures measure different things (attachment dimension against clinical distance), so they do not conflict.
+The 2.04 mm figure is the same attachment measurement in Sikri and Fruits et al.; the 3 mm figures are clinical distances from margin to bone, so the books do not conflict.
 
 ## Mechanical principles
 The features responsible for resistance and retention form, structural durability and marginal integrity are the mechanical factors (Sikri, 2017).
@@ -44,10 +45,21 @@ Many features improving retention also improve resistance (Ritter et al., 2019).
 A restoration needs sufficient strength to avoid permanent deformation in function (Sikri, 2017). Occlusal reduction depends on the material: gold 1.5 mm (functional cusp) and 1.0 mm (non-functional); metal-ceramic 2.0 and 1.5 mm; all-ceramic 1.0-1.5 mm uniform (Sikri, 2017). Large inlays may wedge and fracture the tooth, so weak cusps are covered; a full crown holds the cusps together (Sikri, 2017).
 
 ### 4. Marginal integrity
-Poor margin adaptation is the main cause of failure (Sikri, 2017). A gap of 50-100 micrometres remains even in a precisely made restoration; exposure of luting cement is reduced by suitable material, margin design and less soluble luting agents (Sikri, 2017).
+In cemented indirect restorations poor margin adaptation is the main cause of failure (Sikri, 2017). A gap of 50-100 micrometres remains even in a precisely made restoration; exposure of luting cement is reduced by suitable material, margin design and less soluble luting agents (Sikri, 2017).
 
 ### 5. Occlusion, function and esthetics
 In tilted or supra-erupted teeth the occlusal plane outranks conservation, since a wrong plane gives traumatic forces; even interim restorations are adjusted in occlusion (Sikri, 2017). Appearance is assessed before planning, through vertical features (incisor and gingival display) and horizontal features (buccal corridors), and the smile arc, the relation of the maxillary incisal curvature to the lower lip (Sikri, 2017).
+
+## Compensating for the amount lost
+Sikri (2020) grades the loss and the compensation.
+
+| Loss | Features | Compensation, final restoration |
+|---|---|---|
+| Moderate | One or two cusps missing, over 50% of the crown remaining, walls at least 1.0 mm | Grooves and pins; full or half veneer crown |
+| Severe | 50% or more of crown lost, walls under 1.0 mm | Core with pins; crown lengthening if needed; full veneer crown |
+| Total | All cusps destroyed, supragingival height 1.0 mm or less | Amalgam or composite core with pins; crown lengthening if needed; full veneer crown |
+
+In vital teeth the central core (pulp plus a 1.0 mm layer of dentin) is not invaded, and no dentin wall is reduced below 1.0 mm (Sikri, 2020).
 
 ## Sequence of reconstruction in a badly broken-down tooth (Marzouk et al.)
 1. Evaluate the P-D organ (as printed) and the periodontium.
@@ -58,10 +70,12 @@ In tilted or supra-erupted teeth the occlusal plane outranks conservation, since
 Before design, note the remaining structure's vitality (non-vital dentin shows a drop in ultimate strength), flat planes at right angles to the occlusal load, and craze lines continuous with the margins, precursors of fracture (Marzouk et al.).
 
 ## Choice of material and restoration
-Preserving remaining structure warrants an indirect restoration in preference to a direct one (Sikri, 2017), and reduction depth depends on the material (Sikri, 2017). Reasoning: biological conservation favours less cutting, mechanical retention favours more, so each design is a compromise.
+Sikri (2017), writing on indirect restorations, holds that preserving remaining structure warrants an indirect restoration in preference to a direct one, and that reduction depth depends on the material. Reasoning: biological conservation favours less cutting, mechanical retention favours more, so each design is a compromise.
 
 ## References
 
 1. Sikri VK. Indirect Restorations in Dental Practice. 2nd ed. CBS Publishers and Distributors; 2017 (first eBook edition).
-2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. Ch.28. SIL India Publishers and Distributors.
+2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. SIL India Publishers and Distributors.
 3. Ritter AV, Boushell LW, Walter R, editors. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. Elsevier; 2019.
+4. Fruits TJ, Khajotia SS, Nicholson JW. Biologic considerations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence; 2013.
+5. Sikri VK. Textbook of Conservative and Restorative Dentistry. CBS Publishers and Distributors; 2020 (first eBook edition).

@@ -17,7 +17,7 @@
 - **Stress** is force per area; all stresses resolve into axial and shear components (Pfeifer and Sakaguchi, 2019).
 - **Strain** is change in length per original length; a stress-strain curve, unlike a force-deformation curve, is independent of specimen geometry (Pfeifer and Sakaguchi, 2019).
 - **Elastic modulus** is stiffness within the elastic range; enamel, dentin, amalgam and composite have a Poisson ratio of about 0.3 (Pfeifer and Sakaguchi, 2019).
-- **Failure criteria:** a restoration is safe while stresses stay below the material strength (Kohn, 2002). A cracked brittle material fractures when the stress intensity reaches a critical value, the fracture toughness, and repeated loading below yield strength causes fatigue failure (Braga, Pfeifer and Sakaguchi, 2019).
+- **Failure criteria:** a cracked brittle material fractures when the stress intensity reaches a critical value, the fracture toughness, and repeated loading below yield strength causes fatigue failure (Braga, Pfeifer and Sakaguchi, 2019).
 
 ## Classification of methods
 
