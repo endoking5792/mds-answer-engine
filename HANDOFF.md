@@ -2,6 +2,8 @@
 
 > **PUBLISHING MOVED (2026-11-04):** all answers from Niranjan, Medhinir and Roseline are now published to the private Answer Bank site https://mds-answer-bank.pages.dev (repo `endoking5792/mds-answer-bank`, `scripts/add_answers.py`, steps in WORKFLOW.md Rule 7 and the site repo's `PUBLISHING.md`). The claude.ai Answer Bank artifact is full and frozen at Version 65; do not publish to it.
 
+## Status (2026-12-06, restorative_forces_biomechanics topic): REVIEWED AND PUBLISHED (Medhinir). 8 canonical answers (Q01-Q05 + P1-P3) in `restorative_forces_biomechanics/canonical/`; 621 locators, missing 0; published to the Answer Bank site under both Dental Materials and Conservative Dentistry (manifest 732 -> 740 -> 748, 0 lost). Contact point (Q06) left for Matrices and Retainers. See `restorative_forces_biomechanics/HANDOFF_restorative_forces_biomechanics.md`.
+
 ## Status (2026-12-05, pit_fissure_sealants topic): REVIEWED AND PUBLISHED (Medhinir). 4 canonical answers (Q01 10m + P1-P3 predicted) in `pit_fissure_sealants/canonical/`; 302 locators, missing 0; published to the Answer Bank site (Conservative Dentistry, manifest 728 -> 732, 0 lost). §24B nanotechnology/nanomaterials (2 x 50m) not drafted. See `pit_fissure_sealants/HANDOFF_pit_fissure_sealants.md`.
 
 ## Status (2026-11-22, conservative_miscellaneous topic): REVIEWED AND PUBLISHED (Medhinir). 19 canonical answers (Q01-Q16 + P1-P3) in `conservative_miscellaneous/canonical/`; 1320 locators, missing 0; published to the Answer Bank site (Conservative Dentistry, manifest 709 -> 728, 0 lost). Not drafted: matrices/proximal contacts (§13), pulp capping/VPT (§14), foundations, resin-bonded prosthesis, restorative multidisciplinary. See `conservative_miscellaneous/HANDOFF_conservative_miscellaneous.md`.

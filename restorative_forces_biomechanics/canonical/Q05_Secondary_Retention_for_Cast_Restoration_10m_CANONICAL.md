@@ -8,7 +8,7 @@
 **Primary retention** of a cast comes from friction between opposing, slightly converging walls; when external walls converge towards the surface, no extra retention is needed (Ritter et al., 2019). **Secondary (auxiliary) retention** is the extra features cut into sound tooth when cavity depth or wall parallelism is inadequate (Sikri, 2017). Luting cement is the least effective auxiliary means, and none substitutes for frictional retention (Marzouk et al.).
 
 ## Terminology
-Sikri (2020) lists secondary devices as slots, locks, grooves, skirts and pins, with grooves for cast restorations and locks for amalgam; Singh (2020) agrees. For a cast, the groove is therefore the counterpart of the lock. No book read treats an "isthmus" as a secondary retention feature; Marzouk et al. use it for the occlusal-proximal junction, a site of tensile stress.
+Sikri (2020) lists secondary devices as slots, locks, grooves, skirts and pins, grooves being for cast restorations and locks for amalgam; Singh (2020) agrees. No book read treats an "isthmus" as a secondary retention feature; Marzouk et al. use it for the occlusal-proximal junction, a site of tensile stress.
 
 ## Features
 
@@ -33,7 +33,6 @@ Elsewhere Sikri (2017) gives depth 0.3 mm yet "more than" a 1.5 mm width: an evi
 
 ## Rules and limits
 - Grooves lie wholly in dentin (Marzouk et al.), diverging occlusally (Fan et al., 2013).
-- Retention is reciprocal: each mode needs an opposing one (Marzouk et al.).
 - Grooves and boxes have limited effect on short, wide, excessively tapered preparations; reducing convergence was most effective (Fan et al., 2013).
 
 ## References
