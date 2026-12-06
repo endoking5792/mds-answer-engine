@@ -8,9 +8,9 @@ A force is defined by its point of application, magnitude and direction, and the
 ## Forces acting on restorations
 
 ### 1. Occlusal (masticatory) forces
-**Magnitude.** Maximum occlusal forces range from 200 to 3500 N, highest in the posterior region nearest the hinge axis and falling from molars to incisors (Sakaguchi et al., 2019). The two books report different measures:
+**Magnitude.** Maximum occlusal forces range from 200 to 3500 N, highest in the posterior region nearest the hinge axis and falling from molars to incisors (Sakaguchi et al., 2019). The two books report different measures (Craig gives a range for molars and averages for the other teeth; Phillips gives maximum bite-force ranges):
 
-| Site | Average force (Sakaguchi et al., 2019) | Maximum bite force (Anusavice et al.) |
+| Site | Force range for molars, average for others (Sakaguchi et al., 2019) | Maximum bite force (Anusavice et al.) |
 |---|---|---|
 | Molar | 400-800 N | 400-890 N |
 | Premolar | about 300 N | 222-445 N |
@@ -50,7 +50,7 @@ The result is fracture of the restoration or of cusps, marginal breakdown (a dit
 | Cuspal flexure, tooth fracture | Conserve dentin supporting cusps (Ritter et al., 2019); consider cuspal coverage when the outline reaches half the distance from groove to cusp tip (Ritter et al., 2019); onlay or crown for large preparations (Fruits et al., 2013); full crowns hold cusps together (Sikri, 2017). Bonded composite may reduce flexure, though not all studies show greater fracture resistance (Hilton and Broome, 2013) |
 | Wedging, restoration fracture | Horizontal pulpal and gingival floors perpendicular to the load (Ritter et al., 2019); thickness of 1.5-2 mm for amalgam (0.75 mm axially) and 2 mm for glass-ceramic (Ritter et al., 2019) |
 | Stress concentration | Well rounded internal angles and rounded opposing cusp tips; polished surfaces; matched modulus and expansion (Anusavice et al.) |
-| Material choice | Design on the lowest 5 or 10% of a strength distribution, not the mean (Anusavice et al.); amalgam creep above 1% gives more marginal breakdown (Anusavice et al.) |
+| Material choice | Design on the lowest 5 or 10% of a strength distribution, not the mean (Anusavice et al.); in low-copper amalgam, creep above 1% goes with more marginal breakdown, and creep is not an important predictor for high-copper amalgam (Anusavice et al.) |
 | Shrinkage stress | Low C-factor by oblique increments joining at most two walls (Scotti et al., 2020) |
 | Chemical, marginal | Judicious margin design, less soluble luting agents (Sikri, 2017) |
 
@@ -65,6 +65,6 @@ Resistance form, meaning features that enhance stability and resist dislodgement
 5. Torres CRG, Barbe AG, Noack MJ, Wicht MJ. Diagnosis and treatment planning. In: Torres CRG, editor. Modern Operative Dentistry. Springer Nature Switzerland; 2020.
 6. Fruits TJ, Khajotia SS, Nicholson JW. Biologic considerations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence; 2013.
 7. Fasbinder DJ, Neiva G, Robbins JW. Esthetic inlays and onlays. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence; 2013.
-8. Scotti N, Baldi A, Vergano EA, Kubo CH, et al. Light-curing units. In: Torres CRG, editor. Modern Operative Dentistry. Springer Nature Switzerland; 2020.
+8. Scotti N, Baldi A, Vergano EA, Kubo CH, Torres CRG. Light-curing units. In: Torres CRG, editor. Modern Operative Dentistry. Springer Nature Switzerland; 2020.
 9. Ritter AV, Boushell LW, Walter R, editors. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. Elsevier; 2019.
 10. Hilton TJ, Broome JC. Direct posterior esthetic restorations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry. 4th ed. Quintessence; 2013.

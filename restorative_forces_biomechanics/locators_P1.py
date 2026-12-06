@@ -4,7 +4,7 @@ T = os.environ.get('MDS_TEXTBOOKS', '/home/user/mds-textbooks/')
 B = T + 'Operative_and_Dental_Materials_Textbooks/'
 F_EXTRA = {
  # Same books as q02_*, declared under p1_ keys so the two answers stay independent. Offsets as in locators_Q02.py.
- 'p1_st': (B+'Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md', 19, 'Ritter et al., 2019'),
+ 'p1_st': (B+'Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md', 19, 'Sturdevant, 2019'),
  'p1_su': (B+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Fan et al., 2013'),
  'p1_sk': (B+'Indirect_Restorations_Sikri.md', None, 'Sikri, 2017'),
  'p1_ga': (B+'Textbook_of_Preclinical_Conservative_Dentistry.md', 7, 'Garg and Garg, 2011'),
@@ -54,4 +54,7 @@ L = {
  'p1_ga_taper': ('p1_ga', 'Uneven taper of preparation walls result in failure of inlay'),
  'p1_ga_bevel': ('p1_ga', 'Failure to bevel the gingival margin can result in formation of weak margins because of presence of undermined rods'),
  'p1_sk_anal': ('p1_sk', 'the margin adaptability is to be thoroughly analyzed at the time of placement of the restoration and also periodically'),
+ 'p1_sk_weak': ('p1_sk', 'The weakest link in any cast restoration is the tooth-cement-cast interface'),
+ 'p1_sk_bevels': ('p1_sk', 'Bevels help overcome discrepancies and improve adaptation'),
+ 'p1_su_20': ('p1_su', '87% to 90% at 20 years'),
 }

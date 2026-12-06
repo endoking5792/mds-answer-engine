@@ -4,15 +4,19 @@ T = os.environ.get('MDS_TEXTBOOKS', '/home/user/mds-textbooks/')
 B = T + 'Operative_and_Dental_Materials_Textbooks/'
 F_EXTRA = {
  # Sturdevant's 2nd South Asia ed (Ritter, Boushell, Walter; adaptation ed. Gopikrishna; Elsevier). (c) 2019 line printed. Ch.11 and Ch.23: offset 19 confirmed at PDF 292 (273), 293 (274), 672 (653), 673 (654). Chapter contributors not resolved: cited by editors.
- 'q02_st': (B+'Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md', 19, 'Ritter et al., 2019'),
+ 'q02_st': (B+'Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md', 19, 'Boushell and Walter, 2019'),
+ # Same book, Ch.23 Class II Cast Metal Restorations: contributors list names John R. Sturdevant alone for Ch.23 and Boushell and Walter for Ch.11 (no byline printed on the chapter pages in the extract: verify against the printed book).
+ 'q02_st23': (B+'Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md', 19, 'Sturdevant, 2019'),
  # Summitt's 4th ed (Hilton, Ferracane, Broome eds; Quintessence 2013). Ch.20 Cast Gold Restorations by Fan, Stevenson, Berry (byline at PDF 1030). No printed page numbers: offset None.
  'q02_su': (B+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Fan et al., 2013'),
  # Sikri, Indirect Restorations in Dental Practice 2nd ed (first eBook edition 2017). Ch.4 and Ch.13: no printed page numbers visible: offset None.
  'q02_sk': (B+'Indirect_Restorations_Sikri.md', None, 'Sikri, 2017'),
  # Garg and Garg, Textbook of Preclinical Conservative Dentistry (Jaypee 2011). Ch.7 and Ch.12: offset 7 confirmed at PDF 142 (135), 238 (231).
  'q02_ga': (B+'Textbook_of_Preclinical_Conservative_Dentistry.md', 7, 'Garg and Garg, 2011'),
- # Craig's Restorative Dental Materials 14th ed (Sakaguchi, Ferracane, Powers eds; Elsevier 2019). Offset 11 confirmed at PDF 41 (30), 284 (273). Chapter authors not resolved: cited by editors.
- 'q02_cr': (B+'Craigs_Restorative_Dental_Materials.md', 11, 'Sakaguchi et al., 2019'),
+ # Craig's Restorative Dental Materials 14th ed (Sakaguchi, Ferracane, Powers eds; Elsevier 2019). Offset 11 confirmed at PDF 41 (30), 284 (273). Ch.4 Fundamentals of Materials Science (contributors list: Pfeifer, Sakaguchi).
+ 'q02_cr': (B+'Craigs_Restorative_Dental_Materials.md', 11, 'Pfeifer and Sakaguchi, 2019'),
+ # Craig 14e Ch.13 Materials for Adhesion and Luting: contributors list names Braga and Mitra. Offset 11 as above.
+ 'q02_cr13': (B+'Craigs_Restorative_Dental_Materials.md', 11, 'Braga and Mitra, 2019'),
  # Singh, Essentials of Preclinical Conservative Dentistry 2nd ed (Wolters Kluwer India 2020). Ch.11 and Ch.? : offset 17 confirmed at PDF 130 (113), 243 (226).
  'q02_si': (B+'Essentials_of_Preclinical_Conservative_Dentistry_Harpreet_Singh.md', 17, 'Singh, 2020'),
 }
@@ -20,7 +24,7 @@ L = {
  'q02_cr_force': ('q02_cr', 'Forces on the first and second molars vary from 400 to 800 N'),
  'q02_cr_pre': ('q02_cr', 'The average force on the premolars, canines, and incisors is about 300, 200, and 150 N, respectively'),
  'q02_cr_dir': ('q02_cr', 'A force is defined by three characteristics: point of application, magnitude, and direction of application'),
- 'q02_cr_lute': ('q02_cr', 'Retention may be achieved by friction (or micromechanical interlocking) or by an adhesive joint consisting of the prepared tooth, the cement, and the restoration'),
+ 'q02_cr_lute': ('q02_cr13', 'Retention may be achieved by friction (or micromechanical interlocking) or by an adhesive joint consisting of the prepared tooth, the cement, and the restoration'),
  'q02_st_post': ('q02_st', 'The further posterior the tooth is, the greater is the effective occlusal load'),
  'q02_st_prr': ('q02_st', 'Primary retention form is the shape or form of the preparation that prevents displacement or removal of the restoration by tipping or lifting forces'),
  'q02_st_horiz': ('q02_st', 'help the restoration resist occlusal forces and limit the likelihood of tooth fracture from wedging effects'),
@@ -28,16 +32,16 @@ L = {
  'q02_st_div': ('q02_st', 'appropriate small angle of divergence (2–5 degrees per wall) from the line of draw'),
  'q02_st_dove': ('q02_st', 'an occlusal dovetail may aid in preventing the tipping of the restoration by occlusal forces'),
  'q02_st_geom': ('q02_st', 'the geometry of tooth preparation is the most important retentive factor for cast restorations'),
- 'q02_st_split': ('q02_st', 'Small inlays may produce a wedging effect on facial or lingual tooth structure and increase the potential for splitting the tooth. Onlays do not have this disadvantage'),
+ 'q02_st_split': ('q02_st23', 'Small inlays may produce a wedging effect on facial or lingual tooth structure and increase the potential for splitting the tooth. Onlays do not have this disadvantage'),
  'q02_st_cap': ('q02_st', 'usually reduce the cusp and cover it with restorative material'),
  'q02_st_load': ('q02_st', 'the greater the occlusal load, the greater is the potential for future fracture of the tooth and/or restoration'),
- 'q02_st_t23': ('q02_st', 'Additional features for enhancing resistance and retention forms in cast restorations'),
- 'q02_st_2deg': ('q02_st', 'Minimal amount of taper (2 degrees per wall) on the vertical walls of the preparation'),
- 'q02_st_skirt': ('q02_st', 'The addition of properly prepared skirts virtually eliminates the chance of postrestorative fracture of the tooth'),
- 'q02_st_skdef': ('q02_st', 'Skirts are thin extensions of the facial or lingual proximal margins of the cast metal onlay'),
- 'q02_st_collar': ('q02_st', 'a facial or lingual ‘collar’ or both may be provided'),
- 'q02_st_groove': ('q02_st', 'shallow (0.3-mm deep) retention grooves may be cut in the facioaxial and the linguoaxial line angles'),
- 'q02_st_metal': ('q02_st', 'The desirable metal angle at the margins of onlays is 40 degrees except at the gingivally directed margins, where the metal angle should be 30 degrees'),
+ 'q02_st_t23': ('q02_st23', 'Additional features for enhancing resistance and retention forms in cast restorations'),
+ 'q02_st_2deg': ('q02_st23', 'Minimal amount of taper (2 degrees per wall) on the vertical walls of the preparation'),
+ 'q02_st_skirt': ('q02_st23', 'The addition of properly prepared skirts virtually eliminates the chance of postrestorative fracture of the tooth'),
+ 'q02_st_skdef': ('q02_st23', 'Skirts are thin extensions of the facial or lingual proximal margins of the cast metal onlay'),
+ 'q02_st_collar': ('q02_st23', 'a facial or lingual ‘collar’ or both may be provided'),
+ 'q02_st_groove': ('q02_st23', 'shallow (0.3-mm deep) retention grooves may be cut in the facioaxial and the linguoaxial line angles'),
+ 'q02_st_metal': ('q02_st23', 'The desirable metal angle at the margins of onlays is 40 degrees except at the gingivally directed margins, where the metal angle should be 30 degrees'),
  'q02_su_rr': ('q02_su', 'Retention form resists forces attempting to remove a restoration parallel to the path of insertion. Resistance form resists forces attempting to dislodge a restoration obliquely to the path of insertion'),
  'q02_su_fact': ('q02_su', 'the final tooth preparation geometry, the luting material type and thickness, and the tooth and crown surface texturing'),
  'q02_su_force': ('q02_su', 'The force itself varies in its magnitude, frequency, duration, and direction'),
@@ -100,4 +104,25 @@ L = {
  'q02_su_intra': ('q02_su', 'Additional retention or resistance form is needed'),
  'q02_su_nonwork2': ('q02_su', 'Short, wide preparations do not resist rotational forces well'),
  'q02_su_610': ('q02_su', 'total divergence of 6 to 10 degrees'),
+ 'q02_st23_div': ('q02_st23', 'may range from 2 to 5 degrees per wall from the line of draw'),
+ 'q02_st23_short': ('q02_st23', 'a maximum of 2 degree occlusal divergence is desirable to increase retention potential'),
+ 'q02_st23_when': ('q02_st23', 'When the tooth crown is short'),
+ 'q02_st23_skwall': ('q02_st23', 'the retention form normally provided by this wall can be developed with a skirt extension of the facial margin'),
+ 'q02_st23_skmax': ('q02_st23', 'skirts are not placed on the mesiofacial margin of maxillary premolars and first molars'),
+ 'q02_st23_coll': ('q02_st23', 'to provide for a collar about 2–3 mm high occlusogingivally'),
+ 'q02_st23_coll2': ('q02_st23', 'prepare a 0.8-mm deep shoulder'),
+ 'q02_st_half': ('q02_st', 'Cusp reduction should be considered when the outline form has extended half the distance from a primary groove to a cusp tip'),
+ 'q02_st_two3': ('q02_st', 'strongly recommended when the outline form has extended two-thirds the distance'),
+ 'q02_sk_stab': ('q02_sk', 'that enhance the stability of restoration and resist dislodgement'),
+ 'q02_sk_c5': ('q02_sk', 'tapering fissure bur is preferred so as to achieve occlusal divergence of 2–3°'),
+ 'q02_su_345': ('q02_su', 'degree divergence of the facial and lingual walls (total divergence of 6 to 10'),
+ 'q02_su_rapid': ('q02_su', 'a rapid loss of retention occurs as the taper progresses from 5 to 10 degrees for each'),
+ 'q02_sk_path': ('q02_sk', 'The torque can be minimized by modifying the preparation so as to have single path of insertion'),
+ 'q02_sk_reprep': ('q02_sk', 'the restoration is to be removed, caries treated and the tooth is to be prepared again'),
+ 'q02_sk_refab': ('q02_sk', 'In case of deformity, cause may be any'),
+ 'q02_sk_film': ('q02_sk', 'The effect of film thickness of luting agents on retention form is not confirmed'),
+ 'q02_su_prior': ('q02_su', 'the retention of a casting prior to cementation is not an indication of its retention postcementation'),
+ 'q02_su_unk': ('q02_su', 'the long-term effectiveness of bonded castings is not yet known'),
+ 'q02_su_greatly': ('q02_su', 'This greatly improves the resistance to displacement from the preparation'),
+ 'q02_su_taper10': ('q02_su', 'Taper has a limited influence'),
 }

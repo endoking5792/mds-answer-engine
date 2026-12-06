@@ -12,16 +12,16 @@ Cast gold has a survival rate of 87% to 97% at 10 years (Fan et al., 2013). Biol
 
 **Causes**
 
-- Tooth: large intracoronal restorations may wedge the cusps apart (Sikri, 2017); small inlays may split the tooth, which onlays do not (Ritter et al., 2019).
+- Tooth: large intracoronal restorations may wedge the cusps apart (Sikri, 2017); small inlays may split the tooth, which onlays do not (Sturdevant, 2019).
 - Casting: gold rarely fractures (Fan et al., 2013), but a casting may deform from insufficient reduction, shallow preparation, excessive occlusal force or a low-yield alloy (Sikri, 2017). Without a functional cusp bevel a thin margin may perforate (Sikri, 2017).
 
 **Prevention:** keep the isthmus narrow or cover weak cusps (Sikri, 2017); use an onlay once an inlay exceeds one-third of the intercuspal width (Fan et al., 2013); keep adequate material thickness (Fan et al., 2013).
 
 ## Marginal breakdown
 
-**Causes.** Poor margin adaptability is regarded as the main cause of failure (Sikri, 2017). Recurrent caries, mostly cervical, follows short castings or open margins, loose restorations, occlusal wear, unburnishable metals and cement dissolving at the margin (Sikri, 2017). No gingival bevel leaves weak margins with undermined rods (Garg and Garg, 2011).
+**Causes.** The tooth-cement-casting interface is the weakest link, and poor margin adaptability is regarded as the main cause of failure (Sikri, 2017). Recurrent caries, mostly cervical, follows short castings or open margins, loose restorations, occlusal wear, unburnishable metals and cement dissolving at the margin (Sikri, 2017). No gingival bevel leaves weak margins with undermined rods (Garg and Garg, 2011).
 
-**Prevention:** bevel the margins, with a metal angle of 30 degrees at gingival margins (Ritter et al., 2019); check adaptation at placement and periodically, and remake poorly adapted restorations (Sikri, 2017).
+**Prevention:** bevel the margins, with a metal angle of 30 degrees at gingival margins (Sturdevant, 2019); check adaptation at placement and periodically, and remake poor ones (Sikri, 2017).
 
 ## Loss of retention
 
@@ -31,11 +31,11 @@ Cast gold has a survival rate of 87% to 97% at 10 years (Fan et al., 2013). Biol
 
 ## Summary
 
-Cuspal protection, adapted margins and sound preparation form prevent the three failures.
+Cuspal protection, adapted margins and sound form prevent all three.
 
 ## References
 
 1. Fan PP, Stevenson R, Berry TG. Cast gold restorations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Quintessence Publishing Co Inc; 2013.
-2. Sikri VK. Indirect Restorations in Dental Practice. 2nd ed. CBS Publishers and Distributors; 2017.
-3. Ritter AV, Boushell LW, Walter R. Sturdevant's Art and Science of Operative Dentistry. Second South Asia ed (adaptation editor Gopikrishna V). Elsevier; 2019.
-4. Garg N, Garg A. Textbook of Preclinical Conservative Dentistry. 1st ed. Jaypee Brothers Medical Publishers; 2011.
+2. Sikri VK. Indirect Restorations in Dental Practice. 2nd ed. CBS Publishers & Distributors Pvt Ltd; 2017 (first eBook edition).
+3. Sturdevant JR. Class II cast metal restorations. In: Ritter AV, Boushell LW, Walter R, editors. Sturdevant's Art and Science of Operative Dentistry. Second South Asia ed (adaptation editor Gopikrishna V). Elsevier; 2019.
+4. Garg N, Garg A. Textbook of Preclinical Conservative Dentistry. 1st ed. Jaypee Brothers Medical Publishers (P) Ltd; 2011.

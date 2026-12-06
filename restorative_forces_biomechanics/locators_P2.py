@@ -3,17 +3,19 @@ import os
 T = os.environ.get('MDS_TEXTBOOKS', '/home/user/mds-textbooks/')
 B = T + 'Operative_and_Dental_Materials_Textbooks/'
 F_EXTRA = {
- # Craig and Powers (eds), Restorative Dental Materials 11th ed (Mosby/Harcourt; year not printed in extract). Ch.4 Mechanical Properties, no chapter author named. Offset 10 confirmed at PDF 78 (68), 79 (69), 122 (112).
- 'p2_c11': (B+'Restorative_Dental_Materials_Craig_Michigan_11th.md', 10, 'Craig and Powers (11th ed)'),
- # Sakaguchi, Ferracane, Powers (eds), Craig's Restorative Dental Materials 14th ed (Elsevier 2019). Ch.4-5, no chapter author tied. Offset 11 confirmed at PDF 56 (45), 57 (46), 58 (47).
- 'p2_c14': (B+'Craigs_Restorative_Dental_Materials.md', 11, 'Sakaguchi et al., 2019'),
+ # Craig and Powers (eds), Restorative Dental Materials 11th ed (Mosby, St. Louis, copyright 2002: copyright page). Ch.4 Mechanical Properties by David H. Kohn (Contents page). Offset 10 confirmed at PDF 78 (68), 79 (69), 122 (112).
+ 'p2_c11': (B+'Restorative_Dental_Materials_Craig_Michigan_11th.md', 10, 'Kohn, 2002'),
+ # Sakaguchi, Ferracane, Powers (eds), Craig's Restorative Dental Materials 14th ed (St. Louis, Elsevier, [2019]: CIP block). Chapter authors only from the contributors list (chapter pages print none): Ch.4 Pfeifer and Sakaguchi; Ch.5 Braga, Pfeifer, Sakaguchi; Ch.11 Denry. Offset 11 confirmed at PDF 56 (45), 57 (46), 58 (47).
+ 'p2_c14': (B+'Craigs_Restorative_Dental_Materials.md', 11, 'Pfeifer and Sakaguchi, 2019'),
+ 'p2_c14b': (B+'Craigs_Restorative_Dental_Materials.md', 11, 'Braga, Pfeifer and Sakaguchi, 2019'),
+ 'p2_c14c': (B+'Craigs_Restorative_Dental_Materials.md', 11, 'Denry, 2019'),
  # Summitt's 4th ed (Hilton, Ferracane, Broome eds; Quintessence 2013). No printed page numbers: offset None.
  'p2_sub': (B+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Broome and Robbins, 2013'),
  'p2_sua': (B+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Overton et al., 2013'),
- # Marzouk, Simonton and Gross, Operative Dentistry: Modern Theory and Practice. Printed page not confirmed: PDF page cited.
- 'p2_mz': (B+'Operative_Dentistry_Marzouk.md', None, 'Marzouk et al.'),
- # Anusavice, Shen, Rawls (eds), Phillips' Science of Dental Materials 12th ed. Ch.18 Dental Ceramics. Offset 16 confirmed at PDF 457 (441), 458 (442), 482 (466).
- 'p2_ph': (B+'Phillips_Science_of_Dental_Materials.md', 16, 'Anusavice et al. (12th ed)'),
+ # Marzouk, Simonton and Gross, Operative Dentistry: Modern Theory and Practice (no year printed). Offset 3 confirmed at PDF 140 (137) and 141 (138).
+ 'p2_mz': (B+'Operative_Dentistry_Marzouk.md', 3, 'Marzouk et al.'),
+ # Anusavice, Shen, Rawls (eds), Phillips' Science of Dental Materials 12th ed (year and imprint not printed in the extract). Ch.18 Dental Ceramics by Anusavice alone (contributors list). Offset 16 confirmed at PDF 457 (441), 458 (442), 482 (466).
+ 'p2_ph': (B+'Phillips_Science_of_Dental_Materials.md', 16, 'Anusavice, Phillips'),
  'p3_sua': (B+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Fruits et al., 2013'),
  'p3_suh': (B+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Hilton and Broome, 2013'),
  'p3_suo': (B+'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Overton et al., 2013'),
@@ -24,10 +26,10 @@ F_EXTRA = {
  'p3_m6': (B+'Modern_Operative_Dentistry.md', 12, 'Torres and Schwendicke, 2020'),
  'p3_m15': (B+'Modern_Operative_Dentistry.md', 6, 'Torres et al., 2020'),
  'p3_m18': (B+'Modern_Operative_Dentistry.md', 6, 'Bresciani et al., 2020'),
- 'p3_mz': (B+'Operative_Dentistry_Marzouk.md', None, 'Marzouk et al.'),
+ 'p3_mz': (B+'Operative_Dentistry_Marzouk.md', 3, 'Marzouk et al.'),
  'p3_st': (B+'Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md', 19, 'Ritter et al., 2019'),
  'p3_ap': (B+'Adhesive_Techniques_in_Restorative_Dentistry_Alani_Patel.md', 23, 'Alani and Patel, 2025'),
- 'p3_c11': (B+'Restorative_Dental_Materials_Craig_Michigan_11th.md', 10, 'Craig and Powers (11th ed)'),
+ 'p3_c11': (B+'Restorative_Dental_Materials_Craig_Michigan_11th.md', 10, 'Kohn, 2002'),
 }
 L = {
  'p2_c11_meth': ('p2_c11', 'brittle coatings analysis, strain gauges, holography'),
@@ -49,8 +51,8 @@ L = {
  'p2_c11_aniso': ('p2_c11', 'detailed knowledge of anisotropic material properties and constitutive'),
  'p2_c14_fig': ('p2_c14', 'Stress distribution in a finite element model'),
  'p2_c14_scal': ('p2_c14', 'Finite element models suggest that the scallops reduce stress concentrations'),
- 'p2_c14_chisel': ('p2_c14', 'a chisel with a nominal stress of 15 MPa'),
- 'p2_c14_cer': ('p2_c14', 'Failure predictions for ceramic inlays by the finite element analysis technique'),
+ 'p2_c14_chisel': ('p2_c14b', 'a chisel with a nominal stress of 15 MPa'),
+ 'p2_c14_cer': ('p2_c14c', 'Failure predictions for ceramic inlays by the finite element analysis technique'),
  'p2_c14_photo': ('p2_c14', 'Photoelastic analysis of flexural strength test'),
  'p2_su_def': ('p2_sub', 'is a mathematic modeling technique that can be used to calculate stress distribution in structures made from materials with differing'),
  'p2_su_eq': ('p2_sub', 'the results have been equivocal'),
@@ -103,7 +105,7 @@ L = {
  'p3_c11_zp': ('p3_c11', 'because the zinc phos- phate cement has a higher modulus'),
  'p3_c11_bulk': ('p3_c11', 'one may minimize the stress by increasing'),
  'p2_c14_100': ('p2_c14', 'of a molar with a 100-N occlusal load'),
- 'p2_c14_chisel2': ('p2_c14', 'creates a 178-MPa tensile stress at the interface versus 69 MPa with a wire loop'),
+ 'p2_c14_chisel2': ('p2_c14b', 'creates a 178-MPa tensile stress at the interface versus 69 MPa with a wire loop'),
  'p3_su_11000': ('p3_suh', 'A study of nearly 11,000 posterior teeth found the prevalence of cusp'),
  'p3_m15_band2': ('p3_m15', 'a cuspal deflection of about 10–65 μm can happen'),
  'p3_m15_abs': ('p3_m15', 'as a stress-absorbing layer'),

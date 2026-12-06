@@ -2,24 +2,24 @@
 
 **Student-facing answer:** `canonical/P3_Cuspal_Flexure_and_Occlusal_Loading_10m_PREDICTED_CANONICAL.md`
 
-**Last updated:** 2026-12-06
-**Audit owner:** restorative_forces_biomechanics drafter (P2/P3)
+**Last updated:** 2026-12-06 (second-reader audit U4)
+**Audit owner:** restorative_forces_biomechanics second reader (U4); first draft by the P2/P3 drafter
 
 > Internal working record only. Do not publish this file to the student-facing Answer Bank.
 
 ## Retrieval record
 
-- **Sources consulted:** Modern Operative Dentistry (Torres ed., Springer 2020): Ch.1 (Torres, Barbe, Noack and Wicht; PDF 26, offset 14), Ch.6 (Torres and Schwendicke; PDF 208-209, offset 12), Ch.15 (Torres, Balsamo and Imazato; PDF 584-610, offset 6), Ch.18 (Bresciani, Torres and Wiegand; PDF 705, offset 6). Summitt's 4th ed (2013, no printed pages): Fruits et al. PDF 41, Hilton and Broome PDF 568-569, Overton et al. Class 5 PDF 789, Fan et al. cast gold PDF 1034. Sturdevant's 2e South Asia (2019, offset 19; contributors cited jointly as Ritter et al.: verify against the printed book), Marzouk et al. (PDF 142, PDF page cited, no year printed), Alani and Patel 2025 Ch.7 (offset 23), Craig and Powers 11th ed Ch.4 (PDF 122, offset 10; chapter author, year and imprint not printed in extract).
-- **Existing evidence reused:** none. Locator phrases for the Sturdevant coverage rule and the Fan one-third rule echo the conservative_miscellaneous P1 locators (re-verified here).
-- **New retrieval performed:** grep for cuspal flexure/deflection across the folder; read the passages above. Not read: Mount, Sikri, Goldstein, Pickard's, Craig 14e on this topic.
+- **Sources consulted:** Modern Operative Dentistry (Torres ed., Cham: Springer Nature Switzerland, 2020): Ch.1 (Torres, Barbe, Noack, Wicht; PDF 26, offset 14), Ch.6 (Torres and Schwendicke; PDF 208-209, offset 12), Ch.15 (Torres, Balsamo, Imazato; PDF 584-610, offset 6); chapter authors from the Contents page. Summitt's 4th ed (Quintessence 2013, no printed pages; chapter authors from the chapter openings): Fruits, Khajotia and Nicholson "Biologic considerations" PDF 41, Hilton and Broome PDF 569, Overton et al. Class 5 PDF 789-790, Fan, Stevenson and Berry cast gold PDF 1034. Sturdevant's 2nd South Asia ed (offset 19; Ch.11 and Ch.13 contributors cannot be resolved from the OCR contributors list: cited under the book's authors Ritter et al.; copyright 2019 Elsevier Inc., adaptation copyright 2018 RELX India). Marzouk et al. (PDF 142, printed 139; no year printed). Alani and Patel 2025 Ch.7 (offset 23). Kohn, Craig and Powers 11th ed Ch.4 (PDF 122, offset 10; Mosby 2002). Mount et al. 3rd ed Ch.1 (Kaidonis et al., 2016; offset 16 at PDF 36/37) added by the second reader.
+- **Existing evidence reused:** none. Locator phrases for the Sturdevant coverage rule and the Fan one-third rule echo conservative_miscellaneous P1 (re-verified here).
+- **New retrieval performed (second reader):** grep of every operative book for abfraction with finite element (Mount, Sikri Textbook of CRD p528, Advanced Operative Dentistry p51), re-read of all cited passages, chapter author check against contents pages; Sturdevant Ch.11/13 chapter text re-read for the coverage rule and narrow isthmus.
 - **Live literature search:** no.
-- **Limitations:** the claimed figures (threefold, more than 60%, 10-65 micrometres, 11,000 teeth) are textbook secondary citations of in vitro and clinical studies; original papers not opened.
+- **Limitations:** the figures (threefold, more than 60%, 10-65 micrometres, nearly 11,000 teeth) are textbook secondary citations of in vitro and clinical studies; originals not opened.
 
 ## Source locator ledger
 
-<!--LOC: p3_m1_defl, p3_m1_loss, p3_m1_fat, p3_su_wid, p3_su_3x, p3_su_60, p3_m6_elong, p3_m6_mech, p3_m6_wedge, p3_m6_mod, p3_m18_flex, p3_m6_comp, p3_su_bond, p3_su_notall, p3_su_11000, p3_su_rely, p3_m15_shr, p3_m15_band2, p3_m15_gic, p3_m15_abs, p3_ap_abf, p3_su_abf, p3_su_lit2, p3_st_iso, p3_mz_fifth, p3_st_rule, p3_su_third, p3_su_cov, p3_c11_mod, p3_c11_zoe, p3_c11_zp, p3_c11_bulk-->
+<!--LOC: p3_m1_defl, p3_m1_loss, p3_m1_fat, u4_su_invitro, p3_su_3x, p3_su_60, p3_m6_elong, p3_m6_mech, p3_m6_wedge, p3_m6_mod, u4_m6_obl, u4_m6_mond, u4_m6_adh, p3_m6_comp, p3_su_bond, p3_su_11000, p3_su_amal, p3_su_rely, p3_m15_shr, u4_m15_exc, p3_m15_band2, p3_m15_gic, p3_ap_abf, u4_mt_caus, u4_su_slurry, p3_su_lit, p3_su_lit2, u4_su_pal, p3_st_iso, p3_mz_fifth, p3_st_rule, u4_st_over, p3_su_third, p3_c11_mod, p3_c11_bulk, p3_c11_zoe, p3_c11_zp-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 32, missing 0; quotes not found 0; answer body 398 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: none.<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 37, missing 0; quotes not found 0; answer body 396 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: none.<!--/CHECK-->
 
 The table below is generated by `python3 build_audit.py audit/<this file>`; do not edit it by hand.
 
@@ -29,63 +29,71 @@ The table below is generated by `python3 build_audit.py audit/<this file>`; do n
 | 1 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.26 (printed p.12) | "dental cusps tend to undergo deflection, which is strongly increased when a restoration is present" | Verified |
 | 2 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.26 (printed p.12) | "The greater the amount of sub" | Verified |
 | 3 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.26 (printed p.12) | "Under the influence of repetitive loads, cusps" | Verified |
-| 4 | Fruits et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.41 | "resistance to tooth fracture is compromised with increasing depth" | Verified |
+| 4 | Fruits et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.41 | "In vitro studies report that large mesio-occlusodistal" | Verified |
 | 5 | Fruits et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.41 | "increase the strain or deflection of facial cusps threefold compared" | Verified |
 | 6 | Fruits et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.41 | "coronal stiffness decreases more than 60%" | Verified |
 | 7 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.209 (printed p.197) | "the cusp elongation phenomenon occurs" | Verified |
 | 8 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.209 (printed p.197) | "The larger and deeper the" | Verified |
 | 9 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.208 (printed p.196) | "they are decomposed, resulting in" | Verified |
 | 10 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.208 (printed p.196) | "large MOD nonadhesive metallic res" | Verified |
-| 11 | Bresciani et al., 2020 | Modern_Operative_Dentistry.md | PDF p.705 (printed p.699) | "might cause an increased cuspal flexure" | Verified |
-| 12 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.209 (printed p.197) | "by covering the cusps when the nonadhesive restoration is" | Verified |
-| 13 | Hilton and Broome, 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.569 | "less cuspal flexure occurs with bonded resin composite" | Verified |
-| 14 | Hilton and Broome, 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.569 | "not all studies have found that teeth with bonded restorations have an increased resistance" | Verified |
-| 15 | Hilton and Broome, 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.569 | "A study of nearly 11,000 posterior teeth found the prevalence of cusp" | Verified |
-| 16 | Hilton and Broome, 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.569 | "cannot be relied upon to provide long-term reinforcement of tooth structure" | Verified |
-| 17 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.584 (printed p.578) | "besides cuspal deflection" | Verified |
-| 18 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.610 (printed p.604) | "a cuspal deflection of about 10–65 μm can happen" | Verified |
-| 19 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.591 (printed p.585) | "GIC base significantly reduced the cuspal deflection" | Verified |
-| 20 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.591 (printed p.585) | "as a stress-absorbing layer" | Verified |
-| 21 | Alani and Patel, 2025 | Adhesive_Techniques_in_Restorative_Dentistry_Alani | PDF p.237 (printed p.214) | "excessive cyclic, non-axial tooth loading leads to cusp flexure" | Verified |
-| 22 | Overton et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.789 | "Finite element analysis has predicted that occlusal" | Verified |
-| 23 | Overton et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.789 | "Litonjua et al33 found that without any acids present" | Verified |
-| 24 | Ritter et al., 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.341 (printed p.322) | "a tooth preparation with a narrow occlusal isthmus is less prone to fracture" | Verified |
-| 25 | Marzouk et al. | Operative_Dentistry_Marzouk.md | PDF p.142 | "one-fifth to one-fourth the intercuspal distance" | Verified |
-| 26 | Ritter et al., 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "no cusp reduction and coverage should be done; if the extension is one-half to two-thirds of the distance, consider cusp reduction and coverage" | Verified |
-| 27 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1034 | "When an inlay preparation exceeds one-third of the intercuspal" | Verified |
-| 28 | Fruits et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.41 | "the dentist should consider complete coverage of the occlusal surface with" | Verified |
-| 29 | Craig and Powers (11th ed) | Restorative_Dental_Materials_Craig_Michigan_11th.m | PDF p.122 (printed p.112) | "In areas of high stress, materials having high elastic moduli and strength properties should be used if possible" | Verified |
-| 30 | Craig and Powers (11th ed) | Restorative_Dental_Materials_Craig_Michigan_11th.m | PDF p.122 (printed p.112) | "it allows deflec- tion of the amalgam adjacent to the cement base" | Verified |
-| 31 | Craig and Powers (11th ed) | Restorative_Dental_Materials_Craig_Michigan_11th.m | PDF p.122 (printed p.112) | "because the zinc phos- phate cement has a higher modulus" | Verified |
-| 32 | Craig and Powers (11th ed) | Restorative_Dental_Materials_Craig_Michigan_11th.m | PDF p.122 (printed p.112) | "one may minimize the stress by increasing" | Verified |
+| 11 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.208 (printed p.196) | "oblique crack propagation from the internal line angles" | Verified |
+| 12 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.209 (printed p.197) | "According to Mondelli [4], such elongation" | Verified |
+| 13 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.209 (printed p.197) | "by providing an adhesive restoration" | Verified |
+| 14 | Torres and Schwendicke, 2020 | Modern_Operative_Dentistry.md | PDF p.209 (printed p.197) | "by covering the cusps when the nonadhesive restoration is" | Verified |
+| 15 | Hilton and Broome, 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.569 | "less cuspal flexure occurs with bonded resin composite" | Verified |
+| 16 | Hilton and Broome, 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.569 | "A study of nearly 11,000 posterior teeth found the prevalence of cusp" | Verified |
+| 17 | Hilton and Broome, 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.569 | "cusp fracture in posterior resin composite restorations to be no lower than that in" | Verified |
+| 18 | Hilton and Broome, 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.569 | "cannot be relied upon to provide long-term reinforcement of tooth structure" | Verified |
+| 19 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.584 (printed p.578) | "besides cuspal deflection" | Verified |
+| 20 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.610 (printed p.604) | "excessively tightens a circumferential band" | Verified |
+| 21 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.610 (printed p.604) | "a cuspal deflection of about 10–65 μm can happen" | Verified |
+| 22 | Torres et al., 2020 | Modern_Operative_Dentistry.md | PDF p.591 (printed p.585) | "GIC base significantly reduced the cuspal deflection" | Verified |
+| 23 | Alani and Patel, 2025 | Adhesive_Techniques_in_Restorative_Dentistry_Alani | PDF p.237 (printed p.214) | "excessive cyclic, non-axial tooth loading leads to cusp flexure" | Verified |
+| 24 | Kaidonis et al., 2016 | Preservation_and_Restoration_of_Tooth_Structure_Mo | PDF p.36 (printed p.20) | "does not of course confirm" | Verified |
+| 25 | Overton et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.789 | "subjected to a toothpaste slurry and tooth brushing" | Verified |
+| 26 | Overton et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.789 | "had no effect in creating NCCLs" | Verified |
+| 27 | Overton et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.789 | "Litonjua et al33 found that without any acids present" | Verified |
+| 28 | Overton et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.790 | "Palamara et al34 found that enamel dissolution increased significantly when teeth were subjected to cyclic tensile loads while immersed in" | Verified |
+| 29 | Ritter et al., 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.341 (printed p.322) | "a tooth preparation with a narrow occlusal isthmus is less prone to fracture" | Verified |
+| 30 | Marzouk et al. | Operative_Dentistry_Marzouk.md | PDF p.142 (printed p.139) | "one-fifth to one-fourth the intercuspal distance" | Verified |
+| 31 | Ritter et al., 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "no cusp reduction and coverage should be done; if the extension is one-half to two-thirds of the distance, consider cusp reduction and coverage" | Verified |
+| 32 | Ritter et al., 2019 | Sturdevants_Art_and_Science_of_Operative_Dentistry | PDF p.292 (printed p.273) | "if the extension is more than two- thirds of the distance, usually reduce the cusp and cover it" | Verified |
+| 33 | Fan et al., 2013 | Summitts_Fundamentals_of_Operative_Dentistry.md | PDF p.1034 | "When an inlay preparation exceeds one-third of the intercuspal" | Verified |
+| 34 | Kohn, 2002 | Restorative_Dental_Materials_Craig_Michigan_11th.m | PDF p.122 (printed p.112) | "In areas of high stress, materials having high elastic moduli and strength properties should be used if possible" | Verified |
+| 35 | Kohn, 2002 | Restorative_Dental_Materials_Craig_Michigan_11th.m | PDF p.122 (printed p.112) | "one may minimize the stress by increasing" | Verified |
+| 36 | Kohn, 2002 | Restorative_Dental_Materials_Craig_Michigan_11th.m | PDF p.122 (printed p.112) | "it allows deflec- tion of the amalgam adjacent to the cement base" | Verified |
+| 37 | Kohn, 2002 | Restorative_Dental_Materials_Craig_Michigan_11th.m | PDF p.122 (printed p.112) | "because the zinc phos- phate cement has a higher modulus" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
 
-- **Interpretation / synthesis:** the last two sentences of "Material choice and modulus" are labelled reasoning (stiffness limits restoration deflection; bonding governs cusp support); no book states this combined point.
-- **Conflicting sources:** Hilton and Broome (bonded composite: less cuspal flexure under subcatastrophic loads, but not all studies show higher fracture resistance and cusp fracture no lower than amalgam) versus the adhesive-reinforcement view in Torres and Schwendicke (adhesive restoration compensates cusp elongation). Abfraction: Alani and Patel state it as thought to occur; Overton et al. cite FEA support and an in vitro study finding no effect without acid.
-- **Numerical claims:** threefold, 60%, PDF 41 (Fruits et al.); 11,000 teeth, PDF 569; 10-65 micrometres, PDF 610; one-fifth to one-fourth, PDF 142 (Marzouk).
-- **Marks:** P3 is a predicted question, 10 marks.
+- **Interpretation / synthesis:** the final sentence of "Material modulus" is labelled "Reasoning" in the answer (stiffness limits restoration deflection; bonding and coverage decide cusp support); no book states this combined point. The table headings are the drafter's framing of two separate book statements.
+- **Conflicting sources (shown side by side, not ranked):** (1) bonded composite and cuspal flexure: Hilton and Broome (2013) say less flexure has been suggested under subcatastrophic loads, but not all studies find higher fracture resistance, nearly 11,000 teeth showed composite cusp fracture no lower than amalgam, and bonded restorations cannot be relied on for long-term reinforcement; Torres and Schwendicke (2020, citing Mondelli) say cusp elongation is to be compensated by an adhesive restoration or by covering the cusps if non-adhesive. (2) Abfraction: Alani and Patel say it is "thought to" occur from cyclic non-axial loading; Overton et al. report FEA predictions, Litonjua (no effect of loading without acid) and Palamara (increased dissolution with cyclic tensile load in lactic acid); Kaidonis et al. (Mount) note FEA stress "does not of course confirm causation" and call it a concept with growing evidence; Fig 1.21 there attributes one lesion to acid-accelerated brushing wear rather than abfraction.
+- **Secondary-citation figures (exact as printed):** "increase the strain or deflection of facial cusps threefold" and "coronal stiffness decreases more than 60%" for large MOD preparations in vitro (Fruits et al., citing in vitro studies); "nearly 11,000 posterior teeth" (Hilton and Broome); "10-65 micrometres" with an excessively tightened circumferential band (Torres, Balsamo and Imazato; the book prints the unit as μm and the dash as an en dash).
+- **Slips / corrections made in the audit:** the "threefold" figure was written as a general fact and now carries the book's "in vitro" and "against intact teeth" qualifiers; the 10-65 micrometre figure now states the book's condition (excessively tight band); the Litonjua finding now states its toothpaste-brushing condition and is set against Palamara; "FEA predicted cervical stress fractures" corrected to cervical stress (Overton: stress fractures or stress corrosion); Marzouk's one-fifth to one-fourth rule is now stated as the Class II amalgam isthmus rule; Sturdevant's third band (usually cover beyond two-thirds) was missing; Craig 11e Ch.4 author (Kohn) and imprint (Mosby, St. Louis, 2002) replaced "no chapter author named"; Sturdevant imprint corrected from "Elsevier/RELX India; 2019" to what the copyright page prints; Bresciani et al. dropped (no longer cited).
+- **Not read:** Sikri Textbook of CRD and Advanced Operative Dentistry abfraction passages only skimmed (not cited).
+- **Marks:** P3 is a predicted question, 10 marks (not in the repository).
 
 ## Coverage and overlap
 
 - **Question wording / marks:** "Cuspal flexure and occlusal loading: effect on restoration design and material choice" (10m, predicted).
 - **Related questions:** Amalgam Q08 (forces on Class II), Pin-Retained Q04, conservative_miscellaneous P1 (cuspal coverage), Non-Carious Tooth Defects (abfraction), Cracked Tooth Syndrome Q10.
-- **Content absorbed or deliberately omitted:** C-factor and shrinkage stress left to Cavity Preparation Principles Q02; coverage techniques left to conservative_miscellaneous P1.
-- **Essential omissions / open points:** Craig 11e year/imprint; Sturdevant contributor names; no book read gives a direct quantitative comparison of restored versus unrestored cusp flexure beyond Fruits et al.
+- **Content absorbed or deliberately omitted:** C-factor and shrinkage stress left to Cavity Preparation Principles Q02; coverage techniques left to conservative_miscellaneous P1. Cut for length: Fan 50% (conservative MOD) and 78% (large) stiffness losses (a second figure alongside Fruits' more than 60%), Fruits "complete coverage of the occlusal surface" advice, Bresciani Ch.18 sharp internal line angles statement, Fruits endodontic access one-third fracture resistance.
+- **Essential omissions / open points:** Sturdevant Ch.11/13 contributor names; the unit and year of the Sturdevant adaptation (2018 adaptation, 2019 original) differ from earlier answers that cite 2019; no book read gives a direct quantitative comparison of restored versus unrestored cusp flexure beyond Fruits and Fan.
 
 ## Revision history
 
 | Date | Answer version / commit | Change | Audit action |
 |---|---|---|---|
 | 2026-12-06 | v1 | first draft | build_audit run |
+| 2026-12-06 | v2 | second-reader audit U4: qualifiers added to figures, bonded-composite conflict tabulated, abfraction contested, imprints corrected | build_audit run, clean |
 
 ## Final audit checklist
 
-- [ ] Every factual author-year citation is supported by a verified source.
-- [ ] Every numerical value has a traceable source.
-- [ ] Chapter authors, edition, year and bibliographic details are verified or explicitly marked unknown.
-- [ ] Disagreements between sources are represented accurately.
-- [ ] Any [RECALL] or interpretive claim is not disguised as a sourced fact.
-- [ ] The student-facing answer contains no retrieval report, source locator ledger or generation diagnostics.
-- [ ] The reference list matches the in-text author-year citations.
+- [x] Every factual author-year citation is supported by a verified source.
+- [x] Every numerical value has a traceable source.
+- [x] Chapter authors, edition, year and bibliographic details are verified or explicitly marked unknown.
+- [x] Disagreements between sources are represented accurately.
+- [x] Any [RECALL] or interpretive claim is not disguised as a sourced fact.
+- [x] The student-facing answer contains no retrieval report, source locator ledger or generation diagnostics.
+- [x] The reference list matches the in-text author-year citations.
