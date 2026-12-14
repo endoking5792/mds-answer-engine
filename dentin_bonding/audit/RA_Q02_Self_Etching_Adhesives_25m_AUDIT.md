@@ -73,3 +73,7 @@ Layout A merged; diagram text identical to pre-canonical. H1 normalised to 'Qnn.
 
 Left out ([RECALL] only; author's own text, kept here for a later source check):
 - ### Definition and mechanism Self-etching adhesives etch and prime the tooth surface **simultaneously**, using an acidic functional monomer rather than a separate phosphoric-acid step, so the smear layer is modified/incorporated rather than removed. No separate rinse step is required. [RECALL] [Certain]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

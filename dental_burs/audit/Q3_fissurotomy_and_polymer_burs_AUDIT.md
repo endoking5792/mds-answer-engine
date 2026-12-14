@@ -75,3 +75,7 @@ Canonical answer length after merge: 668 words (including references).
 ## Merge notes (canonical merge, 13 Dec 2026)
 
 Left out ([RECALL]): the inspect/restore sequence; 'stop at or before one-third of enamel depth, cavosurface angle 100° or less'. Kept: fissurotomy sizes and the 90%/91% claim, attributed in the text to 'SS White and distributor product data' (no year, no reference entry); 'not chemical like Carisolv'. Layout A (Study/Exam Mode) merged into one answer; every diagram kept. Standard entries: Sturdevant's = (Ritter et al, 2019), Summitt's = (Hilton et al, 2013), Pickard's 9th = (Banerjee and Watson, 2011; year from the bank's entry, the file printed none), Marzouk = 1985.
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer (the clinical inspect/restore sequence and the one-third-enamel / 100° cavosurface criterion, as "Clinical use"). Status: UNVERIFIED - source check pending.

@@ -73,3 +73,7 @@ Canonical answer length after merge: 2473 words (including references).
 ## Merge notes (canonical merge, 13 Dec 2026)
 
 Left out ([RECALL]): the 3R paragraph ('the three governing mechanical objectives of any post-and-core system are Retention…, Resistance…, and (in some framings) a third R…'). FLAG: the absorbed past question '3R concept' (5m, Oct 2003) is still listed under Asked but now has no answer text; needs a sourced definition. Kept but uncited: prefabricated posts save chair time; the eight-factor list with the 4-5 mm gutta-percha and one-third-width rules. (Gutmann and Lovdahl, 2011) added beside the named 'Gutmann'. Layout A (Study/Exam Mode) merged into one answer; every diagram kept. Citations standardised: 'Ingle et al., 2019' -> (Rotstein and Ingle, 2019); 'Cohen et al., 2021' -> (Berman et al, 2021); 'Craig, 2002' -> (Craig and Powers, 2002); Module citations -> named books (Tait and Ricketts 2011; Chugal and Lin 2017; Peters 2025); Summitt's -> (Hilton et al, 2013); Sturdevant's 'Roberson et al' -> (Ritter et al, 2019).
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer (the 3R paragraph, as "3R concept"; the absorbed past question now has an answer). Status: UNVERIFIED - source check pending.

@@ -66,3 +66,7 @@ Layout A merged; diagram text identical to pre-canonical. H1 normalised to 'Qnn.
 
 Left out ([RECALL] only; author's own text, kept here for a later source check):
 - - **5th generation** — single-bottle, one-component adhesive resin applied after a SEPARATE phosphoric-acid etch step (still etch-and-rinse, but combining the former 3-step primer+adhesive into one bottle). [RECALL] [Certain]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

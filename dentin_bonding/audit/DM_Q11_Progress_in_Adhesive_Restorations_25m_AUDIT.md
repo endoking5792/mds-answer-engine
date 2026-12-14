@@ -70,3 +70,7 @@ Left out ([RECALL] only; author's own text, kept here for a later source check):
 - 1. **From enamel-only to dentin-inclusive adhesive restorations.** Early adhesive restorations (1960s-70s) were essentially enamel-bonded-only (etched-enamel composite restorations in Class III/V cavities, acid-etched resin-bonded splints/bridges) because reliable dentin bonding did not yet exist. By the early 1990s, dentin-bonding systems (3rd-generation multi-step etch-and-rinse, building on Nakabayashi's 1982 hybrid-layer concept) had become clinically available, extending adhesive restoration to full Class I/II/IV composite restorations relying on dentin bonding as well as enamel bonding. [RECALL] [Likely]
 
 Marks not recorded in the original; set to 25 to match Q10.
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

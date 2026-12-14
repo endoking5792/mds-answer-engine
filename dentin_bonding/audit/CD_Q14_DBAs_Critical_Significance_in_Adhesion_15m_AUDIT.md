@@ -68,3 +68,7 @@ Layout A merged; diagram text identical to pre-canonical. H1 normalised to 'Qnn.
 Left out ([RECALL] only; author's own text, kept here for a later source check):
 - **Definition and classification.** DBAs are resin systems bonding restorative materials to dentin, classified by etch strategy (etch-and-rinse 3-step/2-step; self-etch 2-step/1-step; universal/multi-mode) rather than the older, now scientifically-questioned "generation" numbering. [RECALL] [Certain]
 - **Composition.** Hydrophilic monomer (HEMA, for wetting moist demineralized dentin), crosslinking/hydrophobic monomer (Bis-GMA/UDMA/TEGDMA, mechanical strength and compatibility with the overlying composite), solvent (acetone/ethanol/water — must fully evaporate), acidic functional monomer (10-MDP etc., self-etch/universal systems), and photoinitiator. [RECALL] [Certain]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

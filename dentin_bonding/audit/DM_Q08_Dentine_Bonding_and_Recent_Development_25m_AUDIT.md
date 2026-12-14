@@ -66,3 +66,7 @@ Layout A merged; diagram text identical to pre-canonical. H1 normalised to 'Qnn.
 
 Left out ([RECALL] only; author's own text, kept here for a later source check):
 - ### Dentine bonding — core concept Dentin bonding (as distinct from enamel bonding, which is purely micromechanical) requires engaging dentin's wet, tubular, collagen-containing structure. The breakthrough concept — **Nakabayashi's hybrid layer (1982)**: acid demineralization exposes a collagen fibril meshwork, which hydrophilic resin monomer then infiltrates and reinforces upon polymerization — had, by the mid-to-late 1990s, become the accepted mechanistic basis for essentially all modern dentin-bonding systems, replacing earlier (1st/2nd generation, 1970s) weak ionic/chelation-based mechanisms that gave unreliable, low bond strengths. [RECALL] [Certain]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

@@ -75,3 +75,7 @@ Left out ([RECALL] only; author's own text, kept here for a later source check):
 - **Mechanism (brief):** removal/modification of smear layer → demineralization of the surface (acid) → infiltration of hydrophilic resin monomer into the demineralized collagen meshwork on dentin (forming the hybrid layer) or into the etched enamel-prism micro-porosities (forming resin tags) → polymerization, locking the resin-tooth interface in place; MDP-containing systems add a chemical (ionic, MDP-calcium) bonding component. [RECALL] [Certain]
 
 FLAG: OptiBond XTR listed under universal adhesives as in the source; may be a 2-step self-etch product.
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

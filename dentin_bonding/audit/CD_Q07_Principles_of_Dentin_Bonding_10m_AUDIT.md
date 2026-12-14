@@ -74,3 +74,7 @@ Left out ([RECALL] only; author's own text, kept here for a later source check):
 - 2. **Micromechanical retention via hybrid-layer formation.** Demineralization must expose a collagen scaffold that resin can infiltrate; the resulting resin-collagen hybrid layer (Nakabayashi) is the principal retentive mechanism on dentin, analogous to (but mechanistically distinct from) enamel's resin-tag interlock. [RECALL] [Certain]
 - 4. **Complete resin infiltration principle.** The depth of resin monomer penetration must match the depth of demineralization; any mismatch leaves vulnerable, unprotected collagen. [RECALL] [Certain]
 - 5. **Chemical adhesion principle (where applicable).** Functional acidic monomers (10-MDP) can form a genuine ionic bond to residual calcium in hydroxyapatite, supplementing micromechanical retention with a chemical bond that is more resistant to hydrolytic breakdown. [RECALL] [Likely]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

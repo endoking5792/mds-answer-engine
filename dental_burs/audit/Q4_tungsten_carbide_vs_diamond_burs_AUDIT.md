@@ -75,3 +75,7 @@ Canonical answer length after merge: 1102 words (including references).
 ## Merge notes (canonical merge, 13 Dec 2026)
 
 Left out ([RECALL]): carbide made by 'sintering tungsten carbide particles with a cobalt binder'; '6-8 blades for cutting burs, up to 12+ for finishing'; 'autoclavable, replaced steel'. Kept but uncited: BDJ heat summary; CAD/CAM use. Layout A (Study/Exam Mode) merged into one answer; every diagram kept. Standard entries: Sturdevant's = (Ritter et al, 2019), Summitt's = (Hilton et al, 2013), Pickard's 9th = (Banerjee and Watson, 2011; year from the bank's entry, the file printed none), Marzouk = 1985.
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer (only the sintered tungsten carbide-cobalt manufacture and the 6-8 / 12+ blade counts; "autoclavable, replaced steel" stays out). Status: UNVERIFIED - source check pending.

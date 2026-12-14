@@ -65,3 +65,7 @@ Canonical answer length after merge: 476 words (including references).
 Layout A merged; diagram text identical to pre-canonical. H1 normalised to 'Qnn.'. The 2022 Dental Materials Journal meta-analysis (41(1), article 2021-111; no authors printed in the original) cited as ("Dental Materials Journal", 2022) - PENDING author/title check. Unqualified 'Craig's' mapped to Sakaguchi et al 2019.
 
 Left out ([RECALL] only): definition.
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

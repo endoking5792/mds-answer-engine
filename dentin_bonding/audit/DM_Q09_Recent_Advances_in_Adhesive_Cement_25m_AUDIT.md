@@ -67,3 +67,7 @@ Layout A merged; diagram text identical to pre-canonical. H1 normalised to 'Qnn.
 
 Left out ([RECALL] only; author's own text, kept here for a later source check):
 - **Adhesive (resin) cements — core concept.** Unlike zinc phosphate or glass-ionomer luting cements (which rely mainly on mechanical retention/weak ionic adhesion respectively), resin cements achieve adhesion via the same fundamental mechanisms as direct dentin bonding agents — micromechanical interlock (hybrid layer/resin tags) and, in MDP-containing formulations, genuine chemical bonding — applied to the cementation of indirect restorations (crowns, bridges, inlays/onlays, veneers, fiber posts). [RECALL] [Certain]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

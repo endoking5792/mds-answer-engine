@@ -68,3 +68,7 @@ Layout A merged; diagram text identical to pre-canonical. H1 normalised to 'Qnn.
 Left out ([RECALL] only; author's own text, kept here for a later source check):
 - An **acid-etched resin-bonded splint** is a periodontal/orthodontic/trauma-stabilization appliance in which adjacent teeth are splinted together (or a wire/mesh/fiber framework is attached) using the acid-etch–composite-resin bonding technique, rather than by mechanical means (wiring through drilled holes, banding, etc.). [RECALL] [Certain]
 - **Technique:** the enamel surfaces of the teeth to be splinted are cleaned, isolated, and etched with phosphoric acid (30-40%, 15-20s), rinsed, and dried to the frosty-white endpoint; a bonding resin is applied and light-cured; a splinting material (orthodontic wire, fiber-reinforced ribbon/mesh, or a direct flowable-composite bridge between teeth) is placed and incorporated into/covered by composite resin, which is then light-cured and finished. [RECALL] [Certain]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

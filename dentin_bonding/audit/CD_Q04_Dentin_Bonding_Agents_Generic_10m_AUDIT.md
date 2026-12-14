@@ -74,3 +74,7 @@ Left out ([RECALL] only; author's own text, kept here for a later source check):
 - **Classification (by etch strategy):** etch-and-rinse (3-step/2-step) vs self-etch (2-step/1-step) vs universal/multi-mode adhesives — see this topic's "Bonding Agents" (CD_Q03) for the full table; the older "generation" numbering (1st-8th) is still commonly taught but is now considered an imprecise, overlapping, marketing-influenced scheme rather than a reliable clinical-performance hierarchy. [RECALL] [Certain]
 - **Mechanism:** smear layer management → acid demineralization exposing the collagen meshwork → hydrophilic resin monomer (HEMA-based) infiltration forming the **hybrid layer** (Nakabayashi) and resin tags into tubules → polymerization; MDP-containing (self-etch/universal) systems add ionic MDP-calcium chemical bonding. [RECALL] [Certain]
 - **Composition:** hydrophilic monomer (HEMA) + crosslinking monomer (Bis-GMA/UDMA/TEGDMA) + solvent (acetone/ethanol/water) + acidic functional monomer (10-MDP, self-etch/universal systems) + photoinitiator (camphorquinone-amine). [RECALL] [Certain]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.

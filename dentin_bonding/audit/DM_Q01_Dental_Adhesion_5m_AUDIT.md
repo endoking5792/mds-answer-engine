@@ -68,3 +68,7 @@ Layout A merged; diagram text identical to pre-canonical. H1 normalised to 'Qnn.
 Left out ([RECALL] only; author's own text, kept here for a later source check):
 - **Adhesion**, in the materials-science sense, is the state in which two dissimilar surfaces (an adherend and an adhesive) are held together by interfacial forces, which may be mechanical (micromechanical interlocking into surface irregularities/porosities) or chemical (primary chemical bonds — ionic, covalent, or hydrogen bonding — across the interface), or a combination of both. [RECALL] [Certain]
 - **In dentistry**, adhesion specifically refers to the bonding of a restorative material (resin composite, resin cement, some glass-ionomer-family materials) to tooth structure (enamel and/or dentin) or to another material (metal, ceramic). [RECALL] [Certain]
+
+## Restored [RECALL] core passages (14 Dec 2026)
+
+User decision (14 Dec 2026): [RECALL]-only passages whose removal left the question without its definition, composition, mechanism, classification, technique steps or an asked-for numbered point are restored in the student answer, without tags or citation. The passages listed under "Left out" above are now back in the answer. Status: UNVERIFIED - source check pending.
