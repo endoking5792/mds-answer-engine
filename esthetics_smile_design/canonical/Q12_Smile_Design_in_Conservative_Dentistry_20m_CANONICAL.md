@@ -16,13 +16,16 @@ Record the patient's complaint and expectation, medical and dental history, and 
 
 ### Face
 
+- The upper, middle and lower thirds of the face are nearly equal.
 - The incisal plane is parallel to the interpupillary line.
-- The midline is centred with the philtrum. It differs from the facial midline in about a quarter of patients (Stevenson, 2011), and laypeople accept a shift of up to 3 mm (Parrini et al, 2016).
+- The midline is centred with the philtrum. It differs from the facial midline in about a quarter of patients (Stevenson, 2011), and laypeople accept a shift of up to 3 mm (Parrini et al, 2016), though Sikri (2020) sets the limit at 2 mm.
 
 ### Lips and speech
 
 - At rest, 1 to 5 mm of the maxillary incisors shows (Hammond et al, 2018).
+- In full smile, the upper lip reaches the gingival line in about 70 per cent of people. About 10 per cent have a high smile line and 20 per cent a low one (Robbins, 2013).
 - The incisal edges follow the curve of the lower lip.
+- A small, symmetrical buccal corridor frames the posterior teeth.
 - In "f" and "v" sounds they touch the wet-dry junction of the lower lip.
 
 ### Teeth
@@ -31,6 +34,7 @@ Record the patient's complaint and expectation, medical and dental history, and 
 |---|---|
 | Central incisor width-to-length | 75 to 80 per cent |
 | Tooth-to-tooth proportion | Golden 62 per cent, or a constant ratio of 62 to 80 per cent |
+| Golden percentage (Sikri, 2020) | Central 25, lateral 15 and canine 10 per cent of the width between the distal surfaces of the canines |
 | Contact lengths | 50, 40 and 30 per cent of the tooth length |
 | Embrasures | Enlarge distally |
 | Axial inclination | Increases distally |
@@ -91,8 +95,10 @@ Smile design gives direction to conservative dentistry. The face and incisal edg
 
 1. Stevenson B. Getting the appearance correct. In: Ricketts D, Bartlett D, editors. Advanced Operative Dentistry: A Practical Approach. Edinburgh: Churchill Livingstone Elsevier; 2011. Ch.15.
 2. Parrini S, Rossini G, Castroflorio T, et al. Laypeople's perceptions of frontal smile esthetics: a systematic review. Am J Orthod Dentofacial Orthop. 2016;150(5):740-750. PMID 27871700.
-3. Hammond BD, Frazier KB, Oquendo A, Goldstein RE. Restorative treatment of diastema. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.26.
-4. Ward DH, Chu SJ, Stappert CFJ. Proportional smile design. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.9.
-5. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.
-6. Coachman C, Calamita M, Ricci A. Digital smile design: a digital tool for esthetic evaluation, team communication, and patient management. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.4.
-7. Özdemir H, Özdemir M. Evaluation of the parameters related to the golden ratio in the teeth of individuals from different countries: a systematic review and meta-analysis. J Prosthet Dent. 2024;132(4):726-734. PMID 37932181.
+3. Sikri VK. Esthetics and smile designing. In: Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020. Ch.25.
+4. Hammond BD, Frazier KB, Oquendo A, Goldstein RE. Restorative treatment of diastema. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.26.
+5. Robbins JW. Esthetic considerations in diagnosis and treatment planning. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.3.
+6. Ward DH, Chu SJ, Stappert CFJ. Proportional smile design. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.9.
+7. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.
+8. Coachman C, Calamita M, Ricci A. Digital smile design: a digital tool for esthetic evaluation, team communication, and patient management. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.4.
+9. Özdemir H, Özdemir M. Evaluation of the parameters related to the golden ratio in the teeth of individuals from different countries: a systematic review and meta-analysis. J Prosthet Dent. 2024;132(4):726-734. PMID 37932181.
