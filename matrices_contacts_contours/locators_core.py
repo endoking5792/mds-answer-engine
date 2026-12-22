@@ -86,6 +86,7 @@ L = {
  's_slow': ('mar', 'movement of teeth to the proper position will endanger the'),
  's_wire': ('mar', 'Thin pieces of wire are introduced gingival to the contact'),
  's_temp': ('mar', 'Resin temporaries that are oversized mesio-distally may'),
+ 's_visit': ('mar', 'not exceed 0.5 mm per visit'),
  's_ortho': ('mar', 'appliances are the most effective and predictable method avail'),
  's_after': ('mar', 'to use one or more of the immediate tooth movement tech'),
  's_prew': ('ban', 'pre-wedging using wooden wedges for a few minutes prior to placing the band'),

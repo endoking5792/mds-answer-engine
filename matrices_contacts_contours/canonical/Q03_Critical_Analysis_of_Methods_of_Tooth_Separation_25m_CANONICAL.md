@@ -48,7 +48,7 @@ Holding arms engage the proximal surfaces and are moved apart with a wrench. Com
 
 | | Non-interfering true separator | Ferrier double-bow separator |
 |---|---|---|
-| Use | Long procedures needing steady separation | Same, especially anterior teeth |
+| Use | Long procedures needing steady separation | Same |
 | Merit | Can be adjusted after it is stabilized; does not block the field | Separation is shared by both teeth |
 | Limit | Movement falls mainly on one tooth | Takes time to fit and stabilize |
 

@@ -10,5 +10,6 @@ L = {
  'j_wir': ('lit', '85 patients: in two-surface cavities'),
  'j_liu': ('lit', 'triggered by warm saline or water'),
  'j_lo7': ('lit', '0.98 N with a wooden wedge and 5.48 N with a separation ring'),
+ 'j_lo7n': ('lit', '27 patients: increase in contact tightness'),
  'j_sab': ('lit', 'ring 6.64 N, circumferential with Elliot separator 4.29 N, with ring 4.01 N, with wedge only 0.37 N'),
 }
