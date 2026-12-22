@@ -11,6 +11,7 @@
 - [x] Q08 10m
 - [x] Q09 10m
 - [x] Q06 25m
-- [ ] Q10 Computed tomography (10m) (next)
+- [x] Q10 10m
+- [ ] Q11 Role of CBCT (10m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
