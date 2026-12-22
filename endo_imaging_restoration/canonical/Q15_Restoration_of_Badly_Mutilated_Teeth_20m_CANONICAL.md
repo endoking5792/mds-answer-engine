@@ -26,7 +26,7 @@ Remove all caries and old restorations before deciding.
 4. **Function:** occlusion, bruxism, use as an abutment.
 5. **Patient:** caries risk, hygiene, cost and wishes.
 
-A **control restoration** may first be placed while the pulpal or periodontal outlook is uncertain.
+A **control restoration** may be placed while the outlook is uncertain.
 
 ## Gaining tooth structure
 
@@ -40,7 +40,7 @@ A **control restoration** may first be placed while the pulpal or periodontal ou
 
 ### Bonded composite
 
-This is usually preferred as a core or cusp-replacing restoration. It needs little extra preparation, but demands good isolation.
+This is usually preferred. It needs little extra preparation, but good isolation.
 
 ### Complex amalgam
 
@@ -52,13 +52,13 @@ Weak cusps are reduced by at least 2 mm if functional and 1.5 mm if non-function
 | Pins | 4 mm or more lost | Self-threading type is most retentive |
 | Grooves and coves | Some vertical walls remain | Used with the above |
 
-Pins retain the amalgam but do not strengthen it. They can cause dentine cracks, pulp exposure or perforation, so adhesive methods have largely replaced them.
+Pins retain the amalgam but do not strengthen it. They can cause dentine cracks, pulp exposure or perforation, and their use has declined with that of amalgam (Tait and Ricketts, 2011).
 
 Cusp-covering amalgams showed 72% longevity at 15 years. They protect the tooth less well than a full-coverage indirect restoration.
 
 ### Indirect restoration
 
-An onlay or crown is placed over the core once the pulp is stable. Elective root canal treatment only to gain retention should be a last resort.
+An onlay or crown is placed over the core once the pulp is stable. Elective root canal treatment may be considered when the pulp is doubtful or too little crown remains to hold a core (Tait and Ricketts, 2011).
 
 ## Root-filled mutilated teeth
 
@@ -73,13 +73,12 @@ An onlay or crown is placed over the core once the pulp is stable. Elective root
 
 ### Coronal-radicular core
 
-Amalgam is packed into the pulp chamber and 2-3 mm into each canal. It gives adequate strength when the chamber walls are at least 4 mm high. Composite may be used in the same way.
+Amalgam is packed into the pulp chamber and 2-3 mm into each canal. It is strong enough when chamber walls are at least 4 mm high. Composite may be used in the same way.
 
 ### Post and core
 
 - Use a post only to hold the core, in the straightest and widest root: palatal in maxillary molars, distal in mandibular molars.
-- Leave about 5 mm of gutta-percha.
-- Keep the post within one-third of the root width (Baba and Goodacre, 2019).
+- Leave 5 mm of gutta-percha; keep the post within one-third of root width (Baba and Goodacre, 2019).
 - Avoid threaded posts.
 
 ## Final restoration
@@ -104,7 +103,7 @@ Extraction is wiser when a ferrule and seal cannot be obtained, bone support is 
 
 ## Conclusion
 
-Success depends on honest assessment, preservation of sound dentine, a well-retained core and cuspal protection with a ferrule. The simplest restoration that meets these needs is the best choice.
+Success depends on honest assessment, preservation of sound dentine, a well-retained core and cuspal protection with a ferrule. The simplest restoration that meets these needs is best.
 
 ## References
 

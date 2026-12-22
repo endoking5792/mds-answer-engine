@@ -94,7 +94,7 @@ An endocrown is a single bonded restoration that replaces the crown and extends 
 ### Indications
 
 - molars with extensive loss of crown but a usable pulp chamber;
-- short clinical crown or limited interocclusal space;
+- short clinical crown, provided the margins can stay above the gingiva (Dietschi et al, 2021);
 - curved, short or calcified canals, where a post is risky.
 
 ### Contraindications
@@ -119,6 +119,7 @@ An endocrown is a single bonded restoration that replaces the crown and extends 
 | Study | Finding |
 |---|---|
 | Bindl | Molars at about 5 years: survival 95% for classic crowns, 92% for reduced crowns, 87% for endocrowns; no significant difference |
+| Otto and Mörmann | Molars at 12 years: survival 95% for crowns and 90.5% for endocrowns; no significant difference |
 | Fages | 212 crowns and 235 endocrowns over 7 years: above 98% in both |
 | Belleflamme | 99 endocrowns: estimated survival 99% but success 55% at 10 years |
 
@@ -130,7 +131,7 @@ A meta-analysis of 420 endocrowns and 458 crowns found no significant difference
 
 ### The post has become the exception
 
-A post retains the core. It does not strengthen the tooth (Dietschi et al, 2021).
+A post retains the core. It does not strengthen the tooth (Dietschi et al, 2021). Nearly all laboratory studies show that a post either fails to raise fracture resistance or lowers it. The possible exception is a canal with very thin walls after excessive enlargement (Baba and Goodacre, 2019).
 
 - **Anterior tooth:** a post is considered when less than half the core height remains or the walls are very thin.
 - **Posterior tooth:** a post is not needed when buccal and lingual walls are more than 3-4 mm high from the chamber floor and 1.5-2 mm thick (Dietschi et al, 2021).
@@ -144,16 +145,16 @@ Carbon fibre posts were introduced first. Glass and quartz fibre posts followed 
 |---|---|
 | Dentine | About 19 |
 | Fibre post | 10-25 |
-| Titanium | About 110 |
-| Stainless steel | About 200 |
+| Titanium | About 110 (Leprince) or 66 (Dietschi) |
+| Stainless steel | About 200 (Leprince) or 110 (Dietschi) |
 | Zirconia | About 200 |
 
-(Leprince et al, 2025)
+(Leprince et al, 2025; Dietschi et al, 2021). The books differ on metals, but both place them well above dentine.
 
 **Why this matters.** A stiff post carries stress towards its tip and can cause an untreatable root fracture. A fibre post bends more like dentine and spreads stress in the cervical area, so failure is more often debonding. Its flexibility is a weakness when there is no ferrule, because the core moves and the crown margin opens.
 
 **Advantages:** appearance, one-visit placement, adhesion and easier removal.
-**Disadvantages:** technique sensitivity, debonding and the need for a ferrule.
+**Disadvantages:** technique sensitivity, debonding and the need for a ferrule. Fibre posts are generally contraindicated when cervical stiffness and ferrule are lacking (Dietschi et al, 2021).
 
 In a retrospective study, 3.2% of 1306 bonded fibre posts failed over 1-6 years (Dietschi et al, 2021).
 
@@ -272,7 +273,7 @@ There is no clinical proof that ceramic onlays do better than composite onlays (
 | Posterior, weak cusps | Onlay or overlay |
 | Molar, little crown, usable chamber | Endocrown |
 | Premolar, few walls | Fibre post, core and crown, with ferrule |
-| Flared canal or little ferrule | Custom fibre or cast post and core, after extrusion if possible |
+| Flared canal or little ferrule | Cast post and core, or a custom fibre post if a ferrule can be regained; extrusion if possible |
 | Restoration cannot be sealed or retained | Extraction and replacement |
 
 The choice also depends on periodontal support, occlusion, caries risk, endodontic outlook, cost and the patient's wishes.
@@ -321,11 +322,11 @@ The main advance in restoring endodontically treated teeth is a change of princi
 6. Niakou A, Stratos A, Pissadakis M, Kamalakidis S, Michalakis P, Pissiotis A, et al. Complications and survival rates of endocrowns vs. crowns: a systematic review and meta-analysis. Int J Prosthodont. 2025 Oct 15. Online ahead of print. https://doi.org/10.11607/ijp.9498. PMID 41100150.
 7. Morimoto S, Arakaki Y, Raggio DP, Özcan M. One-piece endodontic crowns in posterior teeth: an overview of systematic reviews. J Prosthet Dent. 2025;134(6):2103-2116. https://doi.org/10.1016/j.prosdent.2024.09.001. PMID 39384464.
 8. European Society of Endodontology, developed by Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. Int Endod J. 2021;54(11):1974-1981. https://doi.org/10.1111/iej.13607. PMID 34378217.
-9. Campos GB, Pellizzer EP, de Carvalho RF, de Lima CO, E Oliveira HFF, de Oliveira Limirio JPJ, et al. Are CAD-CAM milled glass fiber posts better than prefabricated or custom glass fiber posts for endodontically treated teeth? A systematic review with meta-analysis. J Prosthet Dent. 2025;134(5):1542-1554. https://doi.org/10.1016/j.prosdent.2024.03.041. PMID 38724337.
-10. Yuen JJX, Beh YH, Saw ZK, Chua HS. Clinical outcomes of nonmetallic customized post-and-core systems: a systematic review. J Endod. 2026;52(4):525-537. https://doi.org/10.1016/j.joen.2025.11.015. PMID 41276246.
-11. Ferrari M, Vichi A, Fadda GM, Cagidiaco MC, Tay FR, Breschi L, et al. A randomized controlled trial of endodontically treated and restored premolars. J Dent Res. 2012;91(7 Suppl):72S-78S. https://doi.org/10.1177/0022034512447949. PMID 22699672.
-12. Jardim JS, Ferreira VMF, Fernandes E Oliveira HF, Faé DS, Lemos CAA. Is the use of an intraradicular post essential for reducing failures in restoring endodontically treated teeth? A systematic review and meta-analysis. J Dent. 2025;159:105739. https://doi.org/10.1016/j.jdent.2025.105739. PMID 40216072.
-13. Giok KC, Veettil SK, Menon RK. Comparative effectiveness of fiber and metal posts in the restoration of endodontically treated teeth: a systematic review with network meta-analysis. J Prosthet Dent. 2025;134(3):597-615. https://doi.org/10.1016/j.prosdent.2023.08.022. PMID 37827970.
-14. Baba NZ, Goodacre CJ. Contemporary restoration of endodontically treated teeth. In: Ingle's Endodontics. 7th ed. Raleigh: PMPH-USA; 2019. Ch.35.
+9. Baba NZ, Goodacre CJ. Contemporary restoration of endodontically treated teeth. In: Ingle's Endodontics. 7th ed. Raleigh: PMPH-USA; 2019. Ch.35.
+10. Campos GB, Pellizzer EP, de Carvalho RF, de Lima CO, E Oliveira HFF, de Oliveira Limirio JPJ, et al. Are CAD-CAM milled glass fiber posts better than prefabricated or custom glass fiber posts for endodontically treated teeth? A systematic review with meta-analysis. J Prosthet Dent. 2025;134(5):1542-1554. https://doi.org/10.1016/j.prosdent.2024.03.041. PMID 38724337.
+11. Yuen JJX, Beh YH, Saw ZK, Chua HS. Clinical outcomes of nonmetallic customized post-and-core systems: a systematic review. J Endod. 2026;52(4):525-537. https://doi.org/10.1016/j.joen.2025.11.015. PMID 41276246.
+12. Ferrari M, Vichi A, Fadda GM, Cagidiaco MC, Tay FR, Breschi L, et al. A randomized controlled trial of endodontically treated and restored premolars. J Dent Res. 2012;91(7 Suppl):72S-78S. https://doi.org/10.1177/0022034512447949. PMID 22699672.
+13. Jardim JS, Ferreira VMF, Fernandes E Oliveira HF, Faé DS, Lemos CAA. Is the use of an intraradicular post essential for reducing failures in restoring endodontically treated teeth? A systematic review and meta-analysis. J Dent. 2025;159:105739. https://doi.org/10.1016/j.jdent.2025.105739. PMID 40216072.
+14. Giok KC, Veettil SK, Menon RK. Comparative effectiveness of fiber and metal posts in the restoration of endodontically treated teeth: a systematic review with network meta-analysis. J Prosthet Dent. 2025;134(3):597-615. https://doi.org/10.1016/j.prosdent.2023.08.022. PMID 37827970.
 15. Hajeer O, Hasan A, Kanout C, Morad ML. Ferrule dimensions and restoration outcomes in endodontically treated teeth: a systematic review and meta-analysis. J Prosthodont. 2026;35(4):450-459. https://doi.org/10.1111/jopr.70099. PMID 41601347.
 16. Gibson T, Alsahafi T, Clark W, Duqum I, Culp L, Sulaiman TA. Fatigue resistance of 3D printed anatomic post-and-core after mastication simulation. J Prosthet Dent. 2023;130(6):858.e1-858.e6. https://doi.org/10.1016/j.prosdent.2023.09.010. PMID 37802733.

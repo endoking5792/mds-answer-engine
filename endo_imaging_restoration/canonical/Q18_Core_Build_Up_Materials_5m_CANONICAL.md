@@ -15,7 +15,7 @@ High compressive and flexural strength, dimensional stability, easy handling, sh
 | Material | Advantages | Limitations |
 |---|---|---|
 | Composite resin | Strong, bonds to tooth, prepared at once, suits all-ceramic crowns | Moisture sensitive, shrinks; adhesive must be compatible |
-| Amalgam | Strong in bulk, easy to condense | Not adhesive, sets slowly (up to 24 hours), corrodes, contains mercury |
+| Amalgam | Strong in bulk, easy to condense | Not adhesive, sets slowly (24 hours; high-copper spherical alloy 10-15 minutes), corrodes, contains mercury |
 | Glass ionomer | Adhesive, releases fluoride | Weak; needs at least two intact walls |
 | Resin-modified glass ionomer | Stronger than glass ionomer | Absorbs water and expands; avoid under all-ceramic crowns |
 | Cast metal | One piece with post, rigid | Two visits, cost |
@@ -27,7 +27,7 @@ High compressive and flexural strength, dimensional stability, easy handling, sh
 - **Small defects and undercuts:** glass ionomer
 - **Very little crown left:** cast post and core
 
-At least 2 mm of sound tooth should remain beyond the core for the crown to grip.
+More than 2 mm of sound tooth should remain at the margin beyond a composite core (Dietschi et al, 2021).
 
 ## Conclusion
 

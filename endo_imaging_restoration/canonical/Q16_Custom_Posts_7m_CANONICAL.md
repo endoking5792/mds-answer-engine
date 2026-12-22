@@ -17,7 +17,7 @@ A custom post is made individually to fit the prepared canal, usually in one pie
 - Oval, flared or irregular canal
 - Under 1 mm of dentine left around the canal, where further drilling is unsafe (Baba and Goodacre, 2019)
 - One coronal wall or none (Seong, 2016)
-- Core that must be realigned
+- Core that must be realigned, or several abutments made parallel (Dietschi et al, 2021)
 
 It is unsuitable when large undercuts are present.
 
@@ -31,7 +31,7 @@ It is unsuitable when large undercuts are present.
 1. Keep about 5 mm of gutta-percha and prepare a smooth canal.
 2. Make the pattern or impression.
 3. Cast the post and core, with a vent for cement escape.
-4. Check passive seating, then cement it.
+4. Check passive seating, then cement.
 5. Fit a crown with a 2 mm ferrule.
 
 ## Advantages

@@ -33,7 +33,7 @@ A root-filled anterior tooth must be sealed, protected from oblique force and ma
 | Colour resistant to bleaching | Direct or indirect veneer |
 | Large loss, but half or more of the tooth and a ferrule remain; normal function | Adhesive core and crown |
 | Same loss with deep overbite or heavy function | Post, core and crown |
-| Less than half remaining or limited ferrule | Fibre or metal post, core and crown |
+| Less than half remaining or limited ferrule | Post (metal if ferrule is poor), core and crown |
 | Cannot be restored predictably | Extraction; implant or bonded bridge |
 
 (Adapted from Dietschi et al, 2021)
@@ -46,7 +46,7 @@ Remove gutta-percha and sealer to below the cervical line, as remnants in the pu
 
 ### Bleaching
 
-A barrier is placed over the root filling, and sodium perborate is sealed in the chamber. Final bonding is delayed for at least 1-2 weeks because residual oxygen reduces the bond.
+A barrier at the cementoenamel junction lowers the risk of cervical resorption (Setzer, 2021). Sodium perborate is then sealed in the chamber. Residual oxygen weakens the bond, so final bonding waits 2-3 weeks (Setzer, 2021); Dietschi et al (2021) give 1-2 up to 6-8 weeks.
 
 ### Veneer
 
@@ -66,7 +66,7 @@ A post is needed when less than half the core height remains, or when the walls 
 | Flared canal, limited ferrule or contaminated dentine | Cast post and core |
 | Metal or dark post under a translucent crown | Mask with opaquer, or avoid |
 
-A fibre post bends with dentine and usually fails by debonding. A stiff post supports the crown margin better when little tooth remains, but sends more stress to the root apex.
+A fibre post bends with dentine and usually fails by debonding; it is generally avoided when ferrule and cervical stiffness are lacking. A stiff post then supports the crown margin better, but stresses the apex more.
 
 ### Steps
 
@@ -99,4 +99,5 @@ Most intact root-filled anterior teeth need only a bonded composite, with bleach
 ## References
 
 1. Dietschi D, Bouillaguet S, Sadan A, Hargreaves KM. Restoration of the endodontically treated tooth. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.23.
-2. Baba NZ, Goodacre CJ. Contemporary restoration of endodontically treated teeth. In: Ingle's Endodontics. 7th ed. Raleigh: PMPH-USA; 2019. Ch.35.
+2. Setzer F. Bleaching procedures. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.26.
+3. Baba NZ, Goodacre CJ. Contemporary restoration of endodontically treated teeth. In: Ingle's Endodontics. 7th ed. Raleigh: PMPH-USA; 2019. Ch.35.
