@@ -26,12 +26,10 @@ L = {
  'yb_src': ('ybsin', 'must be tested for hepatitis B, hepatitis C and HIV'),
  'yb_rep': ('ybsin', 'The incident should be reported to the imme'),
  'yb_hou': ('ybsin', 'as soon as possible after the incident and ideally within an hour'),
- 'yb_hcv': ('ybsin', 'There is no PEP available till date for hepatitis C virus'),
  'yb_col': ('ybsin', 'Red bag: Infectious plastic waste'),
  'yb_10s': ('ybsin', 'lather hands for at least 10 seconds'),
  # sterilization (Singh and Sroa)
  'yb_ind': ('ybsin', 'This compact apparatus is considered indispensable'),
- 'yb_c25': ('ybsin', 'Short 25-minute cycle of sterilisation'),
  'yb_lat': ('ybsin', 'gives up its latent heat to that surface'),
  'yb_tap': ('ybsin', 'autoclave tape test or Bowie–Dick tape test'),
  'yb_bar': ('ybsin', 'there is uniform development of bars throughout'),
@@ -59,7 +57,6 @@ L = {
  'yb_msd': ('wei', 'Material Safety Data Sheets'),
  'yb_gua': ('sik', 'guarantees sterilization of inside of all hollow devices'),
  'yb_nod': ('sik', 'Never clean the handpiece with boiling water, chemical solution, ultrasonic cleaner'),
- 'yb_arg': ('sik', 'Argon Laser is considered better than the other two lasers'),
  'yb_bsu': ('wei', 'nonpathogenic Bacillus stearothermophilus or Bacillus subtilis spores'),
  # Q13
  'yb_3yr': ('ybinc', 'Apical closure occurs approximately 3 years after eruption'),
@@ -68,7 +65,6 @@ L = {
  'yb_mta': ('ybinc', 'more effective and convenient than the use of calcium hydroxide'),
  'yb_thi': ('ybinc', 'especially in thin-walled roots'),
  'yb_reg': ('ybg12', 'have, of late, emerged as valuable alternatives'),
- 'yb_imm': ('wal', 'pulps have indeed been shown to be more resistant to injury'),
  'yb_acu': ('wal', 'symptoms of pulpitis do not seem to be as acute in the older patient'),
  'yb_non': ('wal', 'nonresponsive to one form of testing'),
  'yb_slo': ('wal', 'significantly slower or in impaired healing'),
