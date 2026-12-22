@@ -2,11 +2,11 @@
 
 **Marks:** 25 · long essay
 
-**Answer blueprint:** Definition → types → properties → indications and contraindications → cavity design → degassing → compaction → build-up and finishing → pulp and seal → advantages and disadvantages → views on its present place
+**Answer blueprint:** Definition → types → properties → indications → cavity design → manipulation → pulp and seal → merits → views
 
 ## Definition
 
-A direct gold restoration is made by compacting pure gold directly into the prepared cavity. Clean gold welds to itself at room temperature (cold welding), so the increments become one solid, work-hardened mass (Anusavice et al, 2013).
+A direct gold restoration is made by compacting pure gold into the prepared cavity. Clean gold welds to itself at room temperature (cold welding), giving one work-hardened mass (Anusavice et al, 2013).
 
 ## Classification
 
@@ -40,7 +40,7 @@ Ritter et al (2019) state that only foil and powdered gold are now manufactured.
 - Very large pulps, or less than 1 mm of effective dentine depth.
 - Periodontally weak teeth; root-filled teeth, generally.
 - Patients who cannot sit for long, or for whom cost is limiting.
-- Large, loaded or conspicuous restorations.
+- Large, loaded or conspicuous sites.
 
 ## Cavity design
 
@@ -50,12 +50,14 @@ Ritter et al (2019) state that only foil and powdered gold are now manufactured.
 | Depth | 0.5 mm into dentine from the DEJ in class I; 0.75 mm from cementum in class V |
 | Resistance | Flat pulpal wall at right angles to load; enamel supported by dentine |
 | Retention | Parallel or slightly converging walls, **sharp** internal line angles, small dentinal undercuts as starting points |
-| Margin | Short cavosurface bevel in enamel |
+| Margin | Short enamel bevel |
 | Convenience | Rubber dam; separation of not more than 0.5 mm in class III |
 
 (Ritter et al, 2019)
 
-The classic class V (Ferrier) form is a **trapezoid**, with the short side gingivally (Marzouk et al, 1985).
+- **Class V (Ferrier):** a **trapezoid**, with the short side gingivally (Marzouk et al, 1985).
+- **Class III** (Sikri, 2020): *Ferrier*, triangular with bevelled enamel, mainly for distal surfaces; *Loma Linda*, lingual access with butt margins, where esthetics matters; *Ingraham*, a parallelogram, for incipient lesions.
+- **Powdered gold** does not need sharp line angles, and suits butt margins (Sikri, 2020).
 
 ## Manipulation
 
@@ -84,13 +86,13 @@ The aims are to **weld** the increments and **wedge** gold into the walls, with 
 
 Tie formation between starting points → banking of walls → shoulder formation → overfilling and covering margins (paving) → surface hardening → burnishing → margination with knives and files → contouring → polishing → final burnishing.
 
-Precipitated gold should be covered with foil. It may form three-fourths to four-fifths of the bulk (Marzouk et al, 1985).
+Precipitated gold may form up to four-fifths of the bulk, veneered with foil (Marzouk et al, 1985).
 
 ## Pulp protection and seal
 
-- Effective depth 3 mm or more: no base. From 2 mm: varnish. From 1 to 2 mm: calcium hydroxide or zinc oxide eugenol subbase, varnish and a cement base.
-- Pulpal changes from condensation usually settle in 24 hours to two weeks (Marzouk et al, 1985).
-- **Sources differ on leakage.** Marzouk et al (1985) call direct gold the best-sealing permanent material, with leakage falling over time. Studies cited by Anusavice et al (2013) found leakage comparable with other materials.
+- Effective depth 3 mm or more: no base. From 2 mm: varnish. From 1 to 2 mm: calcium hydroxide or zinc oxide eugenol subbase, varnish and a cement base (Marzouk et al, 1985).
+- Pulpal changes from condensation settle in 24 hours to two weeks by that account, or 4 to 5 weeks (Sikri, 2020).
+- **Sources differ on leakage.** Marzouk et al (1985) call direct gold the best-sealing permanent material. Studies cited by Anusavice et al (2013) found leakage comparable with other materials.
 
 ## Advantages and disadvantages
 
@@ -104,21 +106,22 @@ Precipitated gold should be covered with foil. It may form three-fourths to four
 
 ## Views on its place today
 
-**For:** few direct materials match its stability at the margin. In a small, accessible lesion it is conservative and very durable, and it remains the neatest way to repair a casting margin.
+**For:** few direct materials match its marginal stability. In a small, accessible lesion it is conservative and durable, and it repairs casting margins neatly.
 
-**Against:** glass ionomer and composite restore the same lesions faster, in tooth colour and with adhesion. Few dentists are trained in the technique, and controlled trials are lacking.
+**Against:** glass ionomer and composite restore the same lesions faster, in tooth colour and with adhesion. Few dentists are trained in it; controlled trials are lacking.
 
-**Possible re-emergence:** a direct gold and composite 'sandwich', with gold at the cervical margin of a class II cavity, has been suggested (Henry, 2022), but it is unproven.
+**Possible re-emergence:** a gold and composite 'sandwich', with gold at the cervical margin of a class II cavity, is suggested but unproven (Henry, 2022).
 
-**My view:** direct gold should not be a routine material. It should remain an option for a skilled operator, a small lesion with light load, a sound pulp and periodontium, and a patient who accepts the colour.
+**My view:** direct gold should not be routine. It remains an option for a skilled operator, a small lightly loaded lesion, a sound pulp and periodontium, and a patient who accepts the colour.
 
 ## Conclusion
 
-Direct gold is an excellent material with a narrow use. Its results depend on clean gold, a dry field, a precise cavity and careful compaction.
+Direct gold is an excellent material with a narrow use. It needs clean gold, a dry field, a precise cavity and careful compaction.
 
 ## References
 
 1. Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. St Louis: Elsevier Saunders; 2013.
 2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. New Delhi: Ishiyaku EuroAmerica/AITBS; 1985.
 3. Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019.
-4. Henry DB. A clinical presentation of the direct gold/composite sandwich restoration. Oper Dent. 2022;47(2):123-130. PMID 35289905.
+4. Sikri VK. Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020 (eBook edition). Ch.15 Direct filling gold.
+5. Henry DB. A clinical presentation of the direct gold/composite sandwich restoration. Oper Dent. 2022;47(2):123-130. PMID 35289905.

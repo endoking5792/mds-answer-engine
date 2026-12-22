@@ -2,7 +2,7 @@
 
 **Marks:** 20 · long essay
 
-**Answer blueprint:** Definition → irritants at each stage → hazards of alloys → effective depth and pulp reaction → protective bases → classes of cast material → choice by clinical need → conclusion
+**Answer blueprint:** Irritants at each stage → hazards of alloys → effective depth → protective bases → classes of cast material → choice by need
 
 ## Introduction
 
@@ -26,9 +26,9 @@
 
 ### Hazards of the alloys
 
-- **Nickel** is a potent allergen. Take a history, and patch test if allergy is suspected.
-- **Beryllium** causes chronic lung disease, mainly in technicians who grind the alloy.
-- **Ceramics** are the least toxic cast materials (Marzouk et al, 1985).
+- **Nickel** is the most potent metal allergen (Marzouk et al, 1985). About 22% of women and under 10% of men are allergic (Ritter et al, 2019). Take a history, and patch test before using the alloy.
+- **Beryllium** causes chronic lung disease in technicians who grind the alloy. Ventilation and a mask are needed (Ritter et al, 2019).
+- **Ceramics** are the least toxic (Marzouk et al, 1985).
 
 ### Effective depth and pulp reaction
 
@@ -54,14 +54,18 @@
 (Marzouk et al, 1985)
 
 - Place the base **before** the impression or direct pattern, and lock it with a small undercut.
-- Do not let the luting cement act as the base: the thin mix is more acidic and is forced into the dentine.
+- Do not let the thin luting mix act as the base: it is more irritant and is forced into dentine.
 
-These rules come from an older text. Today varnish is rarely used, resin-modified glass ionomer or a dentine sealer is preferred, and calcium hydroxide is kept for the deepest spots.
+These rules are old. **Current advice**, written mainly for direct metallic restorations, replaces varnish with a dentine sealer (Ritter et al, 2019):
+
+- 2 mm or more of remaining dentine: seal only;
+- 0.5 to 2 mm: resin-modified glass ionomer base;
+- less than 0.5 mm: calcium hydroxide, covered by resin-modified glass ionomer.
 
 ### Other biologic requirements
 
 - Cut under water spray with light pressure.
-- Keep margins supragingival where possible, on sound tooth, with a cleansable contour.
+- Keep margins supragingival where possible, cleansable, and clear of the biologic width.
 - Protect the prepared tooth with a well-fitting temporary restoration.
 - Adjust the occlusion carefully.
 
@@ -75,7 +79,7 @@ Marzouk et al (1985) group cast materials into five classes.
 | II | Lower gold alloys | Economy, low corrosion risk | Same preparation; more tarnish below 40% gold |
 | III | Silver-palladium | Economy, bulky margins possible | Low-sulphur diet, no contact with amalgam, regular polishing |
 | IV | Base metal (nickel or cobalt-chromium) | Economy, stiffness needed | Check occlusion regularly; nickel allergy |
-| V | Cast ceramics | Appearance; enough tooth structure | More axial reduction, rounded internal form |
+| V | Cast ceramics | Appearance; plaque control is difficult; enough tooth structure | More axial reduction, rounded internal form |
 
 ### Gold alloys by type
 
@@ -112,3 +116,4 @@ A cast restoration should protect the pulp at every stage, with bases chosen by 
 ## References
 
 1. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. New Delhi: Ishiyaku EuroAmerica/AITBS; 1985.
+2. Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019.

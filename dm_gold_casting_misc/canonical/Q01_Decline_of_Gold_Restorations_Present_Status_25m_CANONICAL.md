@@ -2,7 +2,7 @@
 
 **Marks:** 25 · long essay
 
-**Answer blueprint:** Definition and forms → is there a decline? → causes → critical look at each cause → clinical performance → comparison with alternatives → present status and indications → limitations of the evidence → future → conclusion
+**Answer blueprint:** Is there a decline? → causes → critical appraisal → clinical performance → alternatives → present status → limits of evidence → future
 
 ## Introduction
 
@@ -10,7 +10,7 @@ Gold restorations are of two kinds: **cast gold** (inlays, onlays, partial and f
 
 ## Is there a decline?
 
-**Yes, in use. No, in clinical performance.** Textbooks agree that use of both forms has fallen:
+**Yes, in use. No, in performance.** Textbooks agree that both forms have declined:
 
 - cast gold has declined significantly, mainly because of the profession's preoccupation with esthetics, and also because of cost (Ritter et al, 2019);
 - gold foil has declined because of the time and skill it needs (Craig and Powers, 2002).
@@ -30,12 +30,10 @@ None of these sources gives failure of the material as the reason.
 
 ## Critical appraisal of the causes
 
-- **Esthetics** is a valid objection for visible surfaces. It is weak for second molars and for conservative onlays whose margins do not show.
+- **Esthetics** is a valid objection only for visible surfaces, not for second molars.
 - **Cost** is higher at the start. Fan et al (2013) argue that fewer remakes offset it by preserving tooth structure and pulp vitality.
 - **Tooth conservation** cuts both ways. A bonded composite needs no taper or retentive form. However, gold can be used in thin section, so it needs less occlusal reduction than ceramic.
 - **Skill** affects the alternatives too. Bonded ceramic and posterior composite are also technique sensitive.
-
-The decline is therefore driven largely by demand and economics.
 
 ## Clinical performance
 
@@ -54,17 +52,17 @@ The two long-term studies differ widely at 30 years. The patients, operators and
 - In a 20-year randomized trial, survival was 69% for gold and 53% for CAD/CAM ceramic partial crowns. The difference was **not significant**, but gold kept better margins (Cieplik et al, 2025).
 - In a retrospective study of student-placed restorations, annual failure was 0.7% for gold and 0.5% for ceramic. Ceramic failed mainly by fracture, and gold mainly by endodontic complications (Krug et al, 2024).
 
-So gold remains the standard for durability, but well-made bonded ceramic now comes close to it.
+So gold remains the standard for durability, but well-made bonded ceramic now comes close to it. Fan et al (2013) also note that some studies dispute the claim that gold lasts longest.
 
-**Direct gold** can last a lifetime when technique and home care are good (Ritter et al, 2019). This rests on clinical experience more than on trials.
+**Direct gold** can last a lifetime when technique and home care are good (Ritter et al, 2019). This rests on experience more than trials.
 
 ## Comparison with the alternatives
 
 | Feature | Cast gold | Ceramic | Direct composite |
 |---|---|---|---|
 | Appearance | Poor | Excellent | Good |
-| Fracture | Rare; deforms | May fracture | May chip or fracture |
-| Wear of opposing tooth | Low | Can be high if rough | Low |
+| Fracture | Rare (Fan et al, 2013) | May fracture | May chip or fracture |
+| Wear of opposing tooth | Similar to enamel (Fan et al, 2013) | Can be high if rough | Low |
 | Margins | Can be burnished | Cannot be burnished | Finished directly |
 | Visits | Two or more | One (chairside CAD/CAM) or two | One |
 | Retention | Preparation form and cement | Largely bonding | Bonding |
@@ -78,6 +76,7 @@ Gold is now a **selective**, not a routine, material. It is still used by clinic
 
 - posterior teeth outside the esthetic zone (Fan et al, 2013);
 - heavy occlusal load, as it has done better than all-ceramic under bruxism (Fan et al, 2013);
+- weakened or root-filled posterior teeth that need an onlay, and partial denture abutments (Ritter et al, 2019);
 - cuspal coverage where occlusal clearance is small;
 - subgingival or dentine margins where bonding is unreliable;
 - patients who accept the colour and want longevity.
@@ -89,9 +88,8 @@ Gold is now a **selective**, not a routine, material. It is still used by clinic
 
 **Where gold is not suitable**
 
-- visible areas in patients concerned with appearance;
-- high caries activity that is not controlled;
-- limited finances;
+- visible areas in patients concerned with appearance, or limited finances;
+- cast gold: uncontrolled high caries activity, young patients with large pulps, and small lesions, where composite or amalgam is preferred (Ritter et al, 2019);
 - for direct gold, large pulps, periodontally weak teeth and patients who cannot sit for long appointments.
 
 ## Limits of the evidence
@@ -101,8 +99,8 @@ Most long-term gold studies are retrospective and come from skilled operators an
 ## Future
 
 - Digital wax patterns and milling may reduce laboratory steps.
-- A direct gold and composite 'sandwich', with gold at the gingival margin of a class II cavity, has been proposed (Henry, 2022). It is an idea supported by case illustrations, not a proven method.
-- The skill should still be taught, because existing gold restorations need maintenance and repair.
+- A direct gold and composite 'sandwich', with gold at the gingival margin of a class II cavity, has been proposed (Henry, 2022). It is not yet proven.
+- The skill should still be taught, to maintain and repair existing gold.
 
 ## Conclusion
 
