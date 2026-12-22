@@ -3,7 +3,8 @@
 ## Progress
 - [x] _QUESTIONS.md (25 answers planned)
 - [x] Q01 75m
-- [ ] Q02 50m (next)
+- [x] Q02 50m
+- [ ] Q03 50m (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
