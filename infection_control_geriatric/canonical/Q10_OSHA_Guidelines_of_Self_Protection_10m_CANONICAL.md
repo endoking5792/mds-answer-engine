@@ -6,7 +6,7 @@
 
 **OSHA** is the Occupational Safety and Health Administration of the United States. Its mandate is to protect workers, and dental practice owners must meet its standards (Boyce and Mull, 2008). The CDC gives recommendations; OSHA makes legal regulations.
 
-**Bloodborne Pathogens Standard.** Issued in 1991 and revised in 2001 (Weine, 2004). It treats all blood and saliva in dentistry as infectious.
+**Bloodborne Pathogens Standard.** Issued in 1991 (Weine, 2004) and revised in 2001. It treats all blood and saliva in dentistry as infectious.
 
 **Main requirements**
 
