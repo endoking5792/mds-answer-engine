@@ -6,7 +6,7 @@
 
 ## Introduction
 
-Albert H. Munsell, an American artist, arranged colour in three dimensions: hue, value and chroma. They may be pictured as a cylinder or sphere. Value is the vertical axis, hue runs around the circumference, and chroma increases outward from the axis (Ontiveros and Paravina, 2019).
+Albert H. Munsell, an American artist, arranged colour in three dimensions: hue, value and chroma. They form a solid. Value is the vertical axis, hue runs around the circumference, and chroma increases outward from the axis (Ontiveros and Paravina, 2019).
 
 ## Hue
 
@@ -14,12 +14,12 @@ Hue is the quality that distinguishes one colour family from another, such as re
 
 ## Value
 
-Value is lightness, from black at the bottom of the axis to white at the top. It has no hue of its own. It is the most important dimension in shade matching, because the eye detects differences in value most readily (Chu et al, 2010).
+Value is lightness, from black (0) at the bottom of the axis to white (10) at the top. It has no hue of its own. It is the most important dimension in shade matching, because the eye detects differences in value most readily (Chu et al, 2010).
 
 - Bleaching raises value.
 - Too low a value makes a restoration look grey.
 - Too high a value makes it look chalky and artificial.
-- Thick enamel generally looks higher in value than thin enamel.
+- Thick natural enamel looks higher in value than thin enamel, but a thick layer of enamel composite looks grey (Torres and Zanatta, 2020).
 
 ## Chroma
 
@@ -37,21 +37,22 @@ Chroma is the strength or saturation of a hue. In teeth it is supplied mainly by
 
 ## Clinical application
 
-1. Choose value first, with half-closed eyes or a value-ordered guide.
+1. Choose value first, with a value-ordered guide, by squinting, or on a greyscale photograph.
 2. Choose chroma from tabs of that value.
 3. Check whether the tooth is more yellow or more red.
-4. Use dentin shades for hue and chroma, and enamel shades for value and translucency.
-5. Remember that a tint affects more than one dimension. A violet modifier reduces yellow, and also lowers value.
+4. Use dentin shades for hue and chroma, and thin enamel shades for translucency.
+5. A violet modifier, the complement of yellow, reduces yellow and lowers value.
 6. Verify under more than one light.
 
-These three dimensions do not describe appearance completely. Translucency, opalescence, fluorescence, gloss and texture must be recorded as well.
+These three dimensions do not describe appearance completely. Translucency, which Chu et al (2010) add as a fourth dimension, opalescence, gloss and texture must also be recorded.
 
 ## Conclusion
 
-Hue names a colour, value gives its lightness, and chroma gives its strength. In clinical matching, value has first priority, followed by chroma and then hue.
+Hue names a colour, value gives its lightness and chroma its strength. Value has first priority in matching.
 
 ## References
 
 1. Ontiveros JC, Paravina RD. Colour and shade matching in restorative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.17.
 2. Paravina RD. Understanding color. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.10.
 3. Chu SJ, Devigus A, Paravina RD, Mieleszko AJ. Fundamentals of Color: Shade Matching and Communication in Esthetic Dentistry. 2nd ed. Hanover Park, IL: Quintessence; 2010.
+4. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.

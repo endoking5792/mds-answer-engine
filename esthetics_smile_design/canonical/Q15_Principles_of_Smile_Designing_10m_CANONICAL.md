@@ -6,17 +6,18 @@
 
 ## Definition
 
-Smile designing is the planning of teeth and gingiva so that they harmonize with the lips, face and occlusion.
+Smile designing plans teeth and gingiva to harmonize with the lips, face and occlusion.
 
 ## 1. Facial principles
 
-The incisal plane is parallel to the interpupillary line. The dental midline is vertical and centred with the philtrum.
+The incisal plane is parallel to the interpupillary line. The dental midline is centred with the philtrum; a deviation above 2 mm needs correction (Sikri, 2020).
 
 ## 2. Lip and phonetic principles
 
 - At rest, 1 to 5 mm of the maxillary incisors is seen (Hammond et al, 2018).
 - The incisal edges follow the lower lip, forming the smile arc.
 - In "f" and "v" sounds they meet the wet-dry line of the lower lip.
+- Small, equal buccal corridors frame the smile.
 
 ## 3. Incisal edge position
 
@@ -29,11 +30,12 @@ This is the key to the design. It is decided by esthetics, phonetics, anterior g
 | Central incisors | Dominant mirror images |
 | Width-to-length | 75 to 80 per cent |
 | Golden proportion | Each tooth appears 62 per cent of the one mesial to it |
+| Golden percentage | Central 25, lateral 15, canine 10 per cent of intercanine width (Sikri, 2020) |
 | Recurring proportion | A constant ratio of 62 to 80 per cent, usually 70 |
 | Contacts | About 50, 40 and 30 per cent of tooth length, moving apically |
 | Embrasures and inclination | Increase distally |
 
-These values are from Ward et al (2018). They vary between populations, and no single proportion is universal (Özdemir and Özdemir, 2024).
+The other values are from Ward et al (2018). No single proportion is universal (Özdemir and Özdemir, 2024).
 
 ## 5. Gingival principles
 
@@ -48,20 +50,19 @@ Rounded angles and open embrasures look young, whereas flat edges and closed emb
 
 ## 7. Principles of treatment
 
-1. Control disease and listen to the patient.
-2. Record photographs, models and shade.
-3. Design on a wax-up or digitally.
-4. Test with an intraoral mock-up.
-5. Choose the least invasive treatment: movement, bleaching, contouring, composite, veneers and then crowns.
-6. Preserve anterior guidance and cleansable contours.
+1. Control disease and record the patient's wishes, photographs and shade.
+2. Design on a wax-up or digitally, and test with a mock-up.
+3. Choose the least invasive treatment: movement, bleaching, contouring, composite, veneers and then crowns.
+4. Preserve anterior guidance and cleansable contours.
 
 ## Conclusion
 
-Smile design moves from face to lips, gingiva and teeth. Numbers give a framework, but individuality, function, tissue health and the patient's approval decide the final form.
+Numbers give a framework, but function, tissue health, individuality and the patient's approval decide the final form.
 
 ## References
 
-1. Hammond BD, Frazier KB, Oquendo A, Goldstein RE. Restorative treatment of diastema. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.26.
-2. Ward DH, Chu SJ, Stappert CFJ. Proportional smile design. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.9.
-3. Özdemir H, Özdemir M. Evaluation of the parameters related to the golden ratio in the teeth of individuals from different countries: a systematic review and meta-analysis. J Prosthet Dent. 2024;132(4):726-734. PMID 37932181.
-4. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.
+1. Sikri VK. Esthetics and smile designing. In: Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020. Ch.25.
+2. Hammond BD, Frazier KB, Oquendo A, Goldstein RE. Restorative treatment of diastema. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.26.
+3. Ward DH, Chu SJ, Stappert CFJ. Proportional smile design. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.9.
+4. Özdemir H, Özdemir M. Evaluation of the parameters related to the golden ratio in the teeth of individuals from different countries: a systematic review and meta-analysis. J Prosthet Dent. 2024;132(4):726-734. PMID 37932181.
+5. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.

@@ -6,14 +6,15 @@
 
 ## Definition
 
-Illusion is the control of shape, position and colour so that a tooth appears different in size or form from its real dimensions. It is used when space, occlusion or gingival level prevents an ideal tooth.
+Illusion is the control of shape, position and colour so that a tooth appears different from its real dimensions.
 
 ## Principles
 
 - Light and prominent areas seem to advance, and dark or depressed areas recede.
 - Vertical lines suggest length, and horizontal lines suggest width.
+- The flat labial area between the line angles reflects light and sets the apparent size. Making these areas equal makes unequal teeth look alike, which is the "law of the face" (Huhtala et al, 2020).
 
-Goldstein et al (2018a) group the techniques as shaping and contouring, arrangement of teeth, and staining.
+Techniques are contouring, arrangement of teeth and staining (Goldstein et al, 2018a).
 
 ## Altering apparent width
 
@@ -53,9 +54,10 @@ Illusion cannot hide a gross discrepancy. Overcontouring for the sake of appeara
 
 ## Conclusion
 
-Illusion makes use of light, line and colour to correct what cannot be corrected in actual size. It is planned on a wax-up or mock-up without harm to function.
+Illusion uses light, line and colour to correct what cannot be corrected in actual size.
 
 ## References
 
-1. Goldstein RE, Kim JJ, Adar P, Mieleszko A. Creating esthetic restorations through special effects. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.8. (2018a)
-2. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.
+1. Huhtala MFRL, Pagani C, Torres CRG, Vallittu PK, Matinlinna JP. Aesthetic veneers: what are they and how to handle them? In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.17.
+2. Goldstein RE, Kim JJ, Adar P, Mieleszko A. Creating esthetic restorations through special effects. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.8. (2018a)
+3. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.
