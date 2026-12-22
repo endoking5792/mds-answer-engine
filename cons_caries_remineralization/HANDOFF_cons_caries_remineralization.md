@@ -17,6 +17,7 @@
 - [x] Q13 10m
 - [x] Q14 10m
 - [x] Q16 10m
+- [x] Q15 10m
 - [ ] Q17 chemo-mechanical caries removal (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.

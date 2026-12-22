@@ -36,7 +36,7 @@ Record medical history, drugs, diet, dexterity, salivary flow, dentures and abil
 | **Becoming frail** | Add flow testing, 5000 ppm paste and an electric brush |
 | **Dependent** | Written oral care plan; carer brushing; 5000 ppm paste or varnish every 3 months |
 
-Fluoride is the mainstay (Walls and Pretty, 2016). Teaching carers alone has not worked well (Kidd and Fejerskov, 2016). Ask the physician about sugar-free or less drying medicines.
+Fluoride is the mainstay (Walls and Pretty, 2016). Teaching carers alone has not worked well (Kidd and Fejerskov, 2016). Ask the physician about sugar-free, less drying medicines.
 
 ### 2. Arrest
 
@@ -45,13 +45,13 @@ Keep accessible lesions clean and apply varnish or **38% SDF**. In adults over 6
 ### 3. Restoration
 
 - Use **glass ionomer** for most root lesions; atraumatic hand excavation suits home visits.
-- Use composite where appearance matters and isolation is good.
+- Use composite where appearance matters.
 - **Repair rather than replace** restorations.
 - Preserve strategic teeth; eight units of posterior support are generally sufficient (Walls and Pretty, 2016).
 
 ### 4. Recall
 
-Every 3 months in high-risk patients, checking clasps and denture hygiene.
+Every 3 months in high-risk patients, checking clasps and dentures.
 
 ## Conclusion
 
