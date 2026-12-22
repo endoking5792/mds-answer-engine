@@ -139,7 +139,7 @@ Unworn, sharp or irregular enamel is reshaped after study of models and marking 
 
 For the walking bleach, the root filling is first cut back 1 to 2 mm apical to the clinical crown and sealed with resin-modified glass ionomer. Yellow and brown teeth respond better than blue-grey ones.
 
-Bonding is delayed for at least a week after bleaching, and lightening lasts about 1 to 3 years (Heymann and Ritter, 2019).
+Bonding is delayed for one to two weeks after bleaching. Lightening lasts about 1 to 3 years (Heymann and Ritter, 2019).
 
 ### 3. Microabrasion, macroabrasion and resin infiltration
 
@@ -170,7 +170,7 @@ These suit a young patient or a single tooth and need one visit. A window prepar
 
 **Case selection.** Indications are discolouration that has resisted bleaching, malformed or short teeth, diastemas and defective labial restorations. Huhtala et al (2020) list bruxism, edge-to-edge occlusion, severe loss of crown structure, active caries, periodontal disease and marked labial inclination as contraindications.
 
-**Preparation.** Enamel on the upper central incisor is only 0.5 to 0.7 mm thick cervically, against 1.1 to 1.4 mm in the middle third (Huhtala et al, 2020). Reduction is therefore controlled with depth cuts or a silicone guide, at about 0.6 mm facially, in three planes that follow the labial convexity, and less near the gingiva. The tooth is viewed from the side as well as the front, so that no dark proximal area is left exposed. The margin is a fine chamfer, supragingival where esthetics allows. It stops just facial to the contact but goes further into the contact when the tooth is dark. The incisal edge has one of three forms:
+**Preparation.** Enamel on the upper central incisor is only 0.5 to 0.7 mm thick cervically, against 1.1 to 1.4 mm in the middle third (Huhtala et al, 2020). Reduction is therefore controlled with depth cuts or a silicone guide, at 0.5 to 0.75 mm midfacially and 0.3 to 0.5 mm at the gingival margin, in three planes that follow the labial convexity. The tooth is viewed from the side as well as the front, so that no dark proximal area is left exposed. The margin is a fine chamfer, supragingival where esthetics allows. It stops just facial to the contact but goes further into the contact when the tooth is dark. The incisal edge has one of three forms:
 
 - *window,* which leaves the edge intact;
 - *butt joint,* with at least 1 mm of incisal reduction;

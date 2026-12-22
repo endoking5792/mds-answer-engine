@@ -2,7 +2,7 @@
 
 **Marks:** 10 · short note
 
-**Answer blueprint:** Definition → facial → lip and phonetic → incisal edge → dental → gingival → colour → sequence → conclusion
+**Answer blueprint:** Definition → face and lips → incisal edge → teeth → gingiva → colour → sequence
 
 ## Definition
 
@@ -21,7 +21,7 @@ The incisal plane is parallel to the interpupillary line. The dental midline is 
 
 ## 3. Incisal edge position
 
-This is the key to the design. It is decided by esthetics, phonetics, anterior guidance and the border movements of the condyle (Ward et al, 2018).
+This key to the design is decided by esthetics, phonetics, anterior guidance and the border movements of the condyle (Ward et al, 2018).
 
 ## 4. Dental principles
 
@@ -31,22 +31,23 @@ This is the key to the design. It is decided by esthetics, phonetics, anterior g
 | Width-to-length | 75 to 80 per cent |
 | Golden proportion | Each tooth appears 62 per cent of the one mesial to it |
 | Golden percentage | Central 25, lateral 15, canine 10 per cent of intercanine width (Sikri, 2020) |
-| Recurring proportion | A constant ratio of 62 to 80 per cent, usually 70 |
-| Contacts | About 50, 40 and 30 per cent of tooth length, moving apically |
-| Embrasures and inclination | Increase distally |
+| Recurring proportion | Constant ratio, 62 to 80 per cent, usually 70 |
+| Contacts | 50, 40 and 30 per cent of tooth length, moving apically |
+| Incisal embrasures | Enlarge distally |
+| Axial inclination | Crowns lean mesially, increasingly from central incisor to canine (Sikri, 2020) |
 
-The other values are from Ward et al (2018). No single proportion is universal (Özdemir and Özdemir, 2024).
+Other values: Ward et al (2018). No single proportion is universal (Özdemir and Özdemir, 2024).
 
 ## 5. Gingival principles
 
 - Tissue is healthy and symmetrical.
 - The lateral incisor margin is 0.5 to 1 mm coronal to that of the central incisor and canine.
-- The central incisor zenith is about 1 mm distal to its long axis.
+- The central incisor zenith is about 1 mm distal to its axis.
 - Papillae fill the embrasures.
 
 ## 6. Character, texture and colour
 
-Rounded angles and open embrasures look young, whereas flat edges and closed embrasures look old. Surface texture, cervical to incisal colour gradation and translucency are copied from natural teeth (Heymann and Ritter, 2019).
+Rounded angles and open embrasures look young; flat edges and closed embrasures look old. Surface texture, cervical to incisal colour gradation and translucency are copied from natural teeth (Heymann and Ritter, 2019).
 
 ## 7. Principles of treatment
 

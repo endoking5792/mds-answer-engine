@@ -70,7 +70,7 @@ Colour difference is given as ΔE. In a review of 48 studies, more than half too
 
 ## Application in restorative dentistry
 
-- **Direct composite:** a dentin shade supplies chroma, and an enamel shade gives value and translucency.
+- **Direct composite:** a dentin shade supplies chroma, and a thin enamel shade gives translucency. A thick layer of enamel composite looks grey and lowers value, unlike thick natural enamel (Torres and Zanatta, 2020).
 - **Ceramic veneers and crowns:** the target shade and the stump shade are both sent, because thin ceramic shows what lies beneath.
 - **Discoloured teeth:** bleaching first reduces the need for masking. Bonding waits one to two weeks.
 - **Posterior teeth:** a slightly different shade can be useful, because it makes margins easier to identify during finishing and removal.
@@ -98,3 +98,4 @@ Colour gives a restoration its natural place in the smile. Good shade selection 
 5. Chu SJ, Devigus A, Paravina RD, Mieleszko AJ. Fundamentals of Color: Shade Matching and Communication in Esthetic Dentistry. 2nd ed. Hanover Park, IL: Quintessence; 2010.
 6. Vitai V, Németh A, Teutsch B, et al. Color comparison between intraoral scanner and spectrophotometer shade matching: a systematic review and meta-analysis. J Esthet Restor Dent. 2025;37(2):361-377. PMID 39248580.
 7. Khashayar G, Bain PA, Salari S, et al. Perceptibility and acceptability thresholds for colour differences in dentistry. J Dent. 2014;42(6):637-644. PMID 24334221.
+8. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.

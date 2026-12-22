@@ -33,7 +33,7 @@ When a diastema is closed, the original positions of the line angles are kept so
 
 The two central incisors should be mirror images of each other.
 
-Proportion is judged by the apparent width of the teeth when they are viewed straight on, because the arch curves away from the observer. In the golden proportion each tooth appears about 60 per cent as wide as the tooth mesial to it. It is a guide and not a law: only 17 per cent of people were reported to show it naturally, and a recurring proportion of 70 per cent was preferred in another study (Heymann and Ritter, 2019). A meta-analysis of 26 articles and 3786 individuals likewise did not support the golden proportion as a universal standard (Özdemir and Özdemir, 2024).
+Proportion is judged by the apparent width of the teeth when they are viewed straight on, because the arch curves away from the observer. In the golden proportion each tooth appears about 62 per cent as wide as the tooth mesial to it. It is a guide and not a law: only 17 per cent of people were reported to show it naturally, and a recurring proportion of 70 per cent was preferred in another study (Heymann and Ritter, 2019). A meta-analysis of 26 articles and 3786 individuals likewise did not support the golden proportion as a universal standard (Özdemir and Özdemir, 2024).
 
 The width-to-length ratio matters more for a single tooth. Advised ratios are 0.80 for maxillary central incisors and 0.75 for lateral incisors.
 
@@ -81,7 +81,6 @@ Body dysmorphic disorder should be recognized before elective esthetic treatment
 | Feature | Usual guide |
 |---|---|
 | Average mesiodistal widths | Central 8.5 mm, lateral 6.5 mm, canine 7.5 mm |
-
 | Contact (connector) length | 50, 40 and 30 per cent of the tooth length, from the central pair distally |
 | Incisal embrasures | Enlarge distally |
 | Axial inclination | Crowns lean towards the midline, increasingly from central incisor to canine |
@@ -144,7 +143,6 @@ About 8 per cent of men and 0.5 per cent of women have a colour vision deficienc
 
 ## Choice of treatment
 
-
 | Problem | First choices | More invasive choices |
 |---|---|---|
 | Extrinsic stain | Prophylaxis, habit advice | Bleaching |
@@ -190,7 +188,7 @@ Bleaching is the use of a chemical agent to oxidize organic pigment in the tooth
 
 **Nightguard vital bleaching.** Carbamide peroxide at 10 to 15 per cent is worn in a custom tray, usually overnight for 1 to 2 weeks. Ten per cent carbamide peroxide yields about 3 per cent hydrogen peroxide. One arch is treated at a time so that the other serves as a comparison. Sensitivity and gingival irritation are usually transient. Tetracycline stains may need several months, and blue-grey stains respond least.
 
-Bonding is delayed for at least one week after bleaching. Lightening lasts about 1 to 3 years, so the patient should expect to repeat it (Heymann and Ritter, 2019).
+Bonding is delayed for one to two weeks after bleaching. Lightening lasts about 1 to 3 years, so the patient should expect to repeat it (Heymann and Ritter, 2019).
 
 ### Microabrasion and macroabrasion
 
@@ -231,24 +229,24 @@ These are completed in one visit, and suit young patients or a single discoloure
 
 Indirect veneers are less sensitive to operator technique, look better where several teeth are treated, and typically last much longer than direct ones.
 
-**Preparation.** An intra-enamel preparation is usually indicated to make space for the material, remove the fluoride-rich outer enamel that resists etching, create a definite margin and avoid overcontouring. Reduction is about 0.6 mm facially and at least 1 mm incisally when the incisal edge is covered.
+**Preparation.** An intra-enamel preparation is usually indicated to make space for the material, remove the fluoride-rich outer enamel that resists etching, create a definite margin and avoid overcontouring. Reduction is 0.5 to 0.75 mm midfacially, 0.3 to 0.5 mm at the gingival margin, and at least 1 mm incisally when the edge is covered.
 
 - *Butt-joint incisal design:* used routinely where there is no incisal defect.
 - *Incisal-lapping design:* used when the tooth needs lengthening or an incisal defect must be restored.
 
 Margins stay in enamel and, where possible, at or above the gingival crest. Preparation into dentin is linked with most debonding, marginal staining and sensitivity.
 
-**No-preparation veneers** suit teeth that are inherently undercontoured. In other teeth they produce bulk and poor emergence. A recent review reported survival of about 97 per cent for no-preparation and 92 per cent for conventional veneers, but case selection differs (Hameed et al, 2025).
+**No-preparation veneers** suit teeth that are inherently undercontoured. In other teeth they produce bulk and poor emergence. A recent review reported survival of about 97 per cent for no-preparation and 92 per cent for conventional veneers, from only four trials (Hameed et al, 2025).
 
-**Bonding.** The veneer is tried in with water or try-in paste. Its inner surface is etched with hydrofluoric acid and silanated. A light-cured resin cement is preferred because it is more colour stable and gives longer working time. Retention comes mainly from the etched porcelain surface.
+**Bonding.** The veneer is tried in with water or try-in paste. Its inner surface is etched with hydrofluoric acid and silanated. A light-cured resin cement is preferred because it is more colour stable and gives longer working time.
 
-**Longevity.** Feldspathic veneers had an estimated survival of 95.7 per cent at 5 years (Layton et al, 2012). A chipped veneer can often be repaired with composite after porcelain etching under rubber dam and silanation.
+**Longevity.** Feldspathic veneers had an estimated survival of 95.7 per cent at 5 years (Layton et al, 2012). Small chips are recontoured and polished. Larger breaks are repaired with composite after porcelain etching under rubber dam and silanation. Large fractures need a new veneer.
 
 ## Tooth-coloured crowns
 
 Full crowns are reserved for teeth with extensive loss of structure, large failed restorations, or severe discolouration that a veneer cannot hide. They mask better, but at a higher cost in tooth structure.
 
-The ceramic is chosen by load and translucency. Leucite glass ceramic suits anterior crowns and veneers, lithium disilicate also suits premolar crowns, and zirconia is used mainly for posterior crowns because high translucency is lacking. Bruxism is a contraindication for most ceramics (Anusavice et al, 2013).
+Leucite glass ceramic suits anterior crowns and veneers, lithium disilicate also suits premolar crowns, and zirconia is used mainly for posterior crowns because high translucency is lacking. Bruxism is a contraindication for most ceramics (Anusavice et al, 2013).
 
 ## Posterior tooth-coloured restorations
 
@@ -275,7 +273,6 @@ An etched porcelain veneer should last 10 to 15 years or longer (Heymann and Rit
 Common failures and their prevention are:
 
 - *lifeless appearance:* avoid excess opacity by layering;
-
 - *bulky contour and inflamed gingiva:* give adequate reduction and correct emergence;
 - *fracture or debonding:* control guidance, isolate well and bond to enamel;
 - *patient dissatisfaction:* explore expectations with a mock-up and written consent.

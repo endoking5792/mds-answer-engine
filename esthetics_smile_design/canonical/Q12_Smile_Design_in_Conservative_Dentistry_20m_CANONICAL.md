@@ -37,7 +37,7 @@ Record the patient's complaint and expectation, medical and dental history, and 
 | Golden percentage (Sikri, 2020) | Central 25, lateral 15 and canine 10 per cent of the width between the distal surfaces of the canines |
 | Contact lengths | 50, 40 and 30 per cent of the tooth length |
 | Embrasures | Enlarge distally |
-| Axial inclination | Increases distally |
+| Axial inclination (Sikri, 2020) | Crowns lean towards the midline, increasingly from central incisor to canine |
 
 ### Gingiva
 
@@ -72,7 +72,7 @@ Texture, cervical to incisal gradation, and incisal translucency are copied from
 
 **Illusion** is a further conservative aid. Bringing line angles together narrows a tooth, separating them widens it, and strong horizontal features shorten it.
 
-Treatment is sequenced as disease control, tooth movement and gingival correction, bleaching, a wait of at least one week, bonding or veneers, and then maintenance.
+Treatment is sequenced as disease control, tooth movement and gingival correction, bleaching, a wait of one to two weeks, bonding or veneers, and then maintenance.
 
 ## Advantages
 

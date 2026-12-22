@@ -163,7 +163,7 @@ Porcelain veneers are the principal restorative treatment for several discoloure
 
 **Preparation**
 
-- Reduction is about 0.6 mm facially, controlled with depth cuts. Huhtala et al (2020) relate the depth to colour: 0.4 mm cervically and 0.5 mm elsewhere for mild stain, against 0.5 mm cervically and 0.7 to 1 mm elsewhere for severe stain.
+- Reduction is 0.5 to 0.75 mm midfacially and 0.3 to 0.5 mm at the gingival margin (Heymann and Ritter, 2019), controlled with depth cuts. Huhtala et al (2020) relate the depth to colour: 0.4 mm cervically and 0.5 mm elsewhere for mild stain, against 0.5 mm cervically and 0.7 to 1 mm elsewhere for severe stain.
 - The preparation stays in enamel where possible. Problems of debonding, marginal stain and sensitivity arise chiefly when much dentin is exposed.
 - The margin is supragingival when the lip hides it. When a dark cervical area shows, it is taken 0.1 to 0.3 mm into the sulcus.
 - A butt-joint incisal edge is used routinely, with at least 1 mm of incisal reduction. A lapping design is used when the tooth is to be lengthened.

@@ -93,7 +93,7 @@ The planned smile is now tried first and prepared for afterwards.
 
 - **Bleach, align, then bond.** Orthodontic movement and bleaching reduce the need for preparation.
 - **Preparation through the mock-up.** Depth cuts are made through the trial restoration, so enamel is removed only where the design needs space.
-- **No-preparation or minimal veneers.** These suit undercontoured teeth and spaces. Mean survival in a recent review was 97 per cent, against 92 per cent for conventional veneers, although the cases were not equivalent (Hameed et al, 2025). In teeth of normal contour they cause bulk and gingival impingement (Heymann and Ritter, 2019).
+- **No-preparation or minimal veneers.** These suit undercontoured teeth and spaces. Mean survival was 97 per cent, against 92 per cent for conventional veneers, in a review of only four trials (Hameed et al, 2025). In teeth of normal contour they cause bulk and gingival impingement (Heymann and Ritter, 2019).
 - **Direct and injection-moulded composite.** A clear index transfers the wax-up to the teeth in composite. In laboratory fatigue testing it performed between lithium disilicate, which was best, and printed composite, which was poorest (Rojas-Rueda et al, 2026).
 - **CAD/CAM and pressed ceramics.** Digital veneer workflows were judged more predictable and accurate than conventional ones in a review of 20 studies (Ahmed et al, 2024).
 - **Three-dimensional printing.** Printed veneers are accurate and quick to make, but printed resins stain (Alghauli and Alqutaibi, 2024). Printing is safest for models, indices and trial smiles.
