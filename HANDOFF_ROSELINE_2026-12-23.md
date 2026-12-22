@@ -16,7 +16,7 @@ Read, in order: this file; `SESSION_PROMPT.md` sections 2-6; `skill/dental-study
 3. Current format only: one integrated exam-ready answer plus an audit sidecar. No Explanation/Exam core split, no retrieval report, mnemonic or high-yield list in the answer.
 4. Before drafting, open the published site answers named below and skip any wording already well answered; record the site path in `_QUESTIONS.md`.
 5. Finish one answer completely (locators, answer, sidecar, clean `build_audit.py`) before starting the next, largest marks first.
-6. Run one or two agents at a time at most. Nine Opus agents in parallel used a whole 5-hour window before writing anything.
+6. (Roseline asked for ten parallel agents for the second-reader check on 23 Dec 2026.) Run one or two agents at a time at most. Nine Opus agents in parallel used a whole 5-hour window before writing anything.
 7. This repo is public: no textbook text beyond short locator phrases.
 
 Question bank: `Question Paper Bank/*_MASTER_REPOSITORY.md` in the Vault repo. The copy used so far is dated 3 Oct 2026 and has no separate "§21A"; those items are still in Endodontics §21.
@@ -25,17 +25,17 @@ Question bank: `Question Paper Bank/*_MASTER_REPOSITORY.md` in the Vault repo. T
 <!--STATE-->
 | Topic | Answers with a file | Locator check | Audit check | Unfinished |
 |---|---|---|---|---|
-| `pulp_capping_vpt` | 15 (P1, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14) | checked 434 missing 0 | clean on 15; look at: none | second-reader review done 2026-12-23; Niranjan review next |
-| `endo_regeneration_healing` | 15 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15) | checked 405 missing 0 | clean on 15; look at: none | second-reader review done 2026-12-23; Niranjan review next |
-| `cons_caries_remineralization` | 25 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25) | checked 859 missing 0 | clean on 25; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `endo_imaging_restoration` | 18 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18) | checked 413 missing 0 | clean on 18; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `matrices_contacts_contours` | 17 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17) | checked 278 missing 0 | clean on 17; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `esthetics_smile_design` | 19 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19) | checked 413 missing 0 | clean on 19; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `infection_control_geriatric` | 17 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17) | checked 379 missing 0 | clean on 17; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `instruments_nanotechnology` | 18 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18) | checked 351 missing 0 | clean on 18; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `dm_gold_casting_misc` | 20 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20) | checked 633 missing 0 | clean on 20; look at: none | drafts complete; second-reader review next |
+| `pulp_capping_vpt` | 15 (P1, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14) | checked 463 missing 0 | clean on 15; look at: none | second-reader check done 2026-12-23; Niranjan review next |
+| `endo_regeneration_healing` | 15 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15) | checked 439 missing 0 | clean on 15; look at: none | second-reader check done 2026-12-23; Niranjan review next |
+| `cons_caries_remineralization` | 25 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25) | checked 896 missing 0 | clean on 25; look at: none | second-reader check done 2026-12-23; Niranjan review next |
+| `endo_imaging_restoration` | 18 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18) | checked 474 missing 0 | clean on 18; look at: none | second-reader check done 2026-12-23; Niranjan review next |
+| `matrices_contacts_contours` | 17 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17) | checked 408 missing 0 | clean on 17; look at: none | second-reader check done 2026-12-23; Niranjan review next |
+| `esthetics_smile_design` | 19 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19) | checked 551 missing 0 | clean on 19; look at: none | second-reader check done 2026-12-23; Niranjan review next |
+| `infection_control_geriatric` | 17 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17) | checked 492 missing 0 | clean on 17; look at: none | second-reader check done 2026-12-23; Niranjan review next |
+| `instruments_nanotechnology` | 18 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18) | checked 485 missing 0 | clean on 18; look at: none | second-reader check done 2026-12-23; Niranjan review next |
+| `dm_gold_casting_misc` | 20 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20) | checked 809 missing 0 | clean on 20; look at: none | second-reader check done 2026-12-23; Niranjan review next |
 
-These drafts have not been reviewed by Niranjan or by a second reader. "Clean" means the script found every quoted phrase and matched every citation; it does not prove every statement.
+A second reader has checked every answer against the books; findings are in each topic's `audit/AUDIT_2026-12-23.md`. Niranjan has not reviewed the drafts. "Clean" means the script found every quoted phrase and matched every citation; it does not prove every statement.
 
 ## Remaining topics, in suggested order
 "Check" = published site answers to test for overlap first.

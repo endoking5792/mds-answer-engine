@@ -52,9 +52,9 @@ The two long-term studies differ widely at 30 years. The patients, operators and
 - In a 20-year randomized trial, survival was 69% for gold and 53% for CAD/CAM ceramic partial crowns. The difference was **not significant**, but gold kept better margins (Cieplik et al, 2025).
 - In a retrospective study of student-placed restorations, annual failure was 0.7% for gold and 0.5% for ceramic. Ceramic failed mainly by fracture, and gold mainly by endodontic complications (Krug et al, 2024).
 
-So gold remains the standard for durability, but well-made bonded ceramic now comes close to it. Fan et al (2013) also note that some studies dispute the claim that gold lasts longest.
+Gold remains the standard for durability, but well-made bonded ceramic now comes close. Fan et al (2013) also note that some studies dispute that gold lasts longest.
 
-**Direct gold** can last a lifetime when technique and home care are good (Ritter et al, 2019). This rests on experience more than trials.
+**Direct gold** can last a lifetime when technique and home care are good (Ritter et al, 2019). This rests mainly on experience.
 
 ## Comparison with the alternatives
 
@@ -62,9 +62,9 @@ So gold remains the standard for durability, but well-made bonded ceramic now co
 |---|---|---|---|
 | Appearance | Poor | Excellent | Good |
 | Fracture | Rare (Fan et al, 2013) | May fracture | May chip or fracture |
-| Wear of opposing tooth | Similar to enamel (Fan et al, 2013) | Can be high if rough | Low |
+| Wear of opposing tooth | Similar to enamel (Fan et al, 2013) | High if rough | Micro- and nanohybrids: more than amalgam (Rose et al, 2013) |
 | Margins | Can be burnished | Cannot be burnished | Finished directly |
-| Visits | Two or more | One (chairside CAD/CAM) or two | One |
+| Visits | Two or more | One (CAD/CAM) or two | One |
 | Retention | Preparation form and cement | Largely bonding | Bonding |
 | Repair | Direct gold or composite | Composite | Composite |
 
@@ -121,3 +121,4 @@ There is a real decline in the use of gold, caused by esthetic demand, cost, tim
 11. Cieplik F, Pfister JL, Hiller KA, Schenke IM, Schmalz G, Buchalla W, et al. Gold vs. CAD/CAM ceramic partial-crowns: 20-year randomized clinical study. Dent Mater. 2025;41(8):986-993. PMID 40517063.
 12. Krug R, Droste L, Schreiber C, Reichardt E, Krastl G, Hahn B, et al. Long-term performance of ceramic in/-onlays vs. cast gold partial crowns - a retrospective clinical study. Clin Oral Investig. 2024;28(5):298. PMID 38702521.
 13. Henry DB. A clinical presentation of the direct gold/composite sandwich restoration. Oper Dent. 2022;47(2):123-130. PMID 35289905.
+14. Rose WF Jr, Haveman CW, Davis RD. Patient evaluation and problem-oriented treatment planning. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Chicago: Quintessence; 2013. Ch.2.

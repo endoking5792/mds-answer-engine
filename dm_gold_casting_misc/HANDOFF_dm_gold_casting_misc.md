@@ -22,7 +22,6 @@
 - [x] Q18 10m
 - [x] Q19 7m
 - [x] Q20 7m
-- [ ] topic review (next)
-- [ ] topic review
+- [x] topic review and second-reader check
 
 Same file layout and commands as cons_caries_remineralization. Shared book locators are in `locators_core.py`, journal notes in `audit/_lit_notes.md`.
