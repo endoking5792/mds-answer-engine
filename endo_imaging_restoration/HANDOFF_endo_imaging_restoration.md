@@ -2,6 +2,7 @@
 
 ## Progress
 - [x] _QUESTIONS.md (18 answers planned)
-- [ ] Q01 100m endodontic radiography (next)
+- [x] Q01 100m
+- [ ] Q02 CBCT in endodontics (75m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
