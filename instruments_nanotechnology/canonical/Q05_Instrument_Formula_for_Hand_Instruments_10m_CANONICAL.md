@@ -6,7 +6,7 @@
 
 ## Definition
 
-The instrument formula is a set of three or four numbers, marked on the handle, that gives the dimensions and angles of the blade. G.V. Black devised it so that instruments could be reproduced exactly.
+The instrument formula is a set of three or four numbers, marked on the handle, that gives the dimensions and angles of the blade. G.V. Black devised it so that instruments could be reproduced.
 
 ## Units
 
