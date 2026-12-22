@@ -6,7 +6,7 @@
 
 ## Why change was needed
 
-Composite cannot be condensed against a band, so its contact depends on the matrix. A circumferential band also passes through both contacts, tends to be flat, and may deform the tooth when tightened.
+Composite cannot be condensed, so its contact depends on the matrix. A circumferential band also passes through both contacts and may deform the tooth.
 
 ## Advances
 
@@ -38,12 +38,11 @@ A shape memory polymer band has been designed by computer. It is inserted in a t
 - Ring tines can collapse the band when the box is wide.
 - A ring left too long may make the contact too tight.
 - Clear bands are thicker than the thinnest metal bands.
-- Cost is higher, and several sizes must be kept.
 - Most studies measure tightness and are short, so effects on gingiva and caries are less certain.
 
 ## Conclusion
 
-The main advance is the move from a circumferential band to a thin sectional band with a separation ring. New bands and instruments refine this method, but wedging and careful contouring are still needed.
+The main advance is the move from a circumferential band to a thin sectional band with a separation ring. Wedging and careful contouring are still needed.
 
 ## References
 
