@@ -12,6 +12,8 @@ F_EXTRA = {
  'sak': (_o('Craigs_Restorative_Dental_Materials.md'), 11, 'Sakaguchi et al, 2019'),
  'ban': (_o('Pickards_Guide_to_Minimally_Invasive_Operative_Dentistry.md'), 11, 'Banerjee and Watson, 2015'),
  'sik': (_o('Indirect_Restorations_Sikri.md'), None, 'Sikri, 2017'),
+ 'gol': (_o('Esthetics_in_Dentistry_Goldstein.md'), None, 'Goldstein et al (audit only)'),
+ 'tor': (_o('Modern_Operative_Dentistry.md'), None, 'Torres et al, 2020 (audit only)'),
  'kis': (os.path.join(_T, 'Treatment_of_Endodontic_Infections_Chapterwise/16_Chapter_16_Nonconventional_and_emerging_antimicrobials_for_r.md'), None, 'Kishen, 2022'),
  'pet': (os.path.join(_T, 'Cohen_s_Pathways_of_the_Pulp_12th_edi_Louis_H_Berman_Chapterwise/08_8_Cleaning_and_shaping_of_the_root_canal_system.md'), None, 'Peters et al, 2021'),
 }
@@ -72,4 +74,5 @@ L = {
  'c1to': ('sak','range of 1 to 100 nm'), 'cfil': ('sak','Larger primary particles are not present'), 'chyb': ('sak','large particles (0.4 to 5 μm)'), 'cvis': ('sak','below that of visible light (400 to 800 nm)'), 'c575': ('sak','ranges from 5 to 75 nm'), 'cgra': ('sak','cluster of grapes'), 'c06u': ('sak','average size of 0.6 μm'), 'cplu': ('sak','plucking of the larger fillers causes loss of gloss'), 'c007': ('sak','available commercially since 2007'), 'cone': ('sak','only one true nanofilled dental composite'),
  'ktwo': ('kis','two types of antibacterial nanoparticles'), 'kele': ('kis','electrostatic interaction between cationic nanoparticles and anionic bacterial cells'), 'kcu': ('kis','Copper ions induce oxidative stresses'), 'kchi': ('kis','derived from the deacetylation of chitin'), 'k72h': ('kis','planktonic bacteria were totally eliminated'), 'k90d': ('kis','aging in saliva for 90 days'), 'ksea': ('kis','without compromising the flow characteristics'), 'kbag': ('kis','did not effectively prevent recontamination'), 'kmed': ('kis','more suitable as an endodontic medication'), 'kpro': ('kis','reduced proinflammatory mediators'), 'ktox': ('kis','inhalation, ingestion, or skin contact'), 'kdis': ('kis','dispersibility into the root canal system'),
  'pfey': ('pet','first discussed in 1959 by Richard Feynman'), 'psha': ('pet','atom clusters, grains, fibers, films'), 'pinv': ('pet','local nanoanaesthesia'), 'pche': ('pet','disrupt the cell wall'), 'prbe': ('pet','Rose Bengal may have a promising'),
+ 'gtin': ('gol','aluminum titanium nitride-coated double-ended'), 'gano': ('gol','anodized aluminum Flexi-Thin instrument'), 'tcfi': ('tor','handheld contact forming instruments'), 'rcl3': ('rit','cutting incisal retention for a Class III preparation'),
 }
