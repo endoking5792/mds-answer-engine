@@ -6,7 +6,7 @@
 
 ## Definition
 
-Hand cutting instruments are bladed instruments, moved by the operator's hand, that cleave, plane or scoop tooth structure. G.V. Black gave the first accepted naming and classification (Ritter et al, 2019). They did almost all cutting until the foot engine arrived in 1871.
+Hand cutting instruments are bladed instruments, moved by the operator's hand, that cleave, plane or scoop tooth structure. G.V. Black gave the first accepted naming and classification (Ritter et al, 2019).
 
 ## Parts and materials
 
@@ -46,9 +46,9 @@ Black's order is purpose, manner of use, blade and shank. The formula gives blad
 | Smooth, precise surface | Fast gross removal |
 | Safe near the adjacent tooth | May nick the adjacent tooth |
 
-(Marzouk et al, 1985)
+(Marzouk et al, 1985; Hilton et al, 2013)
 
-Few proximal preparations can be finished properly without them (Hilton et al, 2013).
+Walls need not be planed perfectly smooth, so their part today is small. It is still important, because few proximal preparations can be finished properly without them (Hilton et al, 2013).
 
 ## Limits
 

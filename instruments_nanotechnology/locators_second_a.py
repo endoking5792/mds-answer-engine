@@ -48,3 +48,50 @@ L.update({
  'ya2opr': ('rit', 'opportunity to treat several teeth in the same arch'),
  'ya2dst': ('rit', 'abrasive dust interfered with visibility of the cutting site'),
 })
+L.update({
+ # Q03
+ 'ya3sma': ('hil', 'play only a small, albeit important, part'),
+ 'ya3adj': ('hil', 'without damaging adjacent teeth'),
+ 'ya3bur': ('hil', 'or the bur would damage the adjacent tooth'),
+ 'ya3gro': ('mar', 'most universally used instruments for gross removal of tooth structure'),
+ 'ya3mfr': ('mar', 'The order denotes the purpose of the instrument'),
+ # Q04
+ 'ya4mes': ('rit', 'the instrument has a mesial (or reverse) bevel'),
+ 'ya4dis': ('rit', 'designed to plane a wall that faces the blade’s inside surface'),
+ 'ya4out': ('rit', 'plane a wall that faces the blade’s outside surface'),
+ 'ya4sma': ('mar', 'especially the small ones, are triple bevelled'),
+ 'ya4cir': ('mar', 'the blade is bevelled at all peripheries'),
+ 'ya4lng': ('mar', 'longer blades and greater blade angles require triple angle-contrangling'),
+ # Q05
+ 'ya5com': ('rit', 'communicate more clearly and effectively about instrument design'),
+ 'ya5gau': ('gar', 'place the instrument on the center of the circle'),
+ 'ya5af': ('gar', 'Angle of cutting edge to blade axis lies between 80 to 85 centigrades'),
+ # Q06
+ 'ya6thn': ('rit', 'a thin film of light oil should be placed on the working surface'),
+ 'ya6wat': ('hil', 'A good substitute for oil is water'),
+ 'ya6sic': ('rit', 'in coarse and medium grits, but not in fine grits'),
+ 'ya6fwd': ('rit', 'cutting edge does not contact the stone during the return stroke'),
+ 'ya6gmt': ('rit', 'Gingival margin trimmers require more orientation of the cutting edge'),
+ 'ya6rot': ('hil', 'the instrument is rotated as the blade is advanced on the flat stone'),
+ # Q07
+ 'ya7crz': ('rit', 'cause a craze line (i.e. fracture) that extends gingivally in enamel'),
+ 'ya7com': ('rit', 'such as a chisel, hatchet or a gingival margin trimmer can be used to finish the enamel wall'),
+ 'ya7bev': ('gar', 'gingival bevel of approximately 45° to inlay preparations'),
+ 'ya7grv': ('mar', 'With the tip of a gingival margin trimmer, starting at the gingival base of the retentive groove'),
+ 'ya7mar': ('rit', 'the instrument may either mar the adjacent proximal surface'),
+ # Q08
+ 'ya8500': ('ban', '500 000 revolutions per minute (rpm) but relatively low torque'),
+ 'ya8red': ('ban', 'Used for drilling pin holes and other procedures where slow speed is indicated'),
+ 'ya8550': ('ban', '5500 rpm and is commonly identified with a green band'),
+ 'ya8flu': ('sin', 'water has to be flushed through it for about 30 seconds'),
+ 'ya8run': ('sin', 'the handpiece is made to run for 20 seconds'),
+ 'ya8bag': ('sin', 'The instruments and handpiece are bagged as per CDC guidelines'),
+ # Q09
+ 'ya9hea': ('mar', 'Heat is directly proportional to'),
+ 'ya9nop': ('mar', 'the no-perception status does not mean'),
+ 'ya9gar': ('gar', 'Less tactile'),
+ 'ya9sof': ('ban', 'softer material (caries) is removed more efficiently at lower speeds and higher torque'),
+})
+L.update({
+ 'ya4std': ('hil', 'the diameter of the one illustrated is approximately 9.5 mm'),
+})

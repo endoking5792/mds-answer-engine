@@ -28,7 +28,7 @@ Early operators could only split enamel with hand instruments. Progress came alo
 
 ### 1. Hand and mechanical period
 
-Fauchard advocated a bow drill worked by hand. Greenwood made a foot-driven engine in 1790, and George Fellows invented a clockwork drill in 1864. Green followed in 1868 with a pneumatic handpiece worked by pedal bellows. The lasting advance was Morrison's foot-treadle engine, patented in 1871 (Garg and Garg, 2011).
+Fauchard advocated a hand bow drill. Greenwood made a foot-driven engine in 1790, and George Fellows invented a clockwork drill in 1864. Green followed in 1868 with a pneumatic handpiece worked by pedal bellows. The lasting advance was Morrison's foot-treadle engine, patented in 1871 (Garg and Garg, 2011).
 
 ### 2. Electric and belt-driven period
 

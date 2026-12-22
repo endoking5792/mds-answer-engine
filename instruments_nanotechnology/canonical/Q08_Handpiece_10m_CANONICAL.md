@@ -6,7 +6,7 @@
 
 ## Definition
 
-A handpiece holds a rotary instrument, passes rotation to it and places it at the working site.
+A handpiece holds and rotates a cutting instrument at the working site.
 
 ## Classification
 
@@ -23,28 +23,31 @@ A handpiece holds a rotary instrument, passes rotation to it and places it at th
 
 **Air-driven high-speed handpiece** (Singh, 2020)
 
-1. **Body or shell:** brass, stainless steel or titanium, which is 40% lighter than steel. It is hollow and carries drive air, coolant water, chip air and exhaust air.
+1. **Body or shell:** brass, stainless steel or titanium, which is 40% lighter than steel. It carries drive air, coolant water, chip air and exhaust air.
 2. **Head:** houses the turbine.
 3. **Turbine:** a rotor turning in bearings, with a chuck that grips the friction-grip bur.
 4. **Water spray outlets and light** near the bur.
 5. **Swivel coupling** to the hose.
 
-**Straight and contra-angle handpieces:** a motor drives gears in the sheath. The contra-angle head is bent first away from the handle axis and then back, so the bur tip lies close to that axis and stays balanced. Gears may reduce or increase the motor speed. The common contra-angle runs at 1:1, up to 40,000 rpm, and the speed-increasing type at up to 160,000 rpm or more (Banerjee and Watson, 2015).
+**Straight and contra-angle handpieces:** a motor drives gears in the sheath. The contra-angle head is bent away from the handle axis and then back, so the bur lies close to that axis. Gears set the bur speed (Banerjee and Watson, 2015):
+
+- 1:1, blue band: up to 40,000 rpm, general use.
+- 1:4 speed-increasing, red band: up to 160,000 rpm.
+- 7:1 speed-reducing, green band: 550 to 5,500 rpm, for pin holes.
 
 ## Air-driven v/s electric
 
 | Feature | Air-driven | Electric |
 |---|---|---|
-| Free speed | Up to 400,000 rpm | 200,000 rpm at 1:5 |
+| Free speed | Up to 400,000 rpm (500,000 in Banerjee and Watson, 2015) | 200,000 rpm at 1:5 |
 | Power | Up to 20 W | Up to 60 W |
-| Torque | Falls under load; may stall | Constant |
+| Torque | Low; may stall under load | High, constant |
 | Noise | High-pitched | Quiet |
 | Weight and head | Light, small | Heavier, larger |
-| Best use | General cutting | Crown margins, ceramic, metal |
 
 (Ritter et al, 2019; Singh, 2020)
 
-Choi et al (2010) found electric handpieces more efficient at cutting.
+Choi et al (2010) found electric handpieces cut more efficiently.
 
 ## Requirements
 
@@ -56,7 +59,7 @@ Choi et al (2010) found electric handpieces more efficient at cutting.
 
 ## Maintenance
 
-Flush, wipe, clean, lubricate as the maker directs, run to expel excess oil, bag and autoclave between patients. Replace worn turbines and bearings.
+Between patients: flush water for 30 seconds, clean, dry, lubricate, run 20 seconds to expel excess oil, bag and autoclave (Singh, 2020). Replace worn turbines.
 
 ## Hazards
 
@@ -64,7 +67,7 @@ Pulp heating, noise, aerosol, emphysema from exhaust air, and burns to the patie
 
 ## Conclusion
 
-The air turbine is light and fast, while the electric handpiece has torque and control. Low speed is still needed for caries removal and finishing.
+The air turbine is light and fast, while the electric handpiece has torque and control. Low speed suits caries removal and finishing.
 
 ## References
 

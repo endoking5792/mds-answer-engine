@@ -6,18 +6,18 @@
 
 ## Aim of design
 
-The design should place force on a thin cutting edge without twisting or tiring the hand, through three parts: handle, shank and blade, or nib in a non-cutting instrument.
+To place force on a thin cutting edge without twisting. The parts are handle, shank and blade (nib if non-cutting).
 
 ## Handle
 
 - Small and light, about 5.5 mm in diameter, eight-sided and serrated for grip (Ritter et al, 2019).
-- Wider handles are also made, from about 6.4 mm (Hilton et al, 2013). In simulated scaling, a 10 mm, 15 g handle needed the least pinch force (Dong et al, 2006).
+- Hilton et al (2013) give 6.4 mm as standard, with wider ones to 9.5 mm. In simulated scaling, a 10 mm, 15 g handle needed the least pinch force (Dong et al, 2006).
 
 ## Shank and balance
 
 The shank is smooth, tapered and angled for access: mon-, bin- or triple-angle.
 
-**Balance (contra-angling)** is the key feature. An angled blade moves away from the handle axis and tends to rotate. Extra bends bring the edge back towards that axis.The limits differ slightly:
+**Balance (contra-angling)** is the key feature. An angled blade moves away from the handle axis and tends to rotate. Extra bends bring the edge back. The limits differ:
 
 | Source | Distance of edge from handle axis |
 |---|---|
@@ -29,17 +29,18 @@ The shank is smooth, tapered and angled for access: mon-, bin- or triple-angle.
 
 | Bevel | Feature | Example |
 |---|---|---|
-| Single | One bevel forms the primary edge | Chisel, enamel hatchet |
+| Single | One bevel at the edge | Chisel, enamel hatchet |
 | Bibevel | Two bevels meet at the edge | Ordinary hatchet |
-| Triple | Two side edges are added | Some chisels and hoes |
+| Triple | Two side edges are added | Most small single-planed instruments |
 | Circumferential | Bevel around a disc or claw | Spoon excavator |
 
 - **Right and left pairs:** hold the edge down and pointing away. If the bevel is on the right, it is the right instrument and cuts from right to left (Ritter et al, 2019).
+- **Distal or mesial (reverse) bevel:** in chisels and hoes, a distal bevel planes the wall facing the inside of the blade, and a mesial bevel the wall facing the outside.
 - **Edge direction:** parallel to the handle axis in a hatchet, perpendicular in a hoe, and oblique to the blade in a gingival margin trimmer.
 
 ## Direct and lateral cutting
 
-A single-planed instrument has its bends in one plane and can cut directly and laterally. A double-planed instrument has a curved or angled blade in a second plane and is used only for lateral cutting (Marzouk et al, 1985).
+A single-planed instrument has its bends in one plane and can cut directly and laterally. A double-planed instrument is curved in a second plane and cuts only laterally (Marzouk et al, 1985).
 
 ## Material
 
@@ -47,11 +48,11 @@ A single-planed instrument has its bends in one plane and can cut directly and l
 |---|---|---|
 | Carbon steel | Harder, keeps its edge | Corrodes |
 | Stainless steel | Resists corrosion | Loses its edge sooner |
-| Carbide blade soldered to a steel shank | Very hard, efficient | Brittle, needs diamond for sharpening |
+| Carbide blade on steel shank | Very hard, efficient | Brittle, sharpened only with diamond |
 
 ## Conclusion
 
-Balance gives control, and the bevel decides where and in which direction it cuts.
+Balance gives control; the bevel decides where and how it cuts.
 
 ## References
 

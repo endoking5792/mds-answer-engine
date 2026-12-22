@@ -6,7 +6,7 @@
 
 ## Definition
 
-The instrument formula is a set of three or four numbers, marked on the handle, that gives the dimensions and angles of the blade. G.V. Black devised it so that instruments could be reproduced.
+The instrument formula is a set of three or four numbers, marked on the handle, that gives the dimensions and angles of the blade. G.V. Black devised it so that dentists and makers could describe instruments exactly.
 
 ## Units
 
@@ -45,7 +45,7 @@ The instrument is laid on a gauge ruled in millimetres and centigrades. Width an
 
 ## Other marks on the handle
 
-The manufacturer's number is not part of the formula. *R* and *L* mark the right and left of a pair.
+The manufacturer's number is separate. *R* and *L* mark the right and left of a pair.
 
 ## Uses and limits
 
