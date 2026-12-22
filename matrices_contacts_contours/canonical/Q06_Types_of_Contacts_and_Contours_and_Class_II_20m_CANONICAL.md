@@ -24,9 +24,9 @@ A **contact area** is the region where adjacent teeth touch proximally. **Contou
 
 ## Types of contour
 
-- **Facial and lingual convexity:** in the cervical third on facial surfaces, and in the middle third on lingual surfaces of posterior teeth. It is usually about 0.5 mm, and about 1 mm lingually in lower posterior teeth.
+- **Facial and lingual convexity:** in the cervical third on facial surfaces, and in the middle third on lingual surfaces of posterior teeth. It is usually 0.5 mm or less, but about 1 mm lingually in lower posterior teeth.
 - **Concavities:** occlusal to the height of contour they guide occlusion. Apical to it they help plaque control.
-- **Proximal contour:** convex at the contact, and flat or concave below it.
+- **Proximal contour:** convex at the contact. Below it, tapering teeth are concave, square teeth flat and ovoid teeth convex.
 - **Marginal ridge and embrasures:** facial, lingual, occlusal and gingival spaces spread from the contact.
 
 Overcontour is more harmful than undercontour because plaque collects below the bulge.
@@ -45,12 +45,12 @@ Insert a wedge early and tighten it during preparation (Ahmed et al, 2019b). A s
 
 - **One proximal surface:** sectional band and ring for composite; Tofflemire band for amalgam.
 - **Two proximal surfaces:** thin contoured Tofflemire band, or two sectional bands.
-- The band should reach at least 1 mm beyond the gingival margin and above the marginal ridge.
+- The band should reach 1 mm beyond the gingival margin and 1 to 2 mm above the adjacent ridge (Ahmed et al, 2019a).
 - Burnish it until it touches the next tooth over an area.
 
 ### Step 4: Wedge
 
-Insert the wedge from the wider embrasure with its base gingival to the margin. Special forms are:
+Insert the wedge from the wider embrasure with its base gingival to the margin. Use a round wedge for a conservative box and a triangular wedge for a deep gingival margin. With a Tofflemire band, loosen the retainer a quarter turn after wedging to help it reach the next tooth (Ahmed et al, 2019a). Special techniques are:
 
 | Technique | Use |
 |---|---|
@@ -59,6 +59,8 @@ Insert the wedge from the wider embrasure with its base gingival to the margin. 
 | Wedge wedging | Proximal concavity, as in the upper first premolar |
 
 (Singh, 2020)
+
+Sikri (2020) cautions that double wedging can leave a space below the contact and cause an overhang, and prefers a compound-supported matrix.
 
 ### Step 5: Insert and shape the material
 
@@ -109,7 +111,8 @@ Contact and contour in Class II work are obtained in order: separate, shape the 
 1. Boushell LW, Sturdevant JR. Clinical significance of dental anatomy, histology, physiology and occlusion. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.1.
 2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.12, Contacts and contours.
 3. Ahmed SN, Boushell LW, Walter R, Ritter AV. Clinical technique for direct composite resin and glass ionomer restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.19. (2019b)
-4. Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. New Delhi: Wolters Kluwer (India); 2020. Ch.13, Matrices.
-5. Ahmed SN, Boushell LW, Wilder AD Jr. Clinical technique for amalgam restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.13. (2019a)
-6. Sturdevant JR, Sulaiman TA. Class II cast metal restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.23.
-7. Wirsching E, Loomans BA, Klaiber B, et al. Influence of matrix systems on proximal contact tightness of 2- and 3-surface posterior composite restorations in vivo. J Dent. 2011;39(5):386-390. PMID 21414384.
+4. Ahmed SN, Boushell LW, Wilder AD Jr. Clinical technique for amalgam restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.13. (2019a)
+5. Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. New Delhi: Wolters Kluwer (India); 2020. Ch.13, Matrices.
+6. Sikri VK. Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020 (first eBook edition). Ch.10, Matrices, retainers and wedges.
+7. Sturdevant JR, Sulaiman TA. Class II cast metal restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.23.
+8. Wirsching E, Loomans BA, Klaiber B, et al. Influence of matrix systems on proximal contact tightness of 2- and 3-surface posterior composite restorations in vivo. J Dent. 2011;39(5):386-390. PMID 21414384.

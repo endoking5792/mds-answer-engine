@@ -15,7 +15,7 @@ Contact and contour are built differently in each material. Amalgam is pushed in
 
 ## Two operative steps
 
-Tooth movement and matricing must come before or go along with the restoration (Marzouk et al, n.d.). Separation must make up for the band thickness. If it does not, a gap equal to the band remains when the band is removed.
+Tooth movement and matricing must come before or go along with the restoration (Marzouk et al, n.d.). Separation must make up for the band thickness, otherwise the contact is weak or open when the band is removed.
 
 ## Armamentarium
 
@@ -35,9 +35,9 @@ Tooth movement and matricing must come before or go along with the restoration (
 
 1. Fit a Tofflemire band 0.001 to 0.002 inch thick. A thicker band resists condensation better, while a thinner band helps to give a tight contact (Overton et al, 2013a).
 2. Contour the band before or after placement so that it touches the next tooth over an area.
-3. Wedge from the wider embrasure, with the wedge base gingival to the margin.
+3. Seat the band 1 mm beyond the gingival margin and 1 to 2 mm above the adjacent ridge. Wedge from the wider embrasure, with the wedge base gingival to the margin. Then loosen the retainer by a quarter turn, which helps the band to reach the adjacent tooth (Ahmed et al, 2019a).
 4. Support large unsupported areas with compound.
-5. Condense towards the contact. Amalgam can be condensed against the matrix, and this improves the contact (Ahmed et al, 2019b).
+5. Condense towards the contact. Amalgam can be condensed against the matrix, and this improves the contact (Ahmed et al, 2019b). Contacts may be easier to obtain with admixed than with spherical alloys (Boushell and Wilder, 2019).
 6. Before removing the band, draw an explorer along its inner side to form the occlusal embrasure. Carve the ridge to the height of the adjacent ridge (Ahmed et al, 2019a).
 7. Remove the band towards the facial or lingual side while supporting the ridge with a condenser.
 8. Shave off gingival excess with an amalgam knife, without cutting the contact.
@@ -75,14 +75,18 @@ Proximal form is made outside the mouth, which is an advantage of indirect work 
 
 A deficient contact must be corrected before cementation. Ceramic is adjusted and polished in the same order.
 
-### 6. Temporary restorations
+### 6. Direct gold
+
+A contoured brass band is wedged and held by acrylic resin in the embrasures. The band is burnished from inside before the gold is condensed (Marzouk et al, n.d.).
+
+### 7. Temporary restorations
 
 Resin temporaries must also touch their neighbours, otherwise the teeth may drift. Oversized temporaries can gain space, up to 0.5 mm at each visit (Marzouk et al, n.d.).
 
 ## Checking contact and contour
 
 - Position, seen from the facial, lingual and occlusal sides
-- Size, judged with floss held parallel in two directions
+- Size, judged with floss held parallel in two directions. Strands more than 1.5 to 2 mm apart mean the contact is too broad (Sikri, 2020)
 - Marginal ridges level, with an adjacent fossa
 - No overhang, and embrasures like those of the neighbouring tooth
 
@@ -90,7 +94,7 @@ Resin temporaries must also touch their neighbours, otherwise the teeth may drif
 
 | Error | Result |
 |---|---|
-| Flat band | Broad contact, or contact near the ridge |
+| Flat band | Straight proximal surface with the contact too near the ridge |
 | No wedge | Overhang and open contact |
 | Thick or moving band | Weak contact |
 | Overtightened band | Tooth deformation and a marginal gap |
@@ -102,11 +106,13 @@ Separate the teeth, shape the matrix and then use the method that suits the mate
 ## References
 
 1. Boushell LW, Sturdevant JR. Clinical significance of dental anatomy, histology, physiology and occlusion. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.1.
-2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.12, Contacts and contours.
+2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.12, Contacts and contours; Ch.26, Direct gold restorations.
 3. Overton JD, Summitt JB, Osborne JW. Amalgam restorations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.12. (2013a)
-4. Ahmed SN, Boushell LW, Walter R, Ritter AV. Clinical technique for direct composite resin and glass ionomer restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.19. (2019b)
-5. Ahmed SN, Boushell LW, Wilder AD Jr. Clinical technique for amalgam restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.13. (2019a)
-6. Saber MH, Loomans BA, El Zohairy A, et al. Evaluation of proximal contact tightness of Class II resin composite restorations. Oper Dent. 2010;35(1):37-43. PMID 20166409.
-7. Loomans BA, Opdam NJ, Roeters FJ, et al. The long-term effect of a composite resin restoration on proximal contact tightness. J Dent. 2007;35(2):104-108. PMID 16904254. (2007a)
-8. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.
-9. Sturdevant JR, Sulaiman TA. Class II cast metal restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.23.
+4. Ahmed SN, Boushell LW, Wilder AD Jr. Clinical technique for amalgam restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.13. (2019a)
+5. Ahmed SN, Boushell LW, Walter R, Ritter AV. Clinical technique for direct composite resin and glass ionomer restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.19. (2019b)
+6. Boushell LW, Wilder AD Jr. Complex amalgam restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.14.
+7. Saber MH, Loomans BA, El Zohairy A, et al. Evaluation of proximal contact tightness of Class II resin composite restorations. Oper Dent. 2010;35(1):37-43. PMID 20166409.
+8. Loomans BA, Opdam NJ, Roeters FJ, et al. The long-term effect of a composite resin restoration on proximal contact tightness. J Dent. 2007;35(2):104-108. PMID 16904254. (2007a)
+9. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.
+10. Sturdevant JR, Sulaiman TA. Class II cast metal restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.23.
+11. Sikri VK. Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020 (first eBook edition). Ch.5, Contacts, contours and periodontium.

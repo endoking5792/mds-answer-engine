@@ -26,7 +26,7 @@ Rounded, correct form also makes the tooth more self-cleansing.
 
 - Normal facial and lingual convexity lets food massage the gingiva without injuring it.
 - **Overcontour** shelters plaque below the bulge and is the worst error, leading to chronic gingival inflammation.
-- **Undercontour:** books differ. Boushell and Sturdevant (2019) state that too little contour may injure the attachment. Marzouk et al (n.d.) report no apparent hazard from it, and question the older theory that contour protects the gingiva by deflecting food.
+- **Undercontour:** books differ. Boushell and Sturdevant (2019) state that too little contour may injure the attachment. Marzouk et al (n.d.) are not consistent: one chapter warns that undercontour may let food injure the gingiva, while another reports no apparent hazard and questions the theory that contour protects the gingiva by deflecting food.
 - **Near a furcation or exposed root,** the concavity must be copied, because filling it makes cleaning difficult.
 
 In practice, copy the original contour and, if in doubt, avoid excess bulk.
@@ -47,18 +47,18 @@ Open contacts were related to food impaction, and impaction to gingival inflamma
 
 ## 4. Surface characteristics
 
-The finish of a restoration decides how much plaque it holds. No material equals the glaze of enamel. Rough surfaces irritate the gingiva mainly through bacteria, and not by mechanical rubbing (Marzouk et al, n.d.).
+The finish of a restoration decides how much plaque it holds. A roughness (Ra) below 0.2 µm is desirable to reduce bacterial retention and to look shiny (Powers and Wataha, 2013). No material equals the glaze of enamel. Rough surfaces irritate the gingiva mainly through bacteria, and not by mechanical rubbing (Marzouk et al, n.d.).
 
 - **Gingiva:** roughness, overhangs and margins that invade the attachment can all cause inflammation (Rose et al, 2013).
 - **Caries:** retained plaque threatens the margin and the adjacent tooth.
-- **Appearance:** smooth surfaces reflect light like enamel and stain less.
-- **Corrosion and wear:** a polished metal surface tarnishes less, and smooth ceramic is kinder to the opposing tooth.
+- **Corrosion:** a rough metal surface corrodes faster (Powers and Wataha, 2013).
+- **Wear:** polished cast gold wears the opposing tooth very little, but ceramic can severely abrade it (Rose et al, 2013).
 - **Contact area:** it must be smooth enough for floss to pass without tearing.
 
 | Material | Surface behaviour |
 |---|---|
 | Glazed porcelain, polished gold | Best tolerated by the gingiva |
-| Amalgam | Good when polished; difficult subgingivally |
+| Amalgam | Well tolerated when polished, but a compatible polish is impossible subgingivally |
 | Composite | Rougher than the others even after polishing; avoid subgingival margins |
 | Glass ionomer | Degrades fairly quickly, more so with acidic food |
 
@@ -87,5 +87,6 @@ Form directs food and force, contour and contact protect the tissues, and a smoo
 1. Boushell LW, Sturdevant JR. Clinical significance of dental anatomy, histology, physiology and occlusion. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.1.
 2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.1; Ch.12, Contacts and contours; Ch.15, Single tooth restorations and the periodontium.
 3. Miguez PA, Morelli T. Periodontology applied to operative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.10.
-4. Rose WF Jr, Haveman CW, Davis RD. Patient evaluation and problem-oriented treatment planning. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.2.
-5. Overton JD, Hilton TJ, LittleStar ML, Starr CB. Class 5 restorations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.15. (2013b)
+4. Powers JM, Wataha JC. Dental Materials: Properties and Manipulation. 10th ed. St Louis: Elsevier Mosby; 2013. Ch.6, Finishing, polishing, and cleansing materials.
+5. Rose WF Jr, Haveman CW, Davis RD. Patient evaluation and problem-oriented treatment planning. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.2.
+6. Overton JD, Hilton TJ, LittleStar ML, Starr CB. Class 5 restorations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.15. (2013b)

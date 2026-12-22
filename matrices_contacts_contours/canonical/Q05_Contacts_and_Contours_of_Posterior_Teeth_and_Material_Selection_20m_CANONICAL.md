@@ -6,7 +6,7 @@
 
 ## Introduction
 
-Posterior contacts carry food and force, so their form must be rebuilt in a material that can be shaped to it and can keep it. The type of contact is therefore one of the factors in choosing a material.
+Posterior contacts must be rebuilt in a material that can be shaped to them and can keep that shape. The type of contact is therefore one factor in choosing a material.
 
 ## Normal form in posterior teeth
 
@@ -44,21 +44,21 @@ In all three types the distal contacts lie more lingually further back in the ar
 
 | Material | How contact is formed | Strength | Limitation |
 |---|---|---|---|
-| Amalgam | Condensed against a burnished band | Condensation improves the contact; can be carved | Ridge may break while the band is removed; hard to shape a very wide form |
+| Amalgam | Condensed against a burnished band | Condensation improves the contact; admixed alloy makes it easier than spherical (Boushell and Wilder, 2019) | Ridge may break while the band is removed |
 | Composite | Cured against the matrix | Sectional band and ring give good contour in small and medium boxes | Not condensable; depends on the matrix; needs isolation |
-| Glass ionomer | Set against a matrix | Useful for root surfaces and high caries risk | Brittle; not suited to a loaded marginal ridge |
-| Cast gold | Waxed on a die | Best control of contact and contour; can be adjusted | Cost, visits and more tooth reduction |
+| Glass ionomer | Set against a matrix | Useful for root surfaces and high caries risk | Low strength and wear resistance; not for a usual Class II (Ahmed et al, 2019b) |
+| Cast metal | Waxed on a die | Best control of contact and contour; can be adjusted | Cost, and at least two visits |
 | Ceramic or indirect composite | Shaped on a model or by milling | Good form and appearance | Brittle when thin; needs careful adjustment |
 
-The ability to form proper proximal contour and contact is an advantage of an indirect casting over a direct material such as amalgam (Sturdevant and Sulaiman, 2019).
+The contacting surfaces must be hard enough not to flow, flatten or wear (Sikri, 2020). Control of contour and contact is an advantage of a casting over a direct material, most of all in large restorations (Sturdevant and Sulaiman, 2019).
 
 ## Selecting a material by contact and contour
 
 1. **Normal contact, small or medium box:** composite with a sectional matrix, or amalgam with a contoured band.
-2. **Tapering tooth, wide gingival embrasure:** a direct material can be used, but the wedge must be trimmed to fit, and more than one may be needed.
+2. **Tapering tooth, wide gingival embrasure:** a direct material can be used, but more than one wedge may be needed.
 3. **Square tooth, broad contact:** both contouring and wedging of the band are needed. Marzouk et al (n.d.) state the same for ovoid teeth, which are the most difficult to reproduce, while wedging alone may be enough for tapering teeth.
 4. **Wide box reaching the facial or lingual surface:** ring tines may collapse the band. Reposition the ring, use a circumferential band, or choose an indirect restoration.
-5. **Wide open space, drifted or tilted neighbour:** move the tooth first. If this is not possible, an indirect restoration gives better control of the bulk.
+5. **Wide open space:** a cast inlay or onlay is indicated when the tooth must be extended mesiodistally to reach its neighbour. An onlay can also correct the occlusal plane of a slightly tilted tooth (Sturdevant and Sulaiman, 2019). Move a drifted tooth first.
 6. **Several lost cusps and surfaces:** an onlay or crown, or a complex amalgam with a supported matrix.
 7. **Opposing cusp occludes on the marginal ridge:** use a material with enough strength in thin section, and make the ridge in two planes.
 
@@ -76,5 +76,8 @@ Direct materials suit contacts of ordinary size and position when a good matrix 
 
 1. Boushell LW, Sturdevant JR. Clinical significance of dental anatomy, histology, physiology and occlusion. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.1.
 2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.12, Contacts and contours.
-3. Sturdevant JR, Sulaiman TA. Class II cast metal restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.23.
-4. Loomans BA, Opdam NJ, Roeters FJ, et al. The long-term effect of a composite resin restoration on proximal contact tightness. J Dent. 2007;35(2):104-108. PMID 16904254. (2007a)
+3. Boushell LW, Wilder AD Jr. Complex amalgam restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.14.
+4. Ahmed SN, Boushell LW, Walter R, Ritter AV. Clinical technique for direct composite resin and glass ionomer restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.19. (2019b)
+5. Sikri VK. Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020 (first eBook edition). Ch.4, Functional occlusion.
+6. Sturdevant JR, Sulaiman TA. Class II cast metal restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.23.
+7. Loomans BA, Opdam NJ, Roeters FJ, et al. The long-term effect of a composite resin restoration on proximal contact tightness. J Dent. 2007;35(2):104-108. PMID 16904254. (2007a)
