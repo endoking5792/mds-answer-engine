@@ -28,6 +28,7 @@ Frequent fermentable carbohydrate makes the biofilm acidogenic and then aciduric
 2. **Clean, dry, well-lit examination** with a blunt probe, supported by bitewing radiographs.
 3. **Record three things for each lesion:** its site and depth, whether it is cavitated, and whether it is active. Active non-cavitated lesions are plaque covered and matt; inactive lesions are shiny. If activity is in doubt, the lesion is judged active and controlled non-operatively (Kidd and Fejerskov, 2016).
 4. **Saliva:** normal unstimulated flow is 0.3–0.5 ml/min and is measured when dryness is suspected (Kidd and Fejerskov, 2016).
+5. **Use a recognised system.** ICDAS scores lesion depth visually, including the non-cavitated stages (Kidd and Fejerskov, 2016). CAMBRA weighs pathological against protective factors, and the Cariogram has been validated for children (Ferreira Zandoná and Ritter, 2019).
 
 The patient is then placed in a management group (Kidd and Fejerskov, 2016):
 
@@ -70,7 +71,7 @@ Fluoride works mainly **topically and after eruption** (Kidd and Fejerskov, 2016
 | Toothpaste, daily | 1000 ppm minimum; 1350–1500 ppm from about 3 years; spit, do not rinse (Kidd and Fejerskov, 2016) | about 20% (Borges, Torres and Schlueter, 2020); about 25% (Amaechi et al, 2013) |
 | High-fluoride toothpaste | 5000 ppm (1.1% NaF), for high risk, root caries or dry mouth | 32% (Ferreira Zandoná and Ritter, 2019); up to 75% (Amaechi et al, 2013) |
 | Mouth rinse | 250–500 ppm, where risk is high | 20–45% (Borges, Torres and Schlueter, 2020) |
-| Gel or foam | 1.23% APF or 2% neutral NaF, 4 minutes in a tray, two to four times a year (Amaechi et al, 2013) | 40–50% for APF (Ferreira Zandoná and Ritter, 2019) |
+| Gel or foam | 1.23% APF or 2% neutral NaF, 4 minutes in a tray, two to four times a year (Amaechi et al, 2013) | 40–50% for APF (Ferreira Zandoná and Ritter, 2019); 20–40% for tray use (Borges, Torres and Schlueter, 2020) |
 | Varnish | 5% NaF, about 22,600 ppm; every 3 months at high risk, 6 months at moderate risk | 30% (Ferreira Zandoná and Ritter, 2019); 20–75% (Borges, Torres and Schlueter, 2020) |
 
 These figures come from different trials and populations and should not be added together. Low-risk patients who use fluoride toothpaste may gain nothing further from professional application (Amaechi et al, 2013).

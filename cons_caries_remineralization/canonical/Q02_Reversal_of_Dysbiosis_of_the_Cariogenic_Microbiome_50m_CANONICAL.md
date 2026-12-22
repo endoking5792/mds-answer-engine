@@ -100,7 +100,7 @@ Approaches aimed at one species also face a conceptual objection. In a polymicro
 ## Where the claim becomes hype
 
 1. **A healthy microbiome is undefined.** Healthy people differ remarkably in their flora (Samaranayake et al, 2021), and microbiome studies are heterogeneous (Lemos et al, 2019). There is no agreed profile to which a patient can be said to have been restored.
-2. **Surrogate outcomes.** A fall in *S. mutans* is reported as success, but fewer bacteria do not necessarily mean less caries (Borges, Torres and Schlueter, 2020). Trials of microbiome products are limited by varied formulations, short follow-up and surrogate endpoints (Ismail et al, 2026).
+2. **Surrogate outcomes.** A fall in *S. mutans* is reported as success, but fewer bacteria do not necessarily mean less caries (Borges, Torres and Schlueter, 2020). Trials of prebiotics, postbiotics and synbiotics are limited by varied products, short follow-up and surrogate outcomes (Ismail et al, 2026).
 3. **Reversal is not cure.** The altered species remain resident. Resume frequent sugar or lose saliva, and the shift recurs. Dysbiosis can be reversed, but only for as long as its cause is controlled.
 4. **Ecology is not morphology.** Correcting the biofilm arrests a lesion; it does not rebuild a cavity or usually erase a white spot.
 5. **Marketing precedes evidence.** Products are promoted as replacements for fluoride, diet control and brushing, whereas trials have mostly tested them as additions.
