@@ -4,13 +4,13 @@
 
 ## Introduction
 
-Aesthetics in conservative dentistry is the restoration or improvement of the appearance of teeth while their health and function are preserved. It has two parts. The first is knowledge of what makes a smile look natural: facial harmony, tooth form, arrangement, gingival outline, surface texture, colour and translucency. The second is the choice of the least invasive treatment that will supply what is missing.
+Aesthetics in conservative dentistry is the restoration or improvement of the appearance of teeth while their health and function are preserved. It rests on knowing what makes a smile look natural and on choosing the least invasive treatment that will supply what is missing.
 
-The order of work is therefore fixed. Disease is controlled first, the smile is analysed and designed, colour is recorded, the design is tested in the mouth, and only then is tooth structure removed. Gingival health must be established before definitive restorations are placed (Stevenson, 2011), and the esthetic goal should conform to the patient's wishes as well as the dentist's (Zinman, 2018).
+Disease is controlled first, the smile is analysed and designed, colour is recorded, the design is tested in the mouth, and only then is tooth structure removed. Gingival health must be established before definitive restorations are placed (Stevenson, 2011), and the esthetic goal should conform to the patient's wishes as well as the dentist's (Zinman, 2018).
 
 ## Artistic elements of an esthetic restoration
 
-Heymann and Ritter (2019) list the elements that must be controlled in any conservative esthetic procedure: shape or form, symmetry and proportionality, position and alignment, surface texture, colour and translucency.
+Sikri (2020) gives the principles of esthetics as composition, proportion, illusion, colour and translucency. Composition means unity, dominance of the central incisors, contrast, and symmetry with subtle variation. Heymann and Ritter (2019) list the elements to be controlled in any procedure: shape or form, symmetry and proportionality, position and alignment, surface texture, colour and translucency.
 
 ### Shape and form
 
@@ -35,7 +35,7 @@ The two central incisors should be mirror images of each other.
 
 Proportion is judged by the apparent width of the teeth when they are viewed straight on, because the arch curves away from the observer. In the golden proportion each tooth appears about 60 per cent as wide as the tooth mesial to it. It is a guide and not a law: only 17 per cent of people were reported to show it naturally, and a recurring proportion of 70 per cent was preferred in another study (Heymann and Ritter, 2019). A meta-analysis of 26 articles and 3786 individuals likewise did not support the golden proportion as a universal standard (Özdemir and Özdemir, 2024).
 
-The width-to-length ratio matters more for a single tooth. Average ratios are 0.80 for maxillary central incisors and 0.75 for lateral incisors.
+The width-to-length ratio matters more for a single tooth. Advised ratios are 0.80 for maxillary central incisors and 0.75 for lateral incisors.
 
 ### Position and alignment
 
@@ -43,7 +43,7 @@ Minor rotations can be corrected by reducing the prominent enamel and adding com
 
 ### Surface texture
 
-Young teeth show marked surface characterization, whereas older teeth are smoother from wear. The restoration should copy the neighbouring teeth.
+Young teeth show marked surface characterization, whereas older teeth are smoother from wear.
 
 ### Colour and translucency
 
@@ -59,7 +59,7 @@ Occlusion is examined before any esthetic procedure. Anterior guidance must be m
 
 History includes the patient's own complaint and expectation, habits, diet, previous treatment and the cause of any stain. Examination covers caries, pulp vitality, the periodontium, occlusion and parafunction. Photographs, study models, radiographs and shade are recorded.
 
-Some patients seek repeated treatment for a defect that others cannot see. Body dysmorphic disorder should be recognized before elective esthetic treatment, and the patient referred for appropriate care (Borges et al, 2025).
+Body dysmorphic disorder should be recognized before elective esthetic treatment, and the patient referred for appropriate care (Borges et al, 2025).
 
 ### Facial analysis
 
@@ -81,10 +81,10 @@ Some patients seek repeated treatment for a defect that others cannot see. Body 
 | Feature | Usual guide |
 |---|---|
 | Average mesiodistal widths | Central 8.5 mm, lateral 6.5 mm, canine 7.5 mm |
-| Central incisor width-to-length | 75 to 80 per cent |
+
 | Contact (connector) length | 50, 40 and 30 per cent of the tooth length, from the central pair distally |
 | Incisal embrasures | Enlarge distally |
-| Axial inclination | Increases distally |
+| Axial inclination | Crowns lean towards the midline, increasingly from central incisor to canine |
 | Gingival zenith of the central incisor | About 1 mm distal to the long axis |
 | Gingival margin of the lateral incisor | 0.5 to 1 mm coronal to the central-canine line |
 
@@ -144,7 +144,6 @@ About 8 per cent of men and 0.5 per cent of women have a colour vision deficienc
 
 ## Choice of treatment
 
-The problem is matched to the least invasive method that will solve it.
 
 | Problem | First choices | More invasive choices |
 |---|---|---|
@@ -165,13 +164,13 @@ Contouring is restricted to enamel, so anaesthesia is not needed. Models are stu
 A diastema should not be closed until its cause, such as a heavy frenum, a tongue habit, missing teeth or periodontal migration, has been identified and treated. Small spaces are closed with composite as follows:
 
 1. Measure the space and the teeth with a caliper. Half the space is normally added to each central incisor.
-2. Select the shade, isolate, and retract the gingiva with cord.
+2. Select the shade, isolate with cotton rolls, so that the contour can be related to the gingiva, and place retraction cord.
 3. Roughen the proximal enamel, then etch and bond slightly beyond the planned margin.
 4. Add composite to the first tooth, contour it from below the gingival crest to avoid a ledge, and finish it to the calculated width.
 5. Restore the second tooth against the first to obtain a tight contact.
 6. Finish, polish, and demonstrate flossing.
 
-Large spaces are best redistributed orthodontically before restoration, since otherwise the central incisors become too wide (Heymann and Ritter, 2019).
+Large spaces are first redistributed orthodontically, or the central incisors become too wide (Heymann and Ritter, 2019).
 
 ## Management of discoloured teeth
 
@@ -211,9 +210,9 @@ Large Class IV restorations need **layering**, which copies the optical roles of
 
 1. Make a wax-up or mock-up and a silicone index of its lingual surface.
 2. Place a thin lingual enamel layer in the index.
-3. Add opaque dentin shade, short of the incisal edge, to block the dark background, and shape the mamelons.
-4. Place translucent material between the mamelons and a thin thread at the edge for the incisal halo.
-5. Cover the surface with a final thin enamel layer.
+3. Lay a thin thread of opaque dentin shade along the edge for the incisal halo, then add dentin shade to block the dark background and shape the mamelons.
+4. Place translucent material between the mamelons.
+5. Cover the surface with a final enamel layer about one-third as thick as natural enamel, because thick enamel shade looks grey (Torres and Zanatta, 2020).
 6. Finish, reproduce texture, and polish.
 
 Colour modifiers are placed within the composite and never on its surface, where they would wear away. A violet modifier, the complement of yellow, reduces an unwanted yellow tone and lowers value.
@@ -237,7 +236,7 @@ Indirect veneers are less sensitive to operator technique, look better where sev
 - *Butt-joint incisal design:* used routinely where there is no incisal defect.
 - *Incisal-lapping design:* used when the tooth needs lengthening or an incisal defect must be restored.
 
-Margins stay in enamel and, where possible, at or above the gingival crest. Preparation into dentin should be avoided because it is linked with most problems of leakage, debonding and sensitivity.
+Margins stay in enamel and, where possible, at or above the gingival crest. Preparation into dentin is linked with most debonding, marginal staining and sensitivity.
 
 **No-preparation veneers** suit teeth that are inherently undercontoured. In other teeth they produce bulk and poor emergence. A recent review reported survival of about 97 per cent for no-preparation and 92 per cent for conventional veneers, but case selection differs (Hameed et al, 2025).
 
@@ -247,7 +246,13 @@ Margins stay in enamel and, where possible, at or above the gingival crest. Prep
 
 ## Tooth-coloured crowns
 
-Full crowns are reserved for teeth with extensive loss of structure, large failed restorations, or severe discolouration that a veneer cannot hide. They have a greater capacity to restore vitality in severely discoloured teeth, but at a higher cost in tooth structure.
+Full crowns are reserved for teeth with extensive loss of structure, large failed restorations, or severe discolouration that a veneer cannot hide. They mask better, but at a higher cost in tooth structure.
+
+The ceramic is chosen by load and translucency. Leucite glass ceramic suits anterior crowns and veneers, lithium disilicate also suits premolar crowns, and zirconia is used mainly for posterior crowns because high translucency is lacking. Bruxism is a contraindication for most ceramics (Anusavice et al, 2013).
+
+## Posterior tooth-coloured restorations
+
+Large defects in low-stress areas may receive bonded composite or ceramic inlays and onlays when esthetics and control of contour matter (Boushell and Shugars, 2019). A ceramic inlay or onlay needs 1.5 mm of thickness in the central fossa, 2 mm over functional cusps, an isthmus of at least 2 mm, rounded internal angles and no bevels (Fasbinder and Neiva, 2019).
 
 ## Gingival and interdisciplinary esthetics
 
@@ -259,29 +264,25 @@ Full crowns are reserved for teeth with extensive loss of structure, large faile
 
 **Digital smile design** places reference lines and tooth outlines on facial and intraoral photographs. Coachman et al (2018) use three basic photographs and short video, relate the dental image to the horizontal and vertical facial lines, draw the new teeth, calibrate the image with a digital ruler and transfer the measurements to the model.
 
-Newer systems work in three dimensions, and use facial scans, intraoral scans and printed templates for the mock-up (Coachman et al, 2020). **Artificial intelligence** can propose a design in less time. Patients preferred the automated design in 69.7 per cent of 33 cases in one paired study (Almohareb et al, 2026). A pooled satisfaction figure of only 58 per cent, with high heterogeneity, shows that this evidence is still weak (Saini et al, 2025). The dentist remains responsible for the plan.
+Newer systems work in three dimensions, and use facial scans, intraoral scans and printed templates for the mock-up (Coachman et al, 2020). **Artificial intelligence** can propose a design in less time. Patients preferred the automated design in 69.7 per cent of 33 cases in one paired study (Almohareb et al, 2026). A pooled satisfaction figure of only 58 per cent, with high heterogeneity, shows that this evidence is still weak (Saini et al, 2025).
 
-**CAD/CAM** has three stages: recording, design and milling. A chairside system can deliver a ceramic veneer, inlay or crown in one appointment (Fasbinder and Neiva, 2019). In one fatigue study 3D-printed composite veneers had the lowest survival (Rojas-Rueda et al, 2026).
+**CAD/CAM** has three stages: recording, design and milling. A chairside system can deliver a ceramic restoration in one appointment (Fasbinder and Neiva, 2019).
 
 ## Maintenance and failure
 
-Lightening lasts 1 to 3 years, whereas an etched porcelain veneer should last 10 to 15 years or longer (Heymann and Ritter, 2019).
-
-Recall visits check margins, stain, chipping, gingival health and occlusion.
+An etched porcelain veneer should last 10 to 15 years or longer (Heymann and Ritter, 2019). Recall visits check margins, stain, chipping, gingival health and occlusion.
 
 Common failures and their prevention are:
 
 - *lifeless appearance:* avoid excess opacity by layering;
-- *colour mismatch:* select early, under two lights, with a trial shade;
+
 - *bulky contour and inflamed gingiva:* give adequate reduction and correct emergence;
 - *fracture or debonding:* control guidance, isolate well and bond to enamel;
 - *patient dissatisfaction:* explore expectations with a mock-up and written consent.
 
 ## Critical appraisal
 
-Three limits should temper confidence. First, numerical rules of beauty are averages, and the golden proportion occurs naturally in few people. Second, survival figures for veneers come largely from selected patients and skilled operators. Third, digital and artificial intelligence studies measure satisfaction in small samples more often than long-term clinical success.
-
-Treatment that adds or bleaches can be reversed or repeated, but removed enamel cannot be replaced. The lowest step that will satisfy the patient should therefore be chosen.
+Numerical rules of beauty are averages, and few natural smiles obey them. Digital and artificial intelligence studies measure satisfaction in small samples more often than long-term success. Removed enamel cannot be replaced, so the least invasive step that will satisfy the patient should be chosen.
 
 ## Conclusion
 
@@ -291,27 +292,29 @@ Aesthetic conservative dentistry is planned from the face to the tooth and carri
 
 1. Stevenson B. Getting the appearance correct. In: Ricketts D, Bartlett D, editors. Advanced Operative Dentistry: A Practical Approach. Edinburgh: Churchill Livingstone Elsevier; 2011. Ch.15.
 2. Zinman EJ. Legal considerations. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.6.
-3. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.
-4. Özdemir H, Özdemir M. Evaluation of the parameters related to the golden ratio in the teeth of individuals from different countries: a systematic review and meta-analysis. J Prosthet Dent. 2024;132(4):726-734. PMID 37932181.
-5. Borges C, Lurdes Pereira M, Caldas I, et al. Approach to patients with body dysmorphic disorder in dentistry: a systematic review. J Am Dent Assoc. 2025;156(4):300-308. PMID 40072407.
-6. Ward DH, Chu SJ, Stappert CFJ. Proportional smile design. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.9.
-7. Hammond BD, Frazier KB, Oquendo A, Goldstein RE. Restorative treatment of diastema. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.26.
-8. Parrini S, Rossini G, Castroflorio T, et al. Laypeople's perceptions of frontal smile esthetics: a systematic review. Am J Orthod Dentofacial Orthop. 2016;150(5):740-750. PMID 27871700.
-9. Levine JB, Oquendo A. Aesthetic Evaluation Form. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Appendix A.
-10. DeLeon E Jr. Esthetics in adult orthodontics. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.28.
-11. Huhtala MFRL, Pagani C, Torres CRG, Vallittu PK, Matinlinna JP. Aesthetic veneers: what are they and how to handle them? In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.17.
-12. Chu SJ, Devigus A, Paravina RD, Mieleszko AJ. Fundamentals of Color: Shade Matching and Communication in Esthetic Dentistry. 2nd ed. Hanover Park, IL: Quintessence; 2010.
-13. Ontiveros JC, Paravina RD. Colour and shade matching in restorative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.17.
-14. Vitai V, Németh A, Teutsch B, et al. Color comparison between intraoral scanner and spectrophotometer shade matching: a systematic review and meta-analysis. J Esthet Restor Dent. 2025;37(2):361-377. PMID 39248580.
-15. Bourouni S, Dritsas K, Kloukos D, et al. Efficacy of resin infiltration to mask post-orthodontic or non-post-orthodontic white spot lesions or fluorosis: a systematic review and meta-analysis. Clin Oral Investig. 2021;25(8):4711-4719. PMID 34106348.
-16. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.
-17. Forabosco E, Josic U, Consolo U, et al. Color match of single-shade versus multi-shade resin composites: a systematic review with meta-analysis. J Esthet Restor Dent. 2025;37(6):1443-1451. PMID 39985411.
-18. Hameed FF, Rajendran MR, Kalaiselvam R, et al. Clinical outcomes of no-prep veneers and conventional veneers: a systematic review. J Contemp Dent Pract. 2025;26(12):1245-1251. PMID 42607000.
-19. Layton DM, Clarke M, Walton TR. A systematic review and meta-analysis of the survival of feldspathic porcelain veneers over 5 and 10 years. Int J Prosthodont. 2012;25(6):590-603. PMID 23101039.
-20. Rojo-Sanchis C, Montiel-Company JM, Tarazona-Álvarez B, et al. Non-surgical management of the gingival smile with botulinum toxin A: a systematic review and meta-analysis. J Clin Med. 2023;12(4):1433. PMID 36835971.
-21. Coachman C, Calamita M, Ricci A. Digital smile design: a digital tool for esthetic evaluation, team communication, and patient management. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.4.
-22. Coachman C, Georg R, Bohner L, et al. Chairside 3D digital design and trial restoration workflow. J Prosthet Dent. 2020;124(5):514-520. PMID 31924341.
-23. Almohareb T, Abou-Bakr A, Hassanein FEA, et al. Clinical and patient comparison of AI and expert digital smile design: a prospective paired study. Dent J (Basel). 2026;14(3):166. PMID 41892774.
-24. Saini RS, Kaur K, Gurumurthy V, et al. Impact of artificial intelligence-based digital smile design on patient and clinician satisfaction and facial esthetic outcomes: a systematic review and meta-analysis. Digit Health. 2025;11:20552076251388392. PMID 41122427.
-25. Fasbinder DJ, Neiva GF. Digital dentistry in operative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.22.
-26. Rojas-Rueda S, Robles AA, Martins E, et al. Fatigue survival of lithium disilicate, 3D-printed composite, and injection-molded direct composite veneers. J Esthet Restor Dent. 2026;38(10):1991-2001. PMID 42261659.
+3. Sikri VK. Esthetics and smile designing. In: Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020. Ch.25.
+4. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.
+5. Özdemir H, Özdemir M. Evaluation of the parameters related to the golden ratio in the teeth of individuals from different countries: a systematic review and meta-analysis. J Prosthet Dent. 2024;132(4):726-734. PMID 37932181.
+6. Borges C, Lurdes Pereira M, Caldas I, et al. Approach to patients with body dysmorphic disorder in dentistry: a systematic review. J Am Dent Assoc. 2025;156(4):300-308. PMID 40072407.
+7. Ward DH, Chu SJ, Stappert CFJ. Proportional smile design. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.9.
+8. Hammond BD, Frazier KB, Oquendo A, Goldstein RE. Restorative treatment of diastema. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.26.
+9. Parrini S, Rossini G, Castroflorio T, et al. Laypeople's perceptions of frontal smile esthetics: a systematic review. Am J Orthod Dentofacial Orthop. 2016;150(5):740-750. PMID 27871700.
+10. Levine JB, Oquendo A. Aesthetic Evaluation Form. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Appendix A.
+11. DeLeon E Jr. Esthetics in adult orthodontics. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.28.
+12. Huhtala MFRL, Pagani C, Torres CRG, Vallittu PK, Matinlinna JP. Aesthetic veneers: what are they and how to handle them? In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.17.
+13. Chu SJ, Devigus A, Paravina RD, Mieleszko AJ. Fundamentals of Color: Shade Matching and Communication in Esthetic Dentistry. 2nd ed. Hanover Park, IL: Quintessence; 2010.
+14. Ontiveros JC, Paravina RD. Colour and shade matching in restorative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.17.
+15. Vitai V, Németh A, Teutsch B, et al. Color comparison between intraoral scanner and spectrophotometer shade matching: a systematic review and meta-analysis. J Esthet Restor Dent. 2025;37(2):361-377. PMID 39248580.
+16. Bourouni S, Dritsas K, Kloukos D, et al. Efficacy of resin infiltration to mask post-orthodontic or non-post-orthodontic white spot lesions or fluorosis: a systematic review and meta-analysis. Clin Oral Investig. 2021;25(8):4711-4719. PMID 34106348.
+17. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.
+18. Forabosco E, Josic U, Consolo U, et al. Color match of single-shade versus multi-shade resin composites: a systematic review with meta-analysis. J Esthet Restor Dent. 2025;37(6):1443-1451. PMID 39985411.
+19. Hameed FF, Rajendran MR, Kalaiselvam R, et al. Clinical outcomes of no-prep veneers and conventional veneers: a systematic review. J Contemp Dent Pract. 2025;26(12):1245-1251. PMID 42607000.
+20. Layton DM, Clarke M, Walton TR. A systematic review and meta-analysis of the survival of feldspathic porcelain veneers over 5 and 10 years. Int J Prosthodont. 2012;25(6):590-603. PMID 23101039.
+21. Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. St Louis: Elsevier Saunders; 2013. Ch.18.
+22. Boushell LW, Shugars DA. Patient assessment, examination, diagnosis and treatment planning. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.3.
+23. Fasbinder DJ, Neiva GF. Digital dentistry in operative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.22.
+24. Rojo-Sanchis C, Montiel-Company JM, Tarazona-Álvarez B, et al. Non-surgical management of the gingival smile with botulinum toxin A: a systematic review and meta-analysis. J Clin Med. 2023;12(4):1433. PMID 36835971.
+25. Coachman C, Calamita M, Ricci A. Digital smile design: a digital tool for esthetic evaluation, team communication, and patient management. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.4.
+26. Coachman C, Georg R, Bohner L, et al. Chairside 3D digital design and trial restoration workflow. J Prosthet Dent. 2020;124(5):514-520. PMID 31924341.
+27. Almohareb T, Abou-Bakr A, Hassanein FEA, et al. Clinical and patient comparison of AI and expert digital smile design: a prospective paired study. Dent J (Basel). 2026;14(3):166. PMID 41892774.
+28. Saini RS, Kaur K, Gurumurthy V, et al. Impact of artificial intelligence-based digital smile design on patient and clinician satisfaction and facial esthetic outcomes: a systematic review and meta-analysis. Digit Health. 2025;11:20552076251388392. PMID 41122427.

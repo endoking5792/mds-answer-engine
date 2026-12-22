@@ -22,12 +22,20 @@ The best esthetic material is sound enamel. Every principle below therefore serv
 
 The face is divided vertically into thirds by the trichion, glabella, subnasale and menton. The incisal plane should be parallel to the interpupillary line and the midline centred with the philtrum. The incisal edges follow the lower lip, and in "f" and "v" sounds they meet the junction of its wet and dry zones (Ward et al, 2018). At rest, 1 to 5 mm of the maxillary incisors is visible (Hammond et al, 2018). The dental and facial midlines fail to coincide in about a quarter of patients (Stevenson, 2011), so a small parallel shift need not be corrected.
 
-### Dental principles
+### Principles of composition and dental form
+
+Sikri (2020) gives the basic principles of esthetics as composition, proportion, illusion, colour and translucency. Composition is the relation of the teeth to one another. It includes:
+
+- *unity:* shape, axial inclination and colour are repeated on both sides;
+- *subtle variation:* natural arches are never perfectly symmetrical;
+- *dominance:* the central incisors lead the composition;
+- *contrast:* colour, line and texture separate one tooth from the next;
+- *symmetry:* the teeth mirror each other from the midline.
 
 Heymann and Ritter (2019) name these artistic elements:
 
 1. **Shape or form.** Young teeth have rounded incisal angles and open embrasures, while worn teeth have closed embrasures and prominent angles.
-2. **Symmetry and proportion.** Central incisors should be mirror images. Average width-to-length ratio is 0.80 for central and 0.75 for lateral incisors.
+2. **Symmetry and proportion.** Central incisors should be mirror images. The recommended width-to-length ratio is 0.80 for central and 0.75 for lateral incisors.
 3. **Position and alignment.** Marked malposition needs orthodontics.
 4. **Surface texture.** Lobes, ridges and fine lines are strong in youth and fade with wear.
 5. **Colour.** The tooth is darker at the gingival third and lighter towards the incisal edge. Canines are slightly darker than incisors.
@@ -89,7 +97,7 @@ The table follows Torres and Zanatta (2020). Most brands offer three levels of t
 
 ### Glass ionomer materials
 
-Conventional and resin-modified glass ionomers bond chemically and release fluoride. They suit cervical lesions in patients at high caries risk. Their polish and translucency are inferior to composite, so they are less useful on the visible labial surface.
+Conventional and resin-modified glass ionomers bond chemically, release fluoride and can be recharged with it. They suit cervical and root lesions in patients at high caries risk when esthetic demands are small (Ahmed et al, 2019).
 
 ### Dental ceramics
 
@@ -97,11 +105,13 @@ A dental ceramic has a glassy phase, which gives its appearance, and a crystalli
 
 | Ceramic | Fabrication | Esthetic use |
 |---|---|---|
-| Feldspathic porcelain | Layered and sintered, or milled | Most lifelike; brittle, so it relies on bonding to enamel |
-| Leucite-reinforced glass ceramic | Pressed or milled | Veneers, inlays and anterior crowns |
-| Lithium disilicate | Pressed or milled | Stronger; veneers, onlays and single crowns |
-| Zirconia-reinforced glass ceramic | Milled | Similar range to lithium disilicate |
-| Zirconia | Milled and sintered | Strong but often opaque; crowns and bridges more than veneers |
+| Feldspathic porcelain | Layered and sintered, or milled | Most lifelike; veneers and metal-ceramic crowns; brittle, so it relies on bonding to enamel |
+| Leucite glass ceramic | Pressed or milled | Anterior crowns, veneers, low-stress premolar inlays |
+| Lithium disilicate | Pressed or milled | Stronger; anterior and premolar crowns, veneers, short anterior bridges |
+| Zirconia-reinforced glass ceramic | Milled | Veneers |
+| Zirconia | Milled and sintered | Strongest but often opaque; mainly posterior crowns and bridges |
+
+The indications follow Anusavice et al (2013), who list bruxism as a contraindication for most ceramics.
 
 Pressed and milled restorations are monolithic, so they lack the many colours of a natural tooth. They are improved by surface staining, or by cutting back the labial surface and layering compatible ceramic (Huhtala et al, 2020).
 
@@ -141,12 +151,12 @@ Microabrasion uses hydrochloric acid of about 11 per cent with silicon carbide i
 2. Prepare a wax-up or mock-up and a silicone index of the lingual surface.
 3. Isolate, bevel or roughen the enamel, etch and bond.
 4. Place a thin lingual shell of enamel shade against the index.
-5. Add dentin shade to block the background and form the mamelons.
-6. Place translucent composite between the mamelons, with a fine opaque thread at the edge to copy the incisal halo.
+5. Lay a fine opaque dentin thread along the edge to copy the incisal halo, then add dentin shade to block the background and form the mamelons.
+6. Place translucent composite between the mamelons.
 7. Cover with a thin enamel layer.
 8. Finish the line angles first, then texture, then gloss.
 
-The commonest errors are too much enamel shade, which looks grey, and too much dentin shade, which looks flat and opaque. Two-layer and multi-layer systems exist. Dietschi's natural layering uses only dentin and enamel masses, while Vanini's technique adds further effects (Paravina, 2013).
+Too thick a layer of enamel shade looks grey, and too thin a layer lets the dentin show through with excess chroma. About one-third of the natural enamel thickness is advised (Torres and Zanatta, 2020). Two-layer and multi-layer systems exist. Dietschi's natural layering uses only dentin and enamel masses, while Vanini's technique adds further effects (Paravina, 2013).
 
 ### 5. Closure of diastema
 
@@ -160,7 +170,7 @@ These suit a young patient or a single tooth and need one visit. A window prepar
 
 **Case selection.** Indications are discolouration that has resisted bleaching, malformed or short teeth, diastemas and defective labial restorations. Huhtala et al (2020) list bruxism, edge-to-edge occlusion, severe loss of crown structure, active caries, periodontal disease and marked labial inclination as contraindications.
 
-**Preparation.** Enamel on the upper central incisor is only 0.5 to 0.7 mm thick cervically, against 1.1 to 1.4 mm in the middle third (Huhtala et al, 2020). Reduction is therefore controlled with depth cuts or a silicone guide, at about 0.6 mm facially and less near the gingiva. The tooth is viewed from the side as well as the front, so that no dark proximal area is left exposed. The margin is a fine chamfer, supragingival where esthetics allows. It stops just facial to the contact but goes further into the contact when the tooth is dark. The incisal edge has one of three forms:
+**Preparation.** Enamel on the upper central incisor is only 0.5 to 0.7 mm thick cervically, against 1.1 to 1.4 mm in the middle third (Huhtala et al, 2020). Reduction is therefore controlled with depth cuts or a silicone guide, at about 0.6 mm facially, in three planes that follow the labial convexity, and less near the gingiva. The tooth is viewed from the side as well as the front, so that no dark proximal area is left exposed. The margin is a fine chamfer, supragingival where esthetics allows. It stops just facial to the contact but goes further into the contact when the tooth is dark. The incisal edge has one of three forms:
 
 - *window,* which leaves the edge intact;
 - *butt joint,* with at least 1 mm of incisal reduction;
@@ -183,7 +193,7 @@ These suit a young patient or a single tooth and need one visit. A window prepar
 
 ### 8. Esthetic inlays, onlays and crowns
 
-Indirect composite or ceramic inlays and onlays are used in larger posterior cavities, where proximal contour is difficult to build directly. Full ceramic crowns are reserved for teeth with major structural loss or very severe discolouration. The stump shade is sent to the laboratory, because it shows through translucent ceramic.
+Bonded composite or ceramic inlays and onlays are used for large defects in low-stress areas when esthetics and control of contour matter (Boushell and Shugars, 2019). The preparation is divergent, with rounded internal angles, butt-joint margins without bevels and an isthmus of at least 2 mm. Ceramic needs 1.5 mm of thickness in the central fossa and 2 mm over functional cusps (Fasbinder and Neiva, 2019). Retention comes from the resin cement. Full ceramic crowns are reserved for teeth with major structural loss or very severe discolouration. The stump shade is sent to the laboratory, because it shows through translucent ceramic.
 
 ### 9. Digital techniques
 
@@ -217,16 +227,20 @@ Principles decide the goal, materials supply the optical and mechanical properti
 3. Heymann HO, Ritter AV. Additional conservative esthetic procedures. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.21.
 4. Ward DH, Chu SJ, Stappert CFJ. Proportional smile design. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.9.
 5. Hammond BD, Frazier KB, Oquendo A, Goldstein RE. Restorative treatment of diastema. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.26.
-6. Özdemir H, Özdemir M. Evaluation of the parameters related to the golden ratio in the teeth of individuals from different countries: a systematic review and meta-analysis. J Prosthet Dent. 2024;132(4):726-734. PMID 37932181.
-7. Chu SJ, Devigus A, Paravina RD, Mieleszko AJ. Fundamentals of Color: Shade Matching and Communication in Esthetic Dentistry. 2nd ed. Hanover Park, IL: Quintessence; 2010.
-8. Ontiveros JC, Paravina RD. Colour and shade matching in restorative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.17.
-9. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.
-10. Forabosco E, Josic U, Consolo U, et al. Color match of single-shade versus multi-shade resin composites: a systematic review with meta-analysis. J Esthet Restor Dent. 2025;37(6):1443-1451. PMID 39985411.
-11. Huhtala MFRL, Pagani C, Torres CRG, Vallittu PK, Matinlinna JP. Aesthetic veneers: what are they and how to handle them? In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.17.
-12. Bourouni S, Dritsas K, Kloukos D, et al. Efficacy of resin infiltration to mask post-orthodontic or non-post-orthodontic white spot lesions or fluorosis: a systematic review and meta-analysis. Clin Oral Investig. 2021;25(8):4711-4719. PMID 34106348.
-13. Paravina RD. Color and shade matching. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.4.
-14. Layton DM, Clarke M, Walton TR. A systematic review and meta-analysis of the survival of feldspathic porcelain veneers over 5 and 10 years. Int J Prosthodont. 2012;25(6):590-603. PMID 23101039.
-15. Coachman C, Calamita M, Ricci A. Digital smile design: a digital tool for esthetic evaluation, team communication, and patient management. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.4.
-16. Fasbinder DJ, Neiva GF. Digital dentistry in operative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.22.
-17. Baaj RE, Alangari TA. Artificial intelligence applications in smile design dentistry: a scoping review. J Prosthodont. 2025;34(4):341-349. PMID 39654301.
-18. Alghauli MA, Alqutaibi AY. 3D-printed intracoronal restorations, occlusal and laminate veneers: clinical relevance, properties, and behavior compared to milled restorations; a systematic review and meta-analysis. J Esthet Restor Dent. 2024;36(8):1153-1170. PMID 38551205.
+6. Sikri VK. Esthetics and smile designing. In: Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020. Ch.25.
+7. Özdemir H, Özdemir M. Evaluation of the parameters related to the golden ratio in the teeth of individuals from different countries: a systematic review and meta-analysis. J Prosthet Dent. 2024;132(4):726-734. PMID 37932181.
+8. Chu SJ, Devigus A, Paravina RD, Mieleszko AJ. Fundamentals of Color: Shade Matching and Communication in Esthetic Dentistry. 2nd ed. Hanover Park, IL: Quintessence; 2010.
+9. Ontiveros JC, Paravina RD. Colour and shade matching in restorative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.17.
+10. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.
+11. Forabosco E, Josic U, Consolo U, et al. Color match of single-shade versus multi-shade resin composites: a systematic review with meta-analysis. J Esthet Restor Dent. 2025;37(6):1443-1451. PMID 39985411.
+12. Ahmed SN, Boushell LW, Ritter AV, Walter R. Clinical technique for direct composite resin and glass ionomer restorations. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.19.
+13. Huhtala MFRL, Pagani C, Torres CRG, Vallittu PK, Matinlinna JP. Aesthetic veneers: what are they and how to handle them? In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.17.
+14. Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. St Louis: Elsevier Saunders; 2013. Ch.18.
+15. Bourouni S, Dritsas K, Kloukos D, et al. Efficacy of resin infiltration to mask post-orthodontic or non-post-orthodontic white spot lesions or fluorosis: a systematic review and meta-analysis. Clin Oral Investig. 2021;25(8):4711-4719. PMID 34106348.
+16. Paravina RD. Color and shade matching. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.4.
+17. Layton DM, Clarke M, Walton TR. A systematic review and meta-analysis of the survival of feldspathic porcelain veneers over 5 and 10 years. Int J Prosthodont. 2012;25(6):590-603. PMID 23101039.
+18. Boushell LW, Shugars DA. Patient assessment, examination, diagnosis and treatment planning. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.3.
+19. Fasbinder DJ, Neiva GF. Digital dentistry in operative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.22.
+20. Coachman C, Calamita M, Ricci A. Digital smile design: a digital tool for esthetic evaluation, team communication, and patient management. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.4.
+21. Baaj RE, Alangari TA. Artificial intelligence applications in smile design dentistry: a scoping review. J Prosthodont. 2025;34(4):341-349. PMID 39654301.
+22. Alghauli MA, Alqutaibi AY. 3D-printed intracoronal restorations, occlusal and laminate veneers: clinical relevance, properties, and behavior compared to milled restorations; a systematic review and meta-analysis. J Esthet Restor Dent. 2024;36(8):1153-1170. PMID 38551205.

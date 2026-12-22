@@ -22,7 +22,7 @@ The smile is studied from the face inwards.
 
 ### Principles of form
 
-Central incisors should mirror each other. Their average width-to-length ratio is 0.80, and that of lateral incisors 0.75. Rounded incisal angles and open embrasures look young, whereas flat edges and closed embrasures look old. When a veneer or crown changes the outline, apparent width can be adjusted by moving the line angles, and apparent length by emphasizing horizontal or vertical features (Heymann and Ritter, 2019).
+The composition of the teeth needs unity (shape, inclination and colour repeated on both sides), dominance of the central incisors, contrast, and symmetry with subtle variation (Sikri, 2020). A single dark tooth breaks this unity. Central incisors should mirror each other. Their recommended width-to-length ratio is 0.80, and that of lateral incisors 0.75. Rounded incisal angles and open embrasures look young, whereas flat edges and closed embrasures look old. When a veneer or crown changes the outline, apparent width can be adjusted by moving the line angles, and apparent length by emphasizing horizontal or vertical features (Heymann and Ritter, 2019).
 
 ### Principles of colour
 
@@ -97,6 +97,8 @@ Bleaching is the use of a chemical agent to oxidize the organic pigmentation of 
 6. Renew the paste weekly until the shade is satisfactory.
 7. Dress the chamber with calcium hydroxide for 2 weeks, and then restore it with composite.
 
+A slight overbleaching is accepted, because the tooth darkens a little after treatment. Alternatives are a 30 to 35 per cent hydrogen peroxide gel used in the chamber at the chairside, and the *inside-outside* method, in which the patient places 10 per cent carbamide peroxide in both the open chamber and a tray, so that vital neighbours are bleached together with the dark tooth (Kwon and Goldstein, 2018).
+
 External cervical resorption is a potential complication in about 1 per cent of cases, and usually starts within 1 to 7 years. The cervical seal, avoidance of the thermocatalytic technique, and radiographic recall reduce the danger (Heymann and Ritter, 2019).
 
 **Expected response**
@@ -105,11 +107,18 @@ External cervical resorption is a potential complication in about 1 per cent of 
 |---|---|
 | Yellow, ageing | Good |
 | Brown fluorosis | Often good |
-| Yellow-orange tetracycline | Fair, but may need several months |
-| Blue-grey tetracycline | Poor |
 | White fluorosis | May not be resolved, though it can look less obvious as the rest of the tooth lightens |
 
-Bonding is delayed for at least 1 week after bleaching. Lightening lasts about 1 to 3 years, and may be renewed.
+Tetracycline stain is graded by the categories of Jordan and Boksman, to which a fourth is now added (Kwon and Goldstein, 2018).
+
+| Degree | Appearance | Treatment outlook |
+|---|---|---|
+| First | Light yellow or grey, uniform, no banding | Bleaches well |
+| Second | Darker or more extensive yellow or grey, no banding | Responds; home bleaching alone may take 2 to 6 months |
+| Third | Dark grey or blue, usually banded | Bands may remain; veneers with opaquer often needed |
+| Fourth | Thought by some to be too dark to bleach | Bleaching may be tried unless the gingival area is blue-grey |
+
+Bonding is delayed after bleaching, because residual oxygen weakens the bond and the shade is still settling. Heymann and Ritter (2019) advise at least 1 week, whereas Kwon and Goldstein (2018) and Torres et al (2020) advise 2 weeks. Lightening lasts about 1 to 3 years, and may be renewed.
 
 ### 3. Microabrasion and macroabrasion
 
@@ -125,7 +134,7 @@ Bonding is delayed for at least 1 week after bleaching. Lightening lasts about 1
 
 ### 4. Resin infiltration
 
-White spot lesions look white because light scatters in porous enamel. After acid erosion of the surface layer and drying, a very fluid resin is drawn into the pores and reduces the scatter. A meta-analysis found that infiltration masks white spots better than fluoride varnish or no treatment, but few trials were available (Bourouni et al, 2021). It is better suited to white opacities than to deep brown stains.
+White spot lesions look white because light scatters in porous enamel. The dense surface layer is removed with 15 per cent hydrochloric acid for 2 minutes. The lesion is rinsed and dried with ethanol, and a very fluid resin is drawn into the pores by capillary force and light-cured. Only non-cavitated lesions are suitable (Borges et al, 2020). The method was developed for caries, but good results are also reported in fluorosis (Torres and Zanatta, 2020). A meta-analysis found that infiltration masks white spots better than fluoride varnish or no treatment, but few trials were available (Bourouni et al, 2021). It is better suited to white opacities than to deep brown stains.
 
 ### 5. Direct composite restoration and partial veneers
 
@@ -194,13 +203,13 @@ A crown is justified when discolouration is severe and the tooth also has large 
 | Mild brown fluorosis | Bleaching or microabrasion | Both combined, then composite |
 | White fluorosis or white spots | Microabrasion or resin infiltration | Partial composite veneer |
 | Pitted fluorosis or hypoplasia | Composite | Porcelain veneer |
-| Mild tetracycline stain | Prolonged nightguard bleaching | Porcelain veneer |
-| Severe blue-grey or banded stain | Porcelain veneer after a trial of bleaching | Crown |
+| First and second degree tetracycline stain | Prolonged nightguard bleaching | Porcelain veneer |
+| Third and fourth degree tetracycline stain | Porcelain veneer after a trial of bleaching | Crown |
 | Dark root-filled tooth, sound crown | Walking bleach | Veneer |
 | Dark root-filled tooth, broken crown | Core and crown | – |
 | Calcific metamorphosis, vital | External bleaching | Veneer |
 
-When several methods are needed the usual order is prophylaxis, bleaching, a wait of at least one week, abrasion if still needed, replacement of old composite to the new shade, and then veneers or crowns. Restorations do not bleach, so the patient must know that existing ones may need replacement.
+When several methods are needed the usual order is prophylaxis, bleaching, a wait of one to two weeks, abrasion if still needed, replacement of old composite to the new shade, and then veneers or crowns. Restorations do not bleach, so the patient must know that existing ones may need replacement (Torres et al, 2020).
 
 ## Part 5. Trial, maintenance and failure
 
@@ -232,8 +241,13 @@ Esthetics is restored in a discoloured anterior tooth when its colour, form, tex
 3. Hammond BD, Frazier KB, Oquendo A, Goldstein RE. Restorative treatment of diastema. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.26.
 4. Stevenson B. Getting the appearance correct. In: Ricketts D, Bartlett D, editors. Advanced Operative Dentistry: A Practical Approach. Edinburgh: Churchill Livingstone Elsevier; 2011. Ch.15.
 5. Borges C, Lurdes Pereira M, Caldas I, et al. Approach to patients with body dysmorphic disorder in dentistry: a systematic review. J Am Dent Assoc. 2025;156(4):300-308. PMID 40072407.
-6. Chu SJ, Devigus A, Paravina RD, Mieleszko AJ. Fundamentals of Color: Shade Matching and Communication in Esthetic Dentistry. 2nd ed. Hanover Park, IL: Quintessence; 2010.
-7. Ontiveros JC, Paravina RD. Colour and shade matching in restorative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.17.
-8. Huhtala MFRL, Pagani C, Torres CRG, Vallittu PK, Matinlinna JP. Aesthetic veneers: what are they and how to handle them? In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.17.
-9. Bourouni S, Dritsas K, Kloukos D, et al. Efficacy of resin infiltration to mask post-orthodontic or non-post-orthodontic white spot lesions or fluorosis: a systematic review and meta-analysis. Clin Oral Investig. 2021;25(8):4711-4719. PMID 34106348.
-10. Layton DM, Clarke M, Walton TR. A systematic review and meta-analysis of the survival of feldspathic porcelain veneers over 5 and 10 years. Int J Prosthodont. 2012;25(6):590-603. PMID 23101039.
+6. Sikri VK. Esthetics and smile designing. In: Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020. Ch.25.
+7. Chu SJ, Devigus A, Paravina RD, Mieleszko AJ. Fundamentals of Color: Shade Matching and Communication in Esthetic Dentistry. 2nd ed. Hanover Park, IL: Quintessence; 2010.
+8. Ontiveros JC, Paravina RD. Colour and shade matching in restorative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.17.
+9. Huhtala MFRL, Pagani C, Torres CRG, Vallittu PK, Matinlinna JP. Aesthetic veneers: what are they and how to handle them? In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.17.
+10. Kwon SR, Goldstein RE. Bleaching discolored teeth. In: Goldstein RE, Chu SJ, Lee EA, Stappert CFJ, editors. Ronald E. Goldstein's Esthetics in Dentistry. 3rd ed. Hoboken, NJ: Wiley Blackwell; 2018. Ch.12.
+11. Torres CRG, Barbe AG, Noack MJ, Wicht MJ. Diagnosis and treatment planning. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.1.
+12. Torres CRG, Zanatta RF. Composite restoration on anterior teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.14.
+13. Borges AB, Torres CRG, Schlueter N. Preventive measures and minimally invasive restorative procedures. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.16.
+14. Bourouni S, Dritsas K, Kloukos D, et al. Efficacy of resin infiltration to mask post-orthodontic or non-post-orthodontic white spot lesions or fluorosis: a systematic review and meta-analysis. Clin Oral Investig. 2021;25(8):4711-4719. PMID 34106348.
+15. Layton DM, Clarke M, Walton TR. A systematic review and meta-analysis of the survival of feldspathic porcelain veneers over 5 and 10 years. Int J Prosthodont. 2012;25(6):590-603. PMID 23101039.
