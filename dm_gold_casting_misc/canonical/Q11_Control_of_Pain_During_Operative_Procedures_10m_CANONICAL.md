@@ -68,6 +68,6 @@ Combine a calm approach, effective local anaesthesia, gentle cutting and a seale
 4. Aulestia-Viera PV, Braga MM, Borsatti MA. The effect of adjusting the pH of local anaesthetics in dentistry: a systematic review and meta-analysis. Int Endod J. 2018;51(8):862-876. PMID 29377171.
 5. Reader A, Nusstein JM, Drum M. Local anesthesia. In: Torabinejad M, Fouad AF, Shabahang S, editors. Endodontics: Principles and Practice. 6th ed. St Louis: Elsevier; 2021. Ch.8.
 6. Sikri VK. Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers; 2020.
-7. Garg N, Garg A. Textbook of Preclinical Conservative Dentistry. New Delhi: Jaypee; 2011.
+7. Garg N, Garg A. Textbook of Preclinical Conservative Dentistry. 1st ed. New Delhi: Jaypee Brothers Medical Publishers; 2011.
 8. Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: Wiley Blackwell; 2016.
 9. Nusstein JM, Drum M, Khan AA. Pain control. In: Berman LH, Hargreaves KM, Rotstein I, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.6.

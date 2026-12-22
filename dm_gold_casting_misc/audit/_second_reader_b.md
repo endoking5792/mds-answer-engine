@@ -25,3 +25,19 @@ PMID 6392512 Finger W, Ohsawa M, 1984, J Prosthet Dent 52(6):800-3. Refractory d
 - Corrected: copper plating is also used for silicone impressions, and silver is chiefly for polysulphide (Craig 11th ed Ch.12); the draft said compound only.
 - Removed: "4 µm line". Craig gives 30 µm for metal-formed dies against 4 µm in Phillips.
 - Shared answer Q06 (other reader) may use the same 4 µm locator and compound/elastomer split; worth the same check.
+### Q13 Casting machines (13 of 13 ledger rows read)
+- No wrong figure found. "Gas-oxygen" flame changed to acetylene-oxygen, as printed.
+- Added: air pressure machine (Garg and Garg 2011), more force for low-density alloys, overheating risk of the arc machine. Removed the 0.21 to 0.28 MPa figure for length.
+### Q14 Fluoride release (16 of 16 ledger rows read; abstract reopened)
+- Corrected: the burst was described for all materials. McCabe and Walls print no initial burst for compomers; the 2025 review abstract reports one. The answer now limits the burst to glass ionomers and the sidecar records the conflict.
+- Added: saliva lowers release, acidulated gel damages conventional glass ionomer, release from composite and amalgam is too low to matter.
+
+## For Niranjan
+1. Lidocaine limit (Q10): still two printed figures. The text of Sturdevant cites Malamed for 4.4 mg/kg to 300 mg; its table gives the manufacturer and FDA figure of 7 mg/kg to 500 mg.
+2. Titanium investments (Q08): Bhat rejects silica, Craig accepts phosphate-bonded silica and warns of porosity with magnesia. Both are shown.
+3. Copper electroforming time (Q12): 8 to 10 hours in Bhat (used), 12 to 15 hours in Craig.
+4. Compomer burst (Q14): McCabe and Walls against the 2025 review.
+5. Q11 still rests on general knowledge for soft tissue comfort and post-treatment pain; listed under [RECALL].
+
+## Totals
+Answers checked: 7 (Q08 to Q14). Original ledger rows read in the book or in the PubMed abstract: 108 of 108. New locators: all from pages opened in this check.

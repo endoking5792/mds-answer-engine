@@ -53,7 +53,7 @@ This is close to the casting shrinkage of most gold alloys, about 1.4% (McCabe a
 
 - The gypsum binder breaks down on overheating, so it is **unsuitable for high-fusing** metal-ceramic alloys.
 - The divestment die is lost with the mould, so a master die must be kept.
-- Jörgensen and Ono (1984) found no ideal investment for this technique at that time.
+- Jörgensen and Ono (1984) found no ideal investment for it then.
 
 ## Comparison
 
