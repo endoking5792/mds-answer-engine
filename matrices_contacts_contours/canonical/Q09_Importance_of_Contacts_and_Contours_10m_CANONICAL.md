@@ -11,6 +11,7 @@
 ## Normal form
 
 - The contact is in the incisal third in central incisors. Further back it lies near the junction of the occlusal and middle thirds, or in the middle third.
+- It starts as a point and wears into an area, largest in molars.
 - The height of contour is in the cervical third facially, and in the middle third lingually in posterior teeth (Boushell and Sturdevant, 2019).
 
 ## Importance of contact
@@ -21,7 +22,7 @@
 4. Forms the embrasures, through which food escapes.
 5. Reduces the risk of proximal caries and halitosis.
 
-Open contacts have been related to food impaction, which in turn was related to gingival inflammation and deeper pockets (Miguez and Morelli, 2019).
+Evidence on open contacts is mixed. A study of 40 men linked them to food impaction, and food impaction to deeper pockets, but showed no direct link. A study of 104 adults found deeper pockets and more attachment loss at open contacts (Miguez and Morelli, 2019).
 
 ## Importance of contour
 
@@ -29,7 +30,7 @@ Open contacts have been related to food impaction, which in turn was related to 
 2. Makes surfaces more self-cleansing.
 3. Gives room for gingiva, vessels and bone below the contact.
 4. Guides occlusion through lingual concavities and marginal ridges.
-5. Gives a natural appearance.
+5. Helps chewing, speech and appearance.
 
 ## Effects of faults
 
@@ -37,27 +38,26 @@ Open contacts have been related to food impaction, which in turn was related to 
 |---|---|
 | Open contact | Food impaction, drifting |
 | Broad contact | Wide col and small embrasures |
-| Narrow contact | Food is forced past it |
+| Narrow contact | Food is forced onto the col |
+| Concave contact | Locks the teeth and prevents a proper marginal ridge |
 | Contact too high | Flat marginal ridge |
 | Contact too low | Pressure on the papilla |
 | Uneven marginal ridges | Teeth are driven apart and food is wedged |
 | Overcontour | Plaque retention and chronic gingivitis |
 | Undercontour | Possible gingival injury; Marzouk et al (n.d.) found no apparent hazard |
 
-Overcontour is therefore the more serious error.
+Overcontour is the more serious error (Boushell and Sturdevant, 2019).
 
 ## Restoring them
 
-- Study the adjacent and opposite teeth.
 - Separate the teeth to make up for band thickness.
-- Use a thin, contoured and wedged matrix that touches the next tooth.
+- Use a thin, contoured, wedged matrix touching the next tooth.
 - Make the ridge level with its neighbour, with a fossa and occlusal embrasure.
-- For castings, adjust the contact with a rubber wheel and check it with floss.
-- Check contact, ridge, overhang and occlusion before the patient leaves.
+- In castings, adjust with a rubber wheel and check with floss.
 
 ## Conclusion
 
-Correct contact and contour protect the gingiva, prevent caries and keep the arch stable. They are as important to success as the restorative material itself.
+Correct contact and contour protect gingiva, tooth and arch.
 
 ## References
 

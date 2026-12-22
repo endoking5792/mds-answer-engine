@@ -11,7 +11,7 @@ A wedge is a small tapered piece of wood or plastic placed in the gingival embra
 ## Types
 
 - **Shape:** triangular (anatomical) or round
-- **Material:** wood, plastic, or light-transmitting
+- **Material:** wood, plastic, elastic, or light-transmitting
 
 Wood is easy to trim and swells with moisture, which improves its hold. Plastic can be moulded or bent (Marzouk et al, n.d.). Light-reflecting plastic wedges separate teeth less well than wood (Hilton and Broome, 2013).
 
@@ -29,11 +29,11 @@ Wood is easy to trim and swells with moisture, which improves its hold. Plastic 
 
 **Other uses**
 
-- **Pre-wedging:** opens a tight contact before the band is placed, and compensates for band thickness.
-- **During preparation:** protects the papilla, the dam and the adjacent tooth.
-- **Examination and finishing:** gives brief access to a proximal surface.
-- **With a separation ring:** supports the gingival part of a sectional band.
-- **Rubber dam:** can hold the dam in an embrasure.
+- **Pre-wedging:** opens a tight contact before the band is placed. Repeated tightening opens it more than a single insertion (Hilton and Broome, 2013).
+- **During preparation:** protects the papilla, rubber dam and adjacent tooth.
+- **Rapid separation:** for detecting proximal caries, Class III access and polishing.
+- **With a ring:** seals the gingival part of a sectional band.
+- **On band removal:** lowers the risk of amalgam fracture.
 
 ## Methods of wedging
 
@@ -48,26 +48,28 @@ Wood is easy to trim and swells with moisture, which improves its hold. Plastic 
 
 ## Placement rules
 
-- Insert from the wider embrasure. This is usually lingual, but Singh (2020) advises the buccal side in lower teeth and the palatal side in upper teeth.
+- Insert from the wider embrasure. This is usually lingual, but buccal between the upper molars (Pucci et al, 2020). Singh (2020) advises buccal in lower teeth and palatal in upper teeth.
 - Place the base of the wedge gingival to the margin.
-- Trim each wedge to fit its embrasure.
+- Trim it to fit its embrasure.
 - Insert it firmly, then burnish the band.
-- Keep it in place until the material has set.
 
 ## Faults
 
 | Fault | Result |
 |---|---|
-| Too high | Concavity in the restoration |
-| Too loose | Overhang and open contact |
-| Too large or forced | Papilla injury or distorted band |
+| Upside down, or above the margin | Concave surface and overhang |
+| Too high and large | Open contact |
+| Too loose | Little separation, overhang |
+| Too short in height | Contact too large, papilla crowded |
 
 ## Conclusion
 
-The wedge seals, shapes, separates and stabilizes. A matrix without a wedge cannot reliably prevent an overhang.
+A wedge separates less than a ring: contact tightness rose 0.98 N with a wedge and 5.48 N with a ring (Loomans et al, 2007). It is still needed to seal the gingival margin.
 
 ## References
 
 1. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.12, Contacts and contours.
 2. Hilton TJ, Broome JC. Direct posterior esthetic restorations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.11.
 3. Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. New Delhi: Wolters Kluwer (India); 2020. Ch.13, Matrices.
+4. Pucci CR, Torres CRG, Abdalla AI. Matrix and wedge systems. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.8.
+5. Loomans BA, Opdam NJ, Bronkhorst EM, et al. A clinical study on interdental separation techniques. Oper Dent. 2007;32(3):207-211. PMID 17555170.
