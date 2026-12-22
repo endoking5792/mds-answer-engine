@@ -32,7 +32,7 @@ Question bank: `Question Paper Bank/*_MASTER_REPOSITORY.md` in the Vault repo. T
 | `matrices_contacts_contours` | 17 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17) | checked 278 missing 0 | clean on 17; look at: none | own-session review done 2026-12-23; Niranjan review next |
 | `esthetics_smile_design` | 19 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19) | checked 413 missing 0 | clean on 19; look at: none | own-session review done 2026-12-23; Niranjan review next |
 | `infection_control_geriatric` | 17 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17) | checked 379 missing 0 | clean on 17; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `instruments_nanotechnology` | 1 (Q01) | checked 347 missing 0 | clean on 1; look at: none | Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18 |
+| `instruments_nanotechnology` | 4 (Q01, Q02, Q03, Q04) | checked 347 missing 0 | clean on 4; look at: none | Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18 |
 | All other topics below | 0 | - | - | not started |
 
 These drafts have not been reviewed by Niranjan or by a second reader. "Clean" means the script found every quoted phrase and matched every citation; it does not prove every statement.
