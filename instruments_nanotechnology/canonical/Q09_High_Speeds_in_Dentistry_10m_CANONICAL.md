@@ -14,8 +14,7 @@ High or ultra-high speed means more than 200,000 rpm (Ritter et al, 2019). Marzo
 2. Less vibration felt. Around 6,000 rpm the vibration is about 100 cycles per second and most annoying; above 1,300 cycles it is not perceived (Marzouk et al, 1985).
 3. The patient is less apprehensive and the operator less tired.
 4. Better control, as the bur does not roll out of the preparation.
-5. Smaller and fewer instruments, which last longer.
-6. Several teeth can be treated in one visit.
+5. Several teeth can be treated in one visit.
 
 ## Demerits and control
 
