@@ -27,7 +27,7 @@ Question bank: `Question Paper Bank/*_MASTER_REPOSITORY.md` in the Vault repo. T
 |---|---|---|---|---|
 | `pulp_capping_vpt` | 15 (P1, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14) | checked 427 missing 0 | clean on 15; look at: none | all drafted; second-reader check and Niranjan review |
 | `endo_regeneration_healing` | 15 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15) | checked 398 missing 0 | clean on 15; look at: none | all drafted; second-reader check and Niranjan review |
-| `cons_caries_remineralization` | 0 () | checked 294 missing 0 | clean on 0; look at: none | Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25 |
+| `cons_caries_remineralization` | 1 (Q01) | checked 295 missing 0 | clean on 1; look at: none | Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25 |
 | All other topics below | 0 | - | - | not started |
 
 These drafts have not been reviewed by Niranjan or by a second reader. "Clean" means the script found every quoted phrase and matched every citation; it does not prove every statement.

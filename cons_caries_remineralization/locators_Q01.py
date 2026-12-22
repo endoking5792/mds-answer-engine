@@ -109,5 +109,6 @@ L = {
  'bo1_vacc': ('bo', 'As several bacteria contribute to the development of dental caries, this strategy appears not promising'),
  'bo1_overseal': ('bo', 'The indiscriminate use of sealants is unacceptable and may be considered an overtreatment'),
  'bo1_resin': ('bo', 'glass ionomers should not be used as a tight sealing cannot be ensured'),
+ 'st1_32': ('st', 'Prescription-strength fluoridated dentifrices (daily) 4950 32'),
  'bo1_hcl': ('bo', '15% hydrochloric acid, applied for 2 min'),
 }
