@@ -55,7 +55,7 @@ Anterior guidance is established first. The mandibular posterior teeth are then 
 
 The *twin-table* technique uses two incisal tables to develop molar disclusion (Hobo, 1991). The *twin-stage* procedure first builds a standard cusp angle without the anterior segment, and then adds anterior guidance to produce disclusion. It regards cusp angle as the main determinant of occlusion, and does not require the condylar path to be measured (Hobo and Takayama, 1997).
 
-*Appraisal:* disclusion is predictable without special recording. Twin tables are technique sensitive, and the twin-stage procedure cannot be used for malaligned teeth (Thimmappa et al, 2021).
+*Appraisal:* disclusion is predictable, and little special equipment is needed. Twin tables are technique sensitive, and the twin-stage procedure cannot be used for malaligned teeth (Thimmappa et al, 2021).
 
 ### Gnathological approach
 
