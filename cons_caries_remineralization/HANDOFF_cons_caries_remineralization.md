@@ -8,7 +8,8 @@
 - [x] Q04 25m
 - [x] Q05 25m
 - [x] Q06 25m
-- [ ] Q07 25m caries immunity (next)
+- [x] Q07 25m
+- [ ] Q08 25m recent trends in remineralization (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
