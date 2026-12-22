@@ -12,7 +12,7 @@ The periapical film is two-dimensional, shows bone loss late and gives no inform
 
 | Advance | Contribution | Limit |
 |---|---|---|
-| Direct digital sensors | Immediate image; dose about 55% below D-speed film (Lam, 2012a) | Rigid, costly |
+| Direct digital sensors | Immediate image; dose about 55% below D-speed film; newest exceed 20 line pairs/mm (Lam, 2012a) | Rigid, costly |
 | Phosphor plates | Thin, flexible | Need scanning |
 | Digital subtraction | Shows change in bone | Needs identical views |
 | Cone beam computed tomography (CBCT) | Three-dimensional view | Dose, metal streaks |

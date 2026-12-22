@@ -187,7 +187,7 @@ Radiographs form part of the legal record, help to explain treatment and allow a
 | Principle | X-rays are converted to an electrical signal shown at once | A europium-doped barium fluorohalide plate stores a latent image that a laser scanner releases |
 | Speed | Immediate | A scanning step is needed |
 | Comfort | Rigid, 4-7 mm thick, usually with a cable | Thin and flexible, like film |
-| Active area | Less than 80% of the surface | Nearly the whole plate |
+| Active area | Less than 80% of the surface | The whole plate |
 | Resolution | About 11 line pairs/mm | About 8 line pairs/mm |
 | Weakness | Cost, bulk | Scratches, loss of image in light |
 

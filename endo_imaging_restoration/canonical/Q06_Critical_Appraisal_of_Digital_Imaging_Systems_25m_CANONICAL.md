@@ -22,7 +22,7 @@ A digital imaging system captures an image as numbers, called pixels in two dime
 
 ### 1. Image quality
 
-Solid-state sensors resolve about 11 line pairs/mm and phosphor plates about 8, while film exceeds 22 (Lam, 2012). On this measure film is better. The unaided eye resolves only about 8, so much of the difference is not seen in practice.
+Median figures are about 11 line pairs/mm for solid-state sensors, 8 for phosphor plates and over 22 for film, but the newest CCD sensors exceed 20 (Lam, 2012). Nair, Levin and Nair (2021) rate current sensors as equal to film or better. The unaided eye resolves only about 8.
 
 A sensor may record 16,384 shades of grey, but most monitors show 256 and the eye separates about 64 (Lam, 2012). Adjusting contrast can bring out part of this range, but it can also create false edges beside metal restorations, which may be mistaken for recurrent caries.
 
@@ -48,7 +48,7 @@ Images do not fade, can be copied without loss and are shared in the DICOM forma
 |---|---|---|
 | Display | Immediate | After scanning |
 | Comfort | Poorer | Better |
-| Active area | Less than 80% of the surface | Nearly all |
+| Active area | Less than 80% of the surface | All |
 | Damage | Cable or impact, costly to replace | Scratches, cheaper to replace |
 | Best suited to | Endodontic treatment | Surveys and large practices |
 
@@ -60,7 +60,7 @@ It detects small changes and gives better agreement between observers on whether
 
 **For:** it removes superimposition and performs better than periapical images for bone lesions, with a pooled area under the curve of 0.96 in artificial lesions (Leonardi Dutra et al, 2016). It changed retreatment plans in 49.8% of cases (Nair, Levin and Nair, 2021).
 
-**Against:** the dose is higher, metal causes streaks, and a scan changes plans more surely than it improves healing. A Cochrane review found no evidence that it improved healing after surgery compared with radiographs, but this rested on one trial of 39 participants (Del Fabbro et al, 2016). For caries, the dose from CBCT of the same region is 10-100 times that of a bitewing (Göstemeyer and Schwendicke, 2019), so it should not be taken for this purpose. If a scan already exists, the crowns should still be examined.
+**Against:** the dose is higher and metal causes streaks. A Cochrane review found no evidence that it improved healing after surgery compared with radiographs, but this rested on one trial of 39 participants (Del Fabbro et al, 2016). CBCT shows cavitated proximal lesions more accurately than a bitewing, but metal causes artefacts and the dose is 10-100 times higher (Göstemeyer and Schwendicke, 2019). It should not be taken for caries, but an existing scan should be checked for it.
 
 ## Appraisal of optical systems
 
@@ -84,20 +84,20 @@ They cannot show periapical bone, and they add to bitewings but do not replace t
 |---|---|
 | Digital is faster | Supported, especially for solid-state sensors |
 | Digital lowers dose | True per image, less certain per patient |
-| Digital is sharper than film | Not supported |
+| Digital is sharper than film | Disputed; older sensors were not |
 | Digital diagnoses better | Equal for bitewing and periapical images; better for CBCT in selected tasks |
 | Digital improves outcomes | Not yet shown |
 
 ## Conclusion
 
-Digital systems have clear advantages in speed, storage, communication and dose per image. They have not made two-dimensional diagnosis much more accurate, and three-dimensional imaging must be justified for each patient. The quality of diagnosis still depends on correct positioning, careful reading and clinical examination. The best system is the one that answers the question with the lowest dose and is used by a trained clinician.
+Digital systems have clear advantages in speed, storage, communication and dose per image. They have not made two-dimensional diagnosis much more accurate, and three-dimensional imaging must be justified for each patient. The best system is the one that answers the question with the lowest dose and is used by a trained clinician.
 
 ## References
 
 1. Lam EWN. Intraoral digital imaging. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.4.
-2. Göstemeyer G, Schwendicke F. Digital bitewing radiographs. In: Ferreira Zandona A, Longbottom C, editors. Detection and Assessment of Dental Caries: A Clinical Guide. Cham: Springer Nature Switzerland; 2019. Ch.12.
-3. Leonardi Dutra K, Haas L, Porporatti AL, Flores-Mir C, Nascimento Santos J, Mezzomo LA, et al. Diagnostic accuracy of cone-beam computed tomography and conventional radiography on apical periodontitis: a systematic review and meta-analysis. J Endod. 2016;42(3):356-364. https://doi.org/10.1016/j.joen.2015.12.015. PMID 26902914.
-4. Nair MK, Levin MD, Nair UP. Radiographic interpretation. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.2.
+2. Nair MK, Levin MD, Nair UP. Radiographic interpretation. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.2.
+3. Göstemeyer G, Schwendicke F. Digital bitewing radiographs. In: Ferreira Zandona A, Longbottom C, editors. Detection and Assessment of Dental Caries: A Clinical Guide. Cham: Springer Nature Switzerland; 2019. Ch.12.
+4. Leonardi Dutra K, Haas L, Porporatti AL, Flores-Mir C, Nascimento Santos J, Mezzomo LA, et al. Diagnostic accuracy of cone-beam computed tomography and conventional radiography on apical periodontitis: a systematic review and meta-analysis. J Endod. 2016;42(3):356-364. https://doi.org/10.1016/j.joen.2015.12.015. PMID 26902914.
 5. Del Fabbro M, Corbella S, Sequeira-Byron P, Tsesis I, Rosen E, Lolato A, et al. Endodontic procedures for retreatment of periapical lesions. Cochrane Database Syst Rev. 2016;10:CD005511. https://doi.org/10.1002/14651858.CD005511.pub3. PMID 27759881.
 6. Kühnisch J. Near-infrared light transillumination. In: Ferreira Zandona A, Longbottom C, editors. Detection and Assessment of Dental Caries: A Clinical Guide. Cham: Springer Nature Switzerland; 2019. Ch.15.
 7. Kim BI. Quantitative light-induced fluorescence. In: Ferreira Zandona A, Longbottom C, editors. Detection and Assessment of Dental Caries: A Clinical Guide. Cham: Springer Nature Switzerland; 2019. Ch.16.

@@ -38,7 +38,7 @@ Photographs record shade, form, wear and cracks, and help the patient and labora
 
 ## CBCT and artificial intelligence
 
-CBCT should not be taken for caries, because its dose may be 10-100 times that of a bitewing of the same region (Göstemeyer and Schwendicke, 2019). Artificial intelligence detects proximal caries with a pooled sensitivity of 0.94, but a dentist must verify positive findings (Carvalho et al, 2024).
+CBCT shows cavitation more accurately than a bitewing, but should not be taken for caries because its dose is 10-100 times higher (Göstemeyer and Schwendicke, 2019). Artificial intelligence detects proximal caries with a pooled sensitivity of 0.94, but a dentist must verify positive findings (Carvalho et al, 2024).
 
 ## Cautions
 

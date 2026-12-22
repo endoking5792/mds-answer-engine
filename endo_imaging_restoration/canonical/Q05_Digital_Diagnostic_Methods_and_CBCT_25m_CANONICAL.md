@@ -16,18 +16,21 @@ A digital diagnostic method records information electronically so that it can be
 | CBCT | Cone-shaped beam records a volume | Complex anatomy, lesions, resorption, trauma | Dose, metal artefacts |
 | Ultrasound with Doppler | Echoes and blood flow | Cyst or granuloma, healing | Needs thin overlying bone |
 | Magnetic resonance imaging | Radio signal from hydrogen | Pulp, inflammation, soft tissue | Cost, time, overestimates size (Candemil et al, 2024) |
-| Electronic apex locator | Impedance of the canal | Working length | Affected by metal contact and open apices |
-| Pulse oximetry and laser Doppler flowmetry | Light absorbed or scattered by blood | Pulp blood supply after trauma | Technique-sensitive |
+| Electronic apex locator | Compares electrical impedance in the canal at two frequencies | Working length | Unreliable with metal contact, bleeding or an open apex (Malkhassian, Plazas and Nahmias, 2012) |
+| Pulse oximetry | Red and infrared light absorbed by haemoglobin | Pulp vitality, especially after trauma | Blocked by restorations; needs a fitted sensor |
+| Laser Doppler flowmetry | Infrared light scattered by moving red cells | Pulp blood flow | Not in routine use |
 | Digital microscope camera | Magnified image capture | Cracks, orifices, records | Surface view only |
 | Artificial intelligence | Pattern recognition on images | Marks possible lesions | Evidence mostly from research settings |
 
-Direct sensors resolve about 11 line pairs/mm and phosphor plates about 8. The dose of digital radiography is about 55% less than that of D-speed film (Lam, 2012a). For endodontics, CCD and CMOS sensors are preferred because the image is immediate (Nair, Levin and Nair, 2021).
+Pulse oximetry and laser Doppler flowmetry test the blood supply, not the nerve response, so they are true vitality tests (Berman and Rotstein, 2021).
+
+Direct sensors resolve about 11 line pairs/mm and phosphor plates about 8, although newer versions exceed 20 and reach 13. The dose of digital radiography is about 55% less than that of D-speed film (Lam, 2012a). For endodontics, CCD and CMOS sensors are preferred because the image is immediate (Nair, Levin and Nair, 2021).
 
 ## Cone beam computed tomography
 
 ### Principle
 
-A cone-shaped beam and a flat detector turn 180-360 degrees around the patient's head. The whole volume is captured in one rotation, with up to 570 exposures (Kfir and Basrani, 2012). The computer builds a volume of equal-sided voxels, which is viewed in axial, sagittal and coronal planes. The dose is considerably lower than that of medical CT.
+A cone-shaped beam and a flat detector turn 180-360 degrees around the patient's head. The whole volume is captured in one rotation, with up to 570 exposures (Kfir and Basrani, 2012). The computer builds a volume of equal-sided voxels, which is viewed in axial, sagittal and coronal planes. A typical study gives about 20-500 µSv, against about 2100 µSv for a medical CT of the head (Nair, Levin and Nair, 2021).
 
 **Suggested diagram:** source, cone-shaped beam, head and flat detector, with the three viewing planes of a molar.
 
@@ -95,11 +98,13 @@ Digital methods have made endodontic diagnosis quicker, easier to record and low
 ## References
 
 1. Candemil AP, Alves Dos Santos GN, Oliveira ML, Gatti F, Silva-Sousa YTC, Silva-Sousa AC, et al. Accuracy of magnetic resonance imaging in clinical endodontic applications: a systematic review. J Endod. 2024;50(4):434-449. https://doi.org/10.1016/j.joen.2024.01.014. PMID 38290691.
-2. Lam EWN. Intraoral digital imaging. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.4. (2012a)
-3. Nair MK, Levin MD, Nair UP. Radiographic interpretation. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.2.
-4. Kfir A, Basrani B. General principles of radiology in endodontics. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.1.
-5. Lam EWN. Introduction to cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.20. (2012b)
-6. American Association of Endodontists; American Academy of Oral and Maxillofacial Radiology. AAE and AAOMR joint position statement: use of cone beam computed tomography in endodontics 2015 update. J Endod. 2015;41(9):1393-1396. PMID 26320105.
-7. Sousa Melo SL, Fayad MI, Gohel A, Johnson BR, Kalathingal S, Mahdian M, et al. AAE and AAOMR joint position statement: use of cone-beam computed tomography in endodontics 2025 update. J Endod. 2026;52(1):4-13. https://doi.org/10.1016/j.joen.2025.09.008. PMID 41412684.
-8. Leonardi Dutra K, Haas L, Porporatti AL, Flores-Mir C, Nascimento Santos J, Mezzomo LA, et al. Diagnostic accuracy of cone-beam computed tomography and conventional radiography on apical periodontitis: a systematic review and meta-analysis. J Endod. 2016;42(3):356-364. https://doi.org/10.1016/j.joen.2015.12.015. PMID 26902914.
-9. PradeepKumar AR, Shemesh H, Nivedhitha MS, Hashir MMJ, Arockiam S, Uma Maheswari TN, et al. Diagnosis of vertical root fractures by cone-beam computed tomography in root-filled teeth with confirmation by direct visualization: a systematic review and meta-analysis. J Endod. 2021;47(8):1198-1214. https://doi.org/10.1016/j.joen.2021.04.022. PMID 33984375.
+2. Malkhassian G, Plazas A, Nahmias Y. Electronic apex locators and conventional radiograph in working length measurement. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.14.
+3. Berman LH, Rotstein I. Diagnosis. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.1.
+4. Lam EWN. Intraoral digital imaging. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.4. (2012a)
+5. Nair MK, Levin MD, Nair UP. Radiographic interpretation. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.2.
+6. Kfir A, Basrani B. General principles of radiology in endodontics. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.1.
+7. Lam EWN. Introduction to cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.20. (2012b)
+8. American Association of Endodontists; American Academy of Oral and Maxillofacial Radiology. AAE and AAOMR joint position statement: use of cone beam computed tomography in endodontics 2015 update. J Endod. 2015;41(9):1393-1396. PMID 26320105.
+9. Sousa Melo SL, Fayad MI, Gohel A, Johnson BR, Kalathingal S, Mahdian M, et al. AAE and AAOMR joint position statement: use of cone-beam computed tomography in endodontics 2025 update. J Endod. 2026;52(1):4-13. https://doi.org/10.1016/j.joen.2025.09.008. PMID 41412684.
+10. Leonardi Dutra K, Haas L, Porporatti AL, Flores-Mir C, Nascimento Santos J, Mezzomo LA, et al. Diagnostic accuracy of cone-beam computed tomography and conventional radiography on apical periodontitis: a systematic review and meta-analysis. J Endod. 2016;42(3):356-364. https://doi.org/10.1016/j.joen.2015.12.015. PMID 26902914.
+11. PradeepKumar AR, Shemesh H, Nivedhitha MS, Hashir MMJ, Arockiam S, Uma Maheswari TN, et al. Diagnosis of vertical root fractures by cone-beam computed tomography in root-filled teeth with confirmation by direct visualization: a systematic review and meta-analysis. J Endod. 2021;47(8):1198-1214. https://doi.org/10.1016/j.joen.2021.04.022. PMID 33984375.

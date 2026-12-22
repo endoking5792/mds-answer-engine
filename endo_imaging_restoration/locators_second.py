@@ -49,7 +49,10 @@ L = {
  'w2_metal': ('dac', 'if metallic restorations are present and it provides a high radiation dose'),
  'w2_foti': ('dac', 'Lesion appears dark on light background'),
  'w2_qlfd': ('dac', 'appears darker than sound enamel tissue due to light scattering'),
- # Q09
+ 'w2_nir': ('dac', 'sound enamel is highly transparent in the near-infrared range'),
+ 'w2_whole': ('r4', 'the entire surface of the receptor is active'),
+ # Q09, Q12
+ 'w2_burn': ('stu', 'Misdiagnosis may occur when cervical burnout'),
  'w2_scan': ('ing', 'digitize the image by secondary capture'),
  'w2_comp': ('r1', 'Digital images have been shown to perform comparably with conventional intraoral film'),
  # Q13 to Q18

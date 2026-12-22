@@ -37,7 +37,7 @@ Tachibana and Matsumoto explored CT in endodontics in 1990. A resolution of 0.6 
 
 ## Limitations
 
-- **Medical CT:** high dose, high cost and limited availability (Kfir and Basrani, 2012).
+- **Medical CT:** high cost, limited availability (Kfir and Basrani, 2012) and high dose, about 2100 µSv for the head against 20-500 µSv for a typical CBCT (Nair, Levin and Nair, 2021).
 - **CBCT:** resolution of about 2 line pairs/mm, against 15-20 for conventional radiographs, and poor soft tissue contrast.
 - **Both:** scatter from enamel, gutta-percha and metal, and blurring from movement.
 
@@ -49,7 +49,7 @@ The intraoral radiograph is still taken first. A limited-field scan is used only
 
 ## Conclusion
 
-CT brought the third dimension to endodontics, and CBCT made it practical. It is valuable in difficult diagnosis, resorption, trauma and surgery, provided that the benefit outweighs the dose.
+CT brought the third dimension to endodontics, and CBCT made it practical. It is valuable in difficult cases when the benefit outweighs the dose.
 
 ## References
 

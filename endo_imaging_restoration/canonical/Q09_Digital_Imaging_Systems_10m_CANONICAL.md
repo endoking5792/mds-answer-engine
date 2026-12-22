@@ -11,8 +11,8 @@ A digital imaging system records X-rays on an electronic receptor and displays t
 ## Types
 
 1. **Direct:** charge-coupled device (CCD) and complementary metal oxide semiconductor (CMOS) sensors.
-2. **Semi-direct:** photostimulable phosphor (PSP) plates.
-3. **Indirect:** a film that has been scanned or photographed.
+2. **Semi-direct:** photostimulable phosphor (PSP) plates, read by a scanner.
+3. **Indirect:** a film digitised by scanner or camera.
 4. **Three-dimensional:** cone beam computed tomography (CBCT).
 
 ## How they work
@@ -24,8 +24,8 @@ A digital imaging system records X-rays on an electronic receptor and displays t
 |---|---|---|
 | Image | Immediate | After scanning |
 | Receptor | Rigid, 4-7 mm thick | Thin, flexible |
-| Resolution | About 11 line pairs/mm | About 8 line pairs/mm |
-| Active area | Less than 80% | Nearly whole plate |
+| Resolution | About 11 line pairs/mm; newest over 20 | About 8 line pairs/mm; newest 13 |
+| Active area | Less than 80% | Whole plate |
 | Problem | Cost, bulk | Scratches |
 
 (Lam, 2012)
@@ -42,7 +42,7 @@ A digital imaging system records X-rays on an electronic receptor and displays t
 ## Disadvantages
 
 - High cost.
-- Lower resolution than film, which exceeds 22 line pairs/mm (Lam, 2012).
+- Older sensors resolve less than film, which exceeds 22 line pairs/mm (Lam, 2012). Current ones are rated equal or better (Nair, Levin and Nair, 2021).
 - Discomfort from bulky sensors.
 - Barriers are needed because sensors cannot be autoclaved.
 - Easy retakes may cancel the saving in dose.

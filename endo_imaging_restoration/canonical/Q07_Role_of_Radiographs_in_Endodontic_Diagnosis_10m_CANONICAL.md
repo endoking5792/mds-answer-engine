@@ -42,7 +42,7 @@ Radiographs show the hard tissues that cannot be seen clinically. They support t
 
 - It is a two-dimensional image with superimposition.
 - Pulp inflammation is not visible.
-- Bone loss appears late, after about 30-50% of mineral is lost (Estrela, Bueno and Alencar, 2012).
+- Bone loss appears late, after a mineral loss of 30-40% (Nair, Levin and Nair, 2021) or 30-50% (Estrela, Bueno and Alencar, 2012).
 - It cannot separate a cyst from a granuloma.
 - Observers vary: five dentists agreed in only 67% of cases (Gopikrishna, 2021).
 - Vertical fractures are seen only if the beam runs along the fracture plane.
@@ -57,5 +57,6 @@ The radiograph is essential in endodontic diagnosis when it is well made, taken 
 
 1. Basrani B. Radiographic considerations during the endodontic treatment. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.13.
 2. Ørstavik D. Healing of chronic apical periodontitis. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.16.
-3. Estrela C, Bueno MR, Alencar AHG. Interpretation of periapical lesions using cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.21.
-4. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.6, Clinical diagnostic methods.
+3. Nair MK, Levin MD, Nair UP. Radiographic interpretation. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.2.
+4. Estrela C, Bueno MR, Alencar AHG. Interpretation of periapical lesions using cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.21.
+5. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.6, Clinical diagnostic methods.
