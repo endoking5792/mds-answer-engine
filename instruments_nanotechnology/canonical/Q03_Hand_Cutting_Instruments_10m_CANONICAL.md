@@ -12,7 +12,7 @@ Hand cutting instruments are bladed instruments, moved by the operator's hand, t
 
 - **Handle:** serrated, for grip.
 - **Shank:** joins handle to blade and carries one, two or three angles.
-- **Blade:** ends in a bevelled cutting edge, which should lie within 2 mm of the handle axis so that the instrument does not rotate (Ritter et al, 2019).
+- **Blade:** ends in a bevelled cutting edge, which should lie within 2 mm (Ritter et al, 2019) or 3 mm (Marzouk et al, 1985) of the handle axis to prevent rotation.
 
 Carbon steel keeps a better edge but corrodes. Stainless steel resists corrosion and is now preferred (Hilton et al, 2013). Carbide blades cut well but are brittle.
 
@@ -52,15 +52,15 @@ Walls need not be planed perfectly smooth, so their part today is small. It is s
 
 ## Limits
 
-They are slow, need sharpening and skill, and cannot open sound enamel.
+They are slow, need sharpening, and cannot open sound enamel.
 
 ## Conclusion
 
-Rotary instruments give access and outline. Hand instruments finish the margin and remove caries with control, so both are needed.
+Rotary instruments give access and outline. Hand instruments finish the margin and remove caries with control.
 
 ## References
 
 1. Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019.
-2. Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Chicago: Quintessence; 2013. Ch.7.
-3. Schriks MC, van Amerongen WE. Atraumatic perspectives of ART: psychological and physiological aspects of treatment with and without rotary instruments. Community Dent Oral Epidemiol. 2003;31(1):15-20. PMID 12542428.
-4. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. New Delhi: Ishiyaku EuroAmerica/AITBS; 1985.
+2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. New Delhi: Ishiyaku EuroAmerica/AITBS; 1985.
+3. Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Chicago: Quintessence; 2013. Ch.7.
+4. Schriks MC, van Amerongen WE. Atraumatic perspectives of ART: psychological and physiological aspects of treatment with and without rotary instruments. Community Dent Oral Epidemiol. 2003;31(1):15-20. PMID 12542428.

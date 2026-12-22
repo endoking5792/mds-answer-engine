@@ -17,7 +17,7 @@
 |---|---|
 | Wide, light handle | Less muscle load. A 10 mm, 15 g handle needed the least pinch force in simulated scaling (Dong et al, 2006) |
 | Carbide-tipped blade | Most efficient cutting, but brittle (Marzouk et al, 1985); sharpen on diamond |
-| Off-angle hatchet (blade turned 45°) | Walls with difficult access |
+| Off-angle hatchet: blade turned 45° (Hilton et al, 2013) or a quarter turn (Marzouk et al, 1985) | Walls with difficult access |
 | Titanium nitride-coated condenser | Condensing composite with less sticking |
 | Thin flexible spatula; interproximal carver | Shaping veneers; removing proximal excess |
 | Contact-forming instrument | Holds the matrix against the adjacent tooth during curing |

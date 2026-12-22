@@ -36,7 +36,7 @@ The electric engine of 1874 was later built into the dental unit, with a cord dr
 
 ### 3. High-speed revolution (1947 to 1957)
 
-Three changes came close together:
+Three changes came together:
 
 - **Tools:** diamond and tungsten carbide could cut enamel at speed without dulling.
 - **Bearings:** ball bearings allowed higher speed with less friction.
@@ -93,7 +93,7 @@ New risks came with it: pulp damage, over-cutting, aerosol, eye injury and heari
 
 ## Conclusion
 
-Rotary cutting has moved from a hand-turned drill at 300 rpm to turbines near 300,000 rpm. The turning point was the meeting of the carbide bur, the diamond and the air turbine between 1942 and 1957. Development since then has aimed at control and tooth conservation, not speed.
+Rotary cutting has moved from a hand drill at 300 rpm to turbines of 300,000 to 400,000 rpm. The turning point was the meeting of the carbide bur, the diamond and the air turbine between 1942 and 1957. Development since then has aimed at control and tooth conservation, not speed.
 
 ## References
 

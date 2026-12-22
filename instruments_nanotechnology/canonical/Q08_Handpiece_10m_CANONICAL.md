@@ -19,6 +19,8 @@ A handpiece holds and rotates a cutting instrument at the working site.
 | Bur change | Chuck, push-button |
 | Light | Plain, fibre-optic or LED |
 
+Marzouk et al (1985) place ultra-high speed at 100,000 rpm and above.
+
 ## Structure
 
 **Air-driven high-speed handpiece** (Singh, 2020)
@@ -72,6 +74,7 @@ The air turbine is light and fast, while the electric handpiece has torque and c
 ## References
 
 1. Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019.
-2. Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. Gurgaon: Wolters Kluwer (India); 2020.
-3. Banerjee A, Watson TF. Pickard's Guide to Minimally Invasive Operative Dentistry. 10th ed. Oxford: Oxford University Press; 2015. Ch.5.
-4. Choi C, Driscoll CF, Romberg E. Comparison of cutting efficiencies between electric and air-turbine dental handpieces. J Prosthet Dent. 2010;103(2):101-107. PMID 20141814.
+2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. New Delhi: Ishiyaku EuroAmerica/AITBS; 1985.
+3. Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. Gurgaon: Wolters Kluwer (India); 2020.
+4. Banerjee A, Watson TF. Pickard's Guide to Minimally Invasive Operative Dentistry. 10th ed. Oxford: Oxford University Press; 2015. Ch.5.
+5. Choi C, Driscoll CF, Romberg E. Comparison of cutting efficiencies between electric and air-turbine dental handpieces. J Prosthet Dent. 2010;103(2):101-107. PMID 20141814.

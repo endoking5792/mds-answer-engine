@@ -21,5 +21,6 @@
 - [x] Q17 5m
 - [x] Q18 5m
 - [x] topic review
+- [x] second-reader check of all 18 answers, findings merged into `audit/AUDIT_2026-12-23.md`
 
-Same file layout and commands as cons_caries_remineralization. Shared book locators are in `locators_core.py`, journal notes in `audit/_lit_notes.md`.
+Same file layout and commands as cons_caries_remineralization. Shared book locators are in `locators_core.py` (second reader: `locators_second_a.py`, `locators_second_b.py`), journal notes in `audit/_lit_notes.md`. Next: Niranjan's review of the points listed in the audit note.

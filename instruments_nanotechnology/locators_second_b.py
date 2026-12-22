@@ -30,3 +30,8 @@ L = {
  'yb90': ('rit','operating hand rests on the opposite hand'), 'yb91': ('mar','fingers of the left hand (for a right-handed operator)'), 'yb92': ('rit','instrument should crossover the proximal phalange'), 'yb93': ('rit','employed in the area of the maxillary arch'), 'yb94': ('hil','used frequently with the Wedelstaedt chisel'),
 }
 
+# reconciliation of the two readers (2026-12-23)
+L.update({
+ 'yb95': ('gar', '1994 Contemporary air-turbine hand3,00,000 piece with coolant to 4,00,000'),
+ 'yb96': ('gar', 'second number is 95 to 100, it is distal GMT'),
+})
