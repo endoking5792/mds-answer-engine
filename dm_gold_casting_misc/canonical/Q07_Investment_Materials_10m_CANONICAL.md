@@ -2,19 +2,18 @@
 
 **Marks:** 10 · short essay
 
-**Answer blueprint:** Definition → requirements → composition → classification → gypsum bonded → phosphate bonded → ethyl silicate bonded → comparison → special types → conclusion
+**Answer blueprint:** Requirements → composition → expansion → types → comparison
 
 ## Definition
 
-An investment is a refractory material placed around a wax pattern to form the mould into which alloy or ceramic is cast.
+A refractory material that surrounds a wax pattern to form the casting mould.
 
 ## Requirements
 
 - Reproduce fine detail and give a smooth casting
-- Withstand casting temperature and force without releasing corrosive gas
-- Expand enough to offset casting shrinkage (about 1.4% for gold, 2.0% for nickel-chromium and 2.3% for cobalt-chromium)
-- Porous enough for gases to escape
-- Break away easily after casting
+- Withstand casting heat and force without corrosive gas
+- Expand to offset casting shrinkage (gold 1.4%, nickel-chromium 2.0%, cobalt-chromium 2.3%)
+- Let gases escape, and break away easily after casting
 
 (McCabe and Walls, 2008; Bhat et al, 2019)
 
@@ -22,46 +21,51 @@ An investment is a refractory material placed around a wax pattern to form the m
 
 - **Refractory:** quartz or cristobalite
 - **Binder:** gypsum, phosphate or silica; it names the material
-- **Modifiers:** chlorides, boric acid, copper or graphite, colour
+- **Modifiers:** chlorides, boric acid; copper or graphite as reducing agents
+
+## How the mould expands
+
+1. **Setting expansion**, as the binder crystals grow.
+2. **Hygroscopic expansion**, when water is added as it sets.
+3. **Thermal expansion**, with the α to β **inversion** of quartz at 573°C and cristobalite at 200 to 270°C (Anusavice et al, 2013). By 600°C quartz expands 1.4%, cristobalite 1.8% (Bhat et al, 2019).
 
 ## Gypsum-bonded investment
 
 - **Composition:** silica 60 to 80%, gypsum 15 to 30%, modifiers (Bhat et al, 2019).
 - **Types:** I, thermal expansion; II, hygroscopic expansion; III, for partial dentures.
 - **Setting expansion** of about 0.3% rises to 1.3% with added water (McCabe and Walls, 2008).
-- **Limit:** gypsum breaks down on overheating and releases sulphur gases. It is used only for alloys melting below about 1000°C (Anusavice et al, 2013).
+- **Limit:** overheated gypsum breaks down and releases sulphur gases. Use it only for alloys melting below 1000°C (Anusavice et al, 2013).
 
 ## Phosphate-bonded investment
 
 - **Composition:** silica 80%; magnesium oxide and ammonium dihydrogen phosphate 20%.
-- Mixed with **colloidal silica**, which raises expansion and strength.
+- **Colloidal silica** liquid raises expansion and strength.
 - **Total expansion:** about 2.0% (McCabe and Walls, 2008) to 2.4% (Bhat et al, 2019).
 - **Burnout:** 750 to 1030°C (Anusavice et al, 2013).
+- **Faults:** sticks to the casting, and leaves a rougher surface than gypsum (Bhat et al, 2019).
 
 ## Ethyl silicate-bonded investment
 
-A silica gel binds silica particles. It withstands very high temperature, but shrinks on drying, gives off flammable alcohol and is nearly non-porous. It is rarely used (Bhat et al, 2019).
+A silica gel binds silica. It is for base metal partial dentures (Anusavice et al, 2013). It shrinks on drying, is non-porous and gives off flammable alcohol, so it is rarely used (Bhat et al, 2019).
 
 ## Comparison
 
 | | Gypsum | Phosphate | Ethyl silicate |
 |---|---|---|---|
-| Alloys | Gold | High-fusing noble, base metal | Base metal |
+| Alloys | Gold | High-fusing | Base metal |
 | Strength at 2 hours (minimum, McCabe and Walls, 2008) | 1.5 MPa | 2.5 to 3.0 MPa | 1.5 MPa |
 | Porosity | Good | Lower; vent | Poor; vent |
-| Removal | Easy | Difficult | Moderate |
-| Surface | Smooth | Rougher | Smooth |
 
 ## Special types
 
 - **Soldering investment:** very low expansion.
 - **Divestment:** die stone and investment combined.
-- **For titanium:** magnesia, alumina or zirconia based, because titanium reacts with silica.
-- **For pressed ceramics:** phosphate bonded.
+- **For titanium,** which reacts with silica: magnesia, alumina or zirconia based.
+- **For pressed ceramics:** phosphate bonded (Anusavice et al, 2013).
 
 ## Conclusion
 
-The alloy decides the investment. Use gypsum-bonded investment for conventional gold and phosphate-bonded investment for high-fusing alloys, and match expansion to casting shrinkage.
+The alloy decides the investment, and expansion must match casting shrinkage.
 
 ## References
 

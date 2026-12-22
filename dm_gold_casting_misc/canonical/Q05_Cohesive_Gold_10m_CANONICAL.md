@@ -2,7 +2,7 @@
 
 **Marks:** 10 · short essay
 
-**Answer blueprint:** Definition → basis of cohesion → cohesive v/s noncohesive → types → degassing → properties → compaction → uses → conclusion
+**Answer blueprint:** Cohesion → types → degassing → properties → compaction → uses
 
 ## Definition
 
@@ -10,7 +10,7 @@ Cohesive gold is pure gold with a surface free of oxides and impurities, so that
 
 ## Basis of cohesion
 
-When two clean surfaces are pressed into contact, metallic bonds form between them. This is **cold welding**. Gases, moisture or other films prevent it (Anusavice et al, 2013).
+When two clean surfaces are pressed together, metallic bonds form. This is **cold welding**. Gases, moisture or other films prevent it (Anusavice et al, 2013).
 
 ## Cohesive and noncohesive gold
 
@@ -20,7 +20,7 @@ When two clean surfaces are pressed into contact, metallic bonds form between th
 | Increments | Weld | Do not weld; held by wedging |
 | Conversion | Lost by contamination | Regained by heat if the film is ammonia; not if it is sulphur or phosphorus |
 
-Makers add ammonia on purpose. It keeps off harmful contaminants and is driven off by heat before use (Marzouk et al, 1985).
+Makers add ammonia to keep off harmful contaminants; heat drives it off before use (Marzouk et al, 1985).
 
 ## Types
 
@@ -46,7 +46,7 @@ Makers add ammonia on purpose. It keeps off harmful contaminants and is driven o
 
 (Anusavice et al, 2013)
 
-It is ductile, does not tarnish and conducts heat well.
+Pure gold melts at 1063 °C. Its thermal expansion, 14.4 × 10⁻⁶/°C, is close to that of tooth, 11.4 × 10⁻⁶/°C (Sikri, 2020). It is ductile, does not tarnish and conducts heat well.
 
 ## Compaction
 
@@ -61,10 +61,11 @@ Small class I, III, V and VI lesions, lightly loaded class II lesions, and repai
 
 ## Conclusion
 
-Cohesion depends on a clean surface. Correct heating, a dry field and careful compaction turn soft pure gold into a hard, durable restoration.
+Clean gold, a dry field and careful compaction turn a soft metal into a hard, durable restoration.
 
 ## References
 
 1. Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019.
 2. Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. St Louis: Elsevier Saunders; 2013.
 3. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. New Delhi: Ishiyaku EuroAmerica/AITBS; 1985.
+4. Sikri VK. Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020 (eBook edition). Ch.15 Direct filling gold.

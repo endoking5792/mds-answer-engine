@@ -2,7 +2,7 @@
 
 **Marks:** 10 · short essay
 
-**Answer blueprint:** Definition → requirements → classification → gypsum → resin → metal → others → die spacer → accuracy → conclusion
+**Answer blueprint:** Requirements → classification → gypsum → resin → metal → refractory → spacer → accuracy
 
 ## Definition
 
@@ -39,7 +39,7 @@ They are cheap, easy and suit all impression materials, and are the most success
 
 ## Resin dies
 
-- **Epoxy:** tough and abrasion resistant, but shrinks 0.1 to 0.2%, so the die is slightly undersized.
+- **Epoxy:** tough and abrasion resistant, but shrinks 0.1 to 0.2%, so the die is slightly undersized. The unset resin is toxic to skin (Bhat et al, 2019).
 - **Acrylic:** shrinks about 0.6%, too much for accurate work (Anusavice et al, 2013).
 
 Resins suit elastomers, not hydrocolloid or compound.
