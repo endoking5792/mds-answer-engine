@@ -17,6 +17,7 @@
 - [x] Q13 100m
 - [x] Q14 20m
 - [x] Q15 20m
-- [ ] Q16 Custom posts (7m) (next)
+- [x] Q16 7m
+- [ ] Q17 3R concept (5m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
