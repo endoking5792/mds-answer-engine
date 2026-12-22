@@ -1,0 +1,25 @@
+# Locators first needed by Q03 (50m dental imaging): ultrasound and MRI detail.
+F_EXTRA = {}
+L = {
+ 'i_us': ('r19', 'the exam is based on the piezoelectric effect and on the reflection of ultrasound'),
+ 'i_1620': ('r19', 'frequencies ranging from 1.6 to 20 MHz'),
+ 'i_cyst': ('r19', 'filled with clear fluid, without inclusions'),
+ 'i_cystv': ('r19', 'Cystic lesion: well-contoured'),
+ 'i_gran': ('r19', 'exhibiting a vascular supply within its tissue at the color-power Doppler'),
+ 'i_sumer': ('r19', 'the US diagnosis of periapical granuloma is reliable, while the diagnosis of periapical cyst is less precise'),
+ 'i_dopp': ('r19', 'Blood vessels moving toward the transducer appear as red'),
+ 'i_probe': ('r19', 'topped with the echographic gel'),
+ 'i_follow': ('r19', 'the follow-up of treatment based on the changes in vascular perfusion'),
+ 'i_h': ('r19', 'because of the hydrogen content in the organic compounds'),
+ 'i_black': ('r19', 'enamel and dentin appear black, the pulp chamber and root canal are either white or light grey'),
+ 'i_soft': ('r19', 'Its best performance is in showing soft tissues and vessels'),
+ 'i_stir': ('r19', 'short tau inversion recovery'),
+ 'i_swift': ('r19', 'Sweep Imaging with Fourier Transformation'),
+ 'i_swiftv': ('r19', 'still needs to be perfected for its in vivo application'),
+ 'i_osteo': ('r19', 'MRI becomes an elective diagnostic technique'),
+ 'i_time': ('r19', 'longer scanning time compared to CT'),
+ 'i_micro': ('r18', 'nondestructive imaging tool'),
+ 'i_micro2': ('r18', 'within a few microns'),
+ 'i_ct06': ('r18', 'the spatial resolution of 0.6 mm was found to be insufficient'),
+ 'i_ctsurg': ('r18', 'beneficial information on mandibular canals and their proximity to the lesion'),
+}
