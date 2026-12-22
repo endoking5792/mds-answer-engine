@@ -1,0 +1,8 @@
+# HANDOFF: infection_control_geriatric
+
+## Progress
+- [x] _QUESTIONS.md (17 answers planned)
+- [x] Q01 50m
+- [ ] Q02 25m (next)
+
+Same file layout and commands as cons_caries_remineralization. Shared book locators are in `locators_core.py`, journal notes in `audit/_lit_notes.md`.
