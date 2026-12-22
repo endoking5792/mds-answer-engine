@@ -411,4 +411,6 @@ L = {
  'g_open': ('g22', 'vertical dimension of occlusion is indicated and will create the'),
  'g_space': ('g22', 'the closest speaking space or by having the patient wear an'),
  'g_1984': ('g22', 'for occlusal wear in 1984, which has since become the standard'),
+ 'i_flat': ('g8', 'by having a vertically flat labial middle third'),
+ 'i_vg': ('g8', 'Basically, vertical grooves or lines should be diminished and'),
 }
