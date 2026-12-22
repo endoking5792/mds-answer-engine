@@ -6,7 +6,7 @@
 
 ## Meaning
 
-**Contact** is the area where adjacent teeth touch. **Contour** is the pattern of convex and concave curves on the tooth surfaces. Together they form the marginal ridges and embrasures.
+**Contact** is the area where adjacent teeth touch. **Contour** is the pattern of convex and concave curves on the tooth surfaces. Together they form marginal ridges and embrasures.
 
 ## Normal form
 
