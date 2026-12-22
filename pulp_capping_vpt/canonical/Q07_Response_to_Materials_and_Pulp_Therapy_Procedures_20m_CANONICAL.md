@@ -61,19 +61,21 @@ In **stepwise excavation**, the cavity is sealed temporarily and re-entered afte
 
 **Indication:** larger or delayed traumatic exposure, or carious exposure with superficial inflammation.
 
+This procedure keeps the pulp alive in an immature tooth, so that the root can complete its formation (apexogenesis).
+
 About 2–3 mm of coronal pulp is removed with a high-speed diamond under water spray. Bleeding is controlled, and the wound is capped and sealed as above.
 
 ## 4. Full pulpotomy
 
 **Indication:** bleeding that persists after partial removal, or extensive coronal inflammation.
 
-The coronal pulp is removed to the canal orifices. Each orifice is inspected for haemostasis, then covered with calcium silicate cement and restored. If bleeding continues, pulpectomy and root canal treatment are needed (Bjørndal, 2025).
+The coronal pulp is removed to the canal orifices. Each orifice is inspected for haemostasis, then covered with calcium silicate cement and restored. If bleeding continues, pulpectomy and root canal treatment are needed. The same operation with a temporary restoration serves as an emergency pulpotomy for pain relief (Bjørndal, 2025).
 
 **Diagram:** four sectioned teeth showing indirect capping, direct capping, partial pulpotomy and full pulpotomy.
 
 ## Follow-up and results
 
-Review at 6 and 12 months, then yearly for four years if necessary. Success has been reported as 92% at two years for partial pulpotomy, and as 95% at one year for full pulpotomy in irreversible pulpitis (Careddu et al, 2024). Pooled direct capping success at 2–3 years was 84% with mineral trioxide aggregate and 59% with calcium hydroxide (Dammaschke, 2024).
+Review at 6 and 12 months, then yearly for four years if necessary. Success has been reported as 92% at two years for partial pulpotomy, as 89% for partial pulpotomy of traumatised anterior teeth, and as 95% at one year for full pulpotomy in irreversible pulpitis (Careddu et al, 2024). Pooled direct capping success at 2–3 years was 84% with mineral trioxide aggregate and 59% with calcium hydroxide (Dammaschke, 2024).
 
 ## Clinical significance
 

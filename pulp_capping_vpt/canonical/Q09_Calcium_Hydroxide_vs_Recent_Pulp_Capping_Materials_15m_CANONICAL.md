@@ -4,7 +4,7 @@
 
 ## Introduction
 
-A pulp capping agent is placed over an exposed pulp, or over thin dentine near it, to protect the pulp and promote a hard tissue barrier. Hermann introduced calcium hydroxide for this purpose around 1930 (Dammaschke, 2024). It was the standard agent for decades, but hydraulic calcium silicate cements are now preferred.
+A pulp capping agent is placed over an exposed pulp, or over thin dentine near it, to protect the pulp and promote a hard tissue barrier. Hermann introduced calcium hydroxide for this purpose around 1930 (Dammaschke, 2024). Hydraulic calcium silicate cements are now preferred.
 
 ## Ideal requirements
 
@@ -18,7 +18,7 @@ An agent should be antimicrobial without being toxic to the pulp, induce hard ti
 
 **Disadvantages**
 
-- Poor adaptation to dentine and no adhesion.
+- Poor adaptation to dentine.
 - Dissolution over time, allowing leakage.
 - Tunnel defects in the bridge.
 - Hard-setting salicylate products are not recommended for direct capping (Bogen, Dammaschke and Chandler, 2021).
@@ -50,15 +50,16 @@ An agent should be antimicrobial without being toxic to the pulp, induce hard ti
 | Cost | Low | Higher |
 | Pooled success at 1 year | 65% | 86% (MTA and Biodentine) |
 | Pooled success at 2–3 years | 59% | MTA 84%; Biodentine 86% |
+| Pooled success at 4–5 years | 56% | MTA 81% |
 
 (Bogen, Dammaschke and Chandler, 2021; Dammaschke, 2024)
 
-The evidence is not unanimous: one study of young permanent molars judged MTA and calcium hydroxide comparable (Goodis et al, 2012). In another comparison at three years, however, 85% of MTA-capped teeth survived against 52% with calcium hydroxide. Tunnel defects have been reported beneath both groups (Bogen, Dammaschke and Chandler, 2021). No significant difference has been shown between the various calcium silicates (Dammaschke, 2024).
+The evidence is not unanimous. One study of young permanent molars judged MTA and calcium hydroxide comparable (Goodis et al, 2012), and one calcium hydroxide series reported 89% success at 35 years (Dammaschke, 2024). In another study, however, three-year success was 85% with MTA against 52% with calcium hydroxide. Tunnel defects have been reported beneath both groups (Bogen, Dammaschke and Chandler, 2021). No significant difference has been shown between the various calcium silicates (Dammaschke, 2024).
 
 ## Comment
 
 - The advantage of recent materials lies mainly in **permanence of the seal**. Calcium hydroxide starts repair but does not protect it for long.
-- Calcium hydroxide remains acceptable where cost or availability limits choice, provided the final seal is excellent. A higher late failure rate should be expected.
+- Calcium hydroxide remains acceptable where cost or availability limits choice, provided the final seal is excellent.
 - In anterior teeth, a bismuth-free cement is preferable.
 - No agent compensates for wrong diagnosis, uncontrolled bleeding or a leaking restoration.
 

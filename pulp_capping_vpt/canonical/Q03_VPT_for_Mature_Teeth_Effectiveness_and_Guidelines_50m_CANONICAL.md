@@ -33,6 +33,7 @@ The evidence on age is not uniform. Bogen, Dammaschke and Chandler (2021) note t
 
 - Necrotic tissue, or purulent or serous discharge from the pulp.
 - Bleeding that cannot be controlled even at the canal orifices.
+- Need for a post and core (Careddu et al, 2024).
 - Unrestorable tooth, advanced periodontal disease or uncontrolled caries.
 - Trauma that has compromised the pulpal blood supply (Careddu et al, 2024).
 
@@ -69,31 +70,33 @@ Obtain consent for a change of procedure before starting, because the final choi
 
 ### 1. Caries removal without exposure
 
-In adults, stepwise excavation exposed the pulp in 21% of teeth, compared with 36% after complete removal. Among teeth without exposure, 60% and 46% respectively were clinically and radiographically normal at 5 years (Fransson and Bjørndal, 2024).
+In adults, stepwise excavation exposed the pulp in 21% of teeth, compared with 36% after complete removal. Among teeth without exposure, 60% and 46% respectively were clinically and radiographically normal at 5 years. At one year the methods had not differed. One-stage selective removal succeeded in 80% at 5 years against 56% for stepwise excavation, possibly because many patients missed the second visit (Fransson and Bjørndal, 2024).
 
 ### 2. Exposed pulp
 
 | Procedure | Finding | Source |
 |---|---|---|
-| Direct capping, calcium hydroxide | 59% at 2–3 years | Dammaschke, 2024 |
-| Direct capping, MTA | 84% at 2–3 years | Dammaschke, 2024 |
+| Direct capping, calcium hydroxide | 59% at 2–3 years; 56% at 4–5 years | Dammaschke, 2024 |
+| Direct capping, MTA | 84% at 2–3 years; 81% at 4–5 years | Dammaschke, 2024 |
 | Direct capping *v.* partial pulpotomy, reversible pulpitis, mature teeth | 81.3% *v.* 91.5% at 1 year; difference not significant | Taha et al, 2025 |
 | Partial pulpotomy, adults | 100% in reversible and 78% in irreversible pulpitis | Bjørndal, 2025 |
 | Partial pulpotomy, mature molars with symptomatic irreversible pulpitis | 91.8% with hypochlorite lavage, 84% with chlorhexidine at 1 year; difference not significant | Mishra et al, 2026 |
+| Partial pulpotomy, traumatised permanent anterior teeth | 89% | Careddu et al, 2024 |
+| Full pulpotomy, carious exposure, reversible pulpitis | More than 90%; same success as root canal treatment | Careddu et al, 2024 |
 | Full pulpotomy, symptomatic irreversible pulpitis | 95% at 1 year; 88% at 3 years | Careddu et al, 2024 |
 | Full pulpotomy, irreversible pulpitis, all cases | 86% overall; closed apex 83%, open apex 96% | Careddu et al, 2024 |
 
-Two patterns emerge. Calcium silicate cements perform better than calcium hydroxide. In severe pulpitis, removing more of the inflamed coronal pulp is generally advised, since partial pulpotomy succeeded in only 60% of severe cases in one study (Bjørndal, 2025). The higher figure of Mishra et al (2026) shows that this is not settled.
+Two patterns emerge. Calcium silicate cements perform better than calcium hydroxide. In severe pulpitis, removing more of the inflamed coronal pulp is generally advised, since partial pulpotomy succeeded in only 60% of severe cases in one study (Bjørndal, 2025). This is not settled: Mishra et al (2026) report a higher figure, and the difference between partial and full pulpotomy in irreversible pulpitis was not significant (Careddu et al, 2024).
 
 ### 3. Pulpotomy compared with root canal treatment
 
 - Careddu et al (2024) report similar success in a randomised trial of teeth with irreversible pulpitis, and no difference in postoperative pain in a systematic review.
-- A later meta-analysis of five randomised trials (832 participants) also found equal success, with a risk ratio of 1.00 (95% CI 0.81–1.24). Pain at 7 days did not differ, although it was lower on day 1 after pulpotomy. The authors still regard root canal treatment as the reference treatment (Alhajeri et al, 2026).
+- A later meta-analysis of five randomised trials (832 participants) also found equal success, with a risk ratio of 1.00 (95% CI 0.81–1.24). Pain at 7 days did not differ, although it was lower on day 1 after pulpotomy, a finding that depended on individual trials. The authors still regard root canal treatment as the reference treatment (Alhajeri et al, 2026).
 - Pulpotomy takes less treatment and keeps living radicular tissue. Root canal treatment has the longer record.
 
 ### 4. Choice of material
 
-In a review of 26 randomised trials, ProRoot MTA pulpotomy in permanent teeth succeeded in 96%, 90% and 96% at 6, 12 and 24 months (Silva et al, 2025). MTA and calcium-enriched mixture cement each gave at least 98% clinical success in molars with irreversible pulpitis (Bogen, Dammaschke and Chandler, 2021). Biodentine and MTA pulpotomies showed no difference (Holme et al, 2025). Handling, setting time, staining and cost may therefore guide selection among these cements.
+In a review of 26 randomised trials, ProRoot MTA pulpotomy in permanent teeth succeeded in 96%, 90% and 96% at 6, 12 and 24 months. The evidence was of moderate certainty, and 14 of the trials had a high risk of bias (Silva et al, 2025). MTA and calcium-enriched mixture cement each gave at least 98% clinical success in molars with irreversible pulpitis (Bogen, Dammaschke and Chandler, 2021). Biodentine and MTA pulpotomies showed no difference (Holme et al, 2025). Handling, setting time, staining and cost may therefore guide selection among these cements.
 
 ### 5. Factors that influence success
 
@@ -119,6 +122,7 @@ Results must be read with care. Follow-up is often short, definitions of pulpiti
 | **European Society of Endodontology (ESE), 2019** | Position statement on deep caries and the exposed pulp in permanent teeth. Advises selective removal to avoid exposure. If the pulp is exposed by caries, advises capping or pulpotomy under an enhanced protocol with a calcium silicate cement |
 | **American Association of Endodontists (AAE), 2021** | Supports VPT in mature teeth, but recommends complete removal of infected and demineralised tissue in deep caries |
 | **ESE S3-level guideline, 2023** | First guideline of this level in endodontics, based on 14 commissioned systematic reviews graded by GRADE. Covers deep caries with and without spontaneous pain and with and without exposure |
+| **International Association of Dental Traumatology and ESE (trauma)** | Exposed pulps of mature and immature traumatised teeth should receive VPT; partial pulpotomy is preferred for large or delayed exposures |
 | **Cochrane** | Complete removal has higher odds of failure than stepwise excavation (moderate certainty) and possibly than one-stage selective removal (very low certainty) |
 | **International Caries Consensus Collaboration** | In deep lesions with a vital pulp, preserving pulpal health takes priority over restoration success |
 
@@ -131,7 +135,7 @@ Results must be read with care. Follow-up is often short, definitions of pulpiti
 - Use rubber dam, asepsis, antibacterial lavage, a calcium silicate cement and an early definitive restoration.
 - Follow up clinically and radiographically.
 
-**Main disagreement.** The AAE view on complete removal rests on histological inflammation in extracted teeth. The ESE and the caries groups give more weight to clinical trials and to avoidance of exposure (Fransson and Bjørndal, 2024). Dammaschke (2024) supports the concern of the AAE. Once exposure has occurred, both approaches require carious tissue to be removed before the pulp is covered.
+**Main disagreement.** The AAE view on complete removal rests on histological inflammation in extracted teeth. The ESE and the caries groups give more weight to clinical trials and to avoidance of exposure (Fransson and Bjørndal, 2024). Fransson and Bjørndal (2024) object that only 12 teeth were studied, 8 of them after 3 months. Dammaschke (2024) supports the concern of the AAE. Once exposure has occurred, both approaches require carious tissue to be removed before the pulp is covered.
 
 ## Follow-up and definition of success
 

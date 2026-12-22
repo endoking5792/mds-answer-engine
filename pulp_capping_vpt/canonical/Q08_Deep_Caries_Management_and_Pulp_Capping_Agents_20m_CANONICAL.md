@@ -80,11 +80,11 @@ BioAggregate, calcium-enriched mixture cement and EndoSequence root repair mater
 
 ## Comparison of results
 
-| Agent | Pooled success at 2–3 years |
-|---|---|
-| Calcium hydroxide | 59% |
-| MTA | 84% |
-| Biodentine | 86% |
+| Agent | Pooled success at 2–3 years | At 4–5 years |
+|---|---|---|
+| Calcium hydroxide | 59% | 56% |
+| MTA | 84% | 81% |
+| Biodentine | 86% | Not given |
 
 (Dammaschke, 2024)
 

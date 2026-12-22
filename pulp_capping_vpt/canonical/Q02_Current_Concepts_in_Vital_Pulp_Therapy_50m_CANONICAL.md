@@ -69,14 +69,14 @@ Selective removal means hard, clean dentine at the periphery for a good seal, wi
 
 (Fransson and Bjørndal, 2024)
 
-**Evidence.** In adults, exposure occurred in 36% of teeth after complete removal and in 21% after stepwise excavation. In another trial, one-stage selective removal gave 80% success at 5 years against 56% for stepwise excavation (Fransson and Bjørndal, 2024). The second visit can itself expose the pulp, and some patients do not return for it.
+**Evidence.** In adults, exposure occurred in 36% of teeth after complete removal and in 21% after stepwise excavation. In another trial, one-stage selective removal gave 80% success at 5 years against 56% for stepwise excavation (Fransson and Bjørndal, 2024). The second visit can itself expose the pulp, and many patients in that trial did not return for it. At one year, no difference was seen between complete and selective removal (Fransson and Bjørndal, 2024).
 
 **The present disagreement.**
 
 | For selective removal | For complete removal |
 |---|---|
 | The European Society of Endodontology (ESE) advocates selective removal (Dal-Fabbro, de Souza Araújo and Bottino, 2024) | The American Association of Endodontists (AAE) considers complete removal indispensable (Dal-Fabbro, de Souza Araújo and Bottino, 2024) |
-| Cochrane found higher odds of failure, mainly exposure, with complete removal (Fransson and Bjørndal, 2024) | Selective removal left histological chronic inflammation in 68–100% of teeth, against 7–33% failure after complete removal and capping (Dammaschke, 2024) |
+| Cochrane found higher odds of failure, mainly exposure, with complete removal; certainty was moderate against stepwise excavation but very low against one-stage removal (Fransson and Bjørndal, 2024) | Selective removal left histological chronic inflammation in 68–100% of teeth, against 7–33% histological failure after complete removal and capping with calcium hydroxide (Dammaschke, 2024) |
 | Fransson and Bjørndal (2024) call complete removal in deep caries overtreatment | Bacteria and endotoxin remaining in dentine may sustain inflammation (Dammaschke, 2024) |
 
 The two positions partly measure different things: the first rests mainly on clinical success and avoided exposure, the second on histology.
@@ -100,8 +100,9 @@ The operative choice can therefore change during treatment, as the pulp is seen 
 | **MTA** | Good seal; sets in moisture; sustained alkalinity | Sets in up to 228 minutes; bismuth oxide can discolour teeth |
 | **Biodentine** | Sets in about 15 minutes; can also replace dentine | Full hardening takes 85 minutes |
 | **Resin-modified calcium silicate** (TheraCal LC) | Light-cured and convenient | Contains 45% resin; monomers cytotoxic *in vitro* |
+| **Premixed putties** | No mixing; easy to carry and place | Setting time varies between brands |
 
-(Bogen, Dammaschke and Chandler, 2021)
+(Bogen, Dammaschke and Chandler, 2021; Careddu et al, 2024)
 
 Pooled success of direct capping at 2–3 years was 59% with calcium hydroxide, 84% with MTA and 86% with Biodentine. The calcium silicate cements did not differ significantly from one another (Dammaschke, 2024). Hard-setting calcium salicylate cements are no longer recommended for direct capping or pulpotomy (Bogen, Dammaschke and Chandler, 2021).
 
@@ -110,7 +111,7 @@ Pooled success of direct capping at 2–3 years was 59% with calcium hydroxide, 
 1. Confirm the diagnosis and restorability; obtain a periapical radiograph.
 2. Anaesthetise, isolate with rubber dam and disinfect the crown.
 3. Remove caries under magnification with sterile burs. Clear the periphery first.
-4. If the pulp is exposed, irrigate with sodium hypochlorite 1.5–5.25% and apply gentle pressure with a moist pellet. One trial of direct capping gave 89% survival at one year with 2.5% hypochlorite and 55% with saline (Dammaschke, 2024).
+4. If the pulp is exposed, irrigate with sodium hypochlorite 1.5–5.25% and apply gentle pressure with a moist pellet. One trial of direct capping gave 89% survival at one year with 2.5% hypochlorite and 55% with saline. Chlorhexidine 2% is an alternative, but disinfects carious dentine less well (Dammaschke, 2024).
 5. Avoid ferric sulphate and similar agents in permanent teeth, because they mask the true state of the pulp (Dammaschke, 2024).
 6. If bleeding persists, remove inflamed tissue with a high-speed diamond under water spray and reassess at each level.
 7. Place the calcium silicate cement gently. Recommended thickness is 1.5–3 mm (Bogen, Dammaschke and Chandler, 2021) or at least 2–3 mm (Careddu et al, 2024).
@@ -122,13 +123,16 @@ Pooled success of direct capping at 2–3 years was 59% with calcium hydroxide, 
 |---|---|
 | Direct capping, pooled | 87.5% at 6–12 months; 72.9% after more than 3 years (Dammaschke, 2024) |
 | Partial pulpotomy | 92% at 2 years (Careddu et al, 2024) |
+| Partial pulpotomy, traumatised permanent anterior teeth | 89% (Careddu et al, 2024) |
 | Full pulpotomy in irreversible pulpitis | 95% at 1 year; 88% at 3 years (Careddu et al, 2024) |
+
+In irreversible pulpitis, partial pulpotomy has given lower success than full pulpotomy, but not significantly so. Much of this evidence carries a high risk of bias (Careddu et al, 2024).
 
 The ESE defines success as an asymptomatic tooth that remains vital for at least one year, without apical periodontitis or resorption, and with continued root development if immature (Cushley et al, 2024). Review is advised at 6 and 12 months, then yearly for up to four years if necessary (Careddu et al, 2024). After full pulpotomy, 95% of teeth responded to electric testing but only 13.5% to cold, so a negative cold test alone does not mean failure (Cushley et al, 2024).
 
 ## Limitations and future directions
 
-No chairside test yet measures pulp inflammation reliably, definitions vary, and long-term trials are few. Laboratory work is exploring simvastatin-loaded nanofibres, self-assembling peptides, chitosan scaffolds and GSK3 inhibitors acting through Wnt signalling (Dal-Fabbro, de Souza Araújo and Bottino, 2024). These aim at guided dentine regeneration but are not yet routine clinical materials.
+No chairside test yet measures pulp inflammation reliably, though biomarkers in dentine fluid and pulp blood are under study (Dammaschke, 2024). Definitions vary, and long-term trials are few. Laboratory work is exploring simvastatin-loaded nanofibres, self-assembling peptides, chitosan scaffolds and GSK3 inhibitors acting through Wnt signalling (Dal-Fabbro, de Souza Araújo and Bottino, 2024). These aim at guided dentine regeneration but are not yet routine clinical materials.
 
 ## Conclusion
 

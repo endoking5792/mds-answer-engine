@@ -24,7 +24,7 @@ They form calcium hydroxide during hydration, giving sustained alkalinity, calci
 
 (Bogen, Dammaschke and Chandler, 2021; Careddu et al, 2024)
 
-Direct capping with these cements has given 83.4–100% success over 1–7.4 years (Bogen, Dammaschke and Chandler, 2021). No significant difference has been shown between them (Dammaschke, 2024).
+Treating carious exposures with these cements has given 83.4–100% success over 1–7.4 years (Bogen, Dammaschke and Chandler, 2021). No significant difference has been shown between them (Dammaschke, 2024).
 
 ## 2. Resin-modified calcium silicate
 
@@ -38,7 +38,7 @@ TheraCal LC contains 45% Portland cement and 45% resin. It is light-cured and co
 - **GSK3 inhibitors**, which stimulate dentine formation through Wnt signalling.
 - **Dentine matrix-derived bioinks** for printed constructs (Dal-Fabbro, de Souza Araújo and Bottino, 2024).
 
-Most remain at laboratory stage. In one clinical trial of pulpotomy for irreversible pulpitis, a simvastatin preparation gave 92.5% success at 12 months, against 96.2% with MTA (Gehlot et al, 2026).
+Most remain at laboratory stage. In one pulpotomy trial in irreversible pulpitis, simvastatin with tricalcium phosphate gave 92.5% success at 12 months, against 96.2% with MTA, not significantly different (Gehlot et al, 2026).
 
 ## Clinical choice
 
@@ -46,7 +46,7 @@ Use a bismuth-free, quick-setting calcium silicate in visible teeth. Control ble
 
 ## Conclusion
 
-MTA and Biodentine are the established newer agents. Regenerative materials are promising but need clinical proof.
+MTA and Biodentine are the established newer agents. Regenerative materials need clinical proof.
 
 ## References
 

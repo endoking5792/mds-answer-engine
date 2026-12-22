@@ -38,7 +38,8 @@ Rubber dam, magnification and sterile burs are used. Bleeding is controlled with
 |---|---|
 | Direct capping, calcium hydroxide | 59% at 2–3 years |
 | Direct capping, MTA | 84% at 2–3 years |
-| Partial pulpotomy | 92% at 2 years |
+| Partial pulpotomy, carious exposure | 92% at 2 years |
+| Partial pulpotomy, traumatised anterior teeth | 89% |
 | Full pulpotomy, irreversible pulpitis | 95% at 1 year; 88% at 3 years |
 
 (Dammaschke, 2024; Careddu et al, 2024)
@@ -48,7 +49,7 @@ Rubber dam, magnification and sterile burs are used. Bleeding is controlled with
 - European guidance favours selective caries removal; American guidance favours complete removal (Dal-Fabbro, de Souza Araújo and Bottino, 2024).
 - No test shows the true extent of inflammation.
 - Whether the bridge is true dentine is disputed.
-- Long-term trials are few.
+- Long-term trials are few, and many carry a high risk of bias (Careddu et al, 2024).
 
 ## Conclusion
 

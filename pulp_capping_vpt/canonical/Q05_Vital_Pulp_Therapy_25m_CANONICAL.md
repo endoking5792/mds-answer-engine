@@ -4,7 +4,7 @@
 
 ## Definition
 
-Vital pulp therapy (VPT) comprises procedures that preserve the vitality and function of all or part of the pulp after caries, trauma or restorative injury. The purpose is to avoid or delay root canal treatment, because teeth with vital pulps survive longer (Bogen, Dammaschke and Chandler, 2021). In immature teeth it also allows root development to continue.
+Vital pulp therapy (VPT) comprises procedures that preserve the vitality and function of all or part of the pulp after caries, trauma or restorative injury. The purpose is to avoid or delay root canal treatment, because root-filled teeth are extracted more often than teeth that are not root-filled (Fransson and Bjørndal, 2024). In immature teeth it also allows root development to continue (apexogenesis).
 
 ## Classification of techniques
 
@@ -39,7 +39,7 @@ In the absence of microorganisms, the pulp can close an exposure with hard tissu
 - Necrotic pulp or purulent exudate.
 - Uncontrollable bleeding.
 - Unrestorable tooth, or one that cannot be isolated and sealed.
-- Advanced periodontal disease.
+- Advanced periodontal disease, or need for a post and core.
 
 Periapical disease has traditionally been a contraindication. Signs of irreversible pulpitis no longer exclude pulpotomy if haemostasis is obtained (Bjørndal, 2025).
 
@@ -64,6 +64,8 @@ The European Society of Endodontology supports selective removal, whereas the Am
 | Bleeding persists, or coronal inflammation is extensive | Full pulpotomy |
 | Bleeding persists at the orifices, or necrosis is present | Pulpectomy and root canal treatment |
 
+Full pulpotomy with a temporary restoration also gives emergency pain relief until definitive treatment (Bjørndal, 2025).
+
 **Common steps**
 
 1. Anaesthetise, isolate with rubber dam and disinfect the crown.
@@ -86,7 +88,7 @@ At 2–3 years, pooled success of direct capping was 59% with calcium hydroxide,
 
 Success means a symptom-free, vital tooth after at least one year, without apical periodontitis or resorption, and with continued root growth in immature teeth (Cushley et al, 2024). Review is advised at 6 and 12 months, then yearly for up to four years if necessary.
 
-Partial pulpotomy has shown 92% success at two years. Full pulpotomy in irreversible pulpitis has shown 95% at one year and 88% at three years (Careddu et al, 2024). After full pulpotomy, a negative cold test alone is not failure, because sensibility is often reduced.
+Partial pulpotomy has shown 92% success at two years, and 89% in traumatised anterior teeth. Full pulpotomy in irreversible pulpitis has shown 95% at one year and 88% at three years (Careddu et al, 2024). After full pulpotomy, a negative cold test alone is not failure, because sensibility is often reduced.
 
 **Factors favouring success** are correct diagnosis, asepsis, control of bleeding, a biocompatible sealing cement and an immediate restoration. Delay beyond two days increases failure (Careddu et al, 2024). Severe pulpitis lowers success. Age and size of exposure are less important.
 
@@ -96,8 +98,8 @@ VPT is a graded treatment. The least invasive procedure that leaves only healthy
 
 ## References
 
-1. Bogen G, Dammaschke T, Chandler N. Vital pulp therapy. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. Elsevier; 2021. Ch.24.
-2. Fransson H, Bjørndal L. Vital pulp treatment modalities: the management of deep caries using selective and non-selective removal of carious tissue, stepwise excavation and indirect pulp capping. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.4.
+1. Fransson H, Bjørndal L. Vital pulp treatment modalities: the management of deep caries using selective and non-selective removal of carious tissue, stepwise excavation and indirect pulp capping. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.4.
+2. Bogen G, Dammaschke T, Chandler N. Vital pulp therapy. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. Elsevier; 2021. Ch.24.
 3. Dammaschke T. Vital pulp treatment modalities: direct pulp capping. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.5.
 4. Bjørndal L. Vital pulp therapy for permanent molars. In: Peters OA, editor. The Guidebook to Molar Endodontics. Springer Nature Switzerland; 2025. Ch.5.
 5. Dal-Fabbro R, de Souza Araújo IJ, Bottino MC. Vital pulp treatment – material selection. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.7.

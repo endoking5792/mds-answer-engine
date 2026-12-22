@@ -16,7 +16,7 @@ The pulp is threatened by heat of cutting, conductive restorations, chemical con
 |---|---|---|---|
 | **1. Sealers** | 2–5 µm | Copal varnish; resin-based dentine sealers; bonding agents | Seal tubules and interface |
 | **2. Liners** | Up to 0.5 mm | Calcium hydroxide; resin-modified glass ionomer (RMGI) | Barrier with therapeutic effect |
-| **3. Bases** | Typically 1–2 mm | Glass ionomer, RMGI, zinc phosphate, polycarboxylate, zinc oxide–eugenol | Replace dentine, insulate, support |
+| **3. Bases** | Typically 1–2 mm (Ritter et al, 2019); over 0.75 mm in Phillips (Primus and Shen, 2013) | Glass ionomer, RMGI, zinc phosphate, polycarboxylate, zinc oxide–eugenol | Replace dentine, insulate, support |
 | **4. Pulp capping agents** | Placed over near or actual exposure | Calcium hydroxide; mineral trioxide aggregate (MTA); Biodentine | Hard tissue formation and seal |
 
 (Hilton and Summitt, 2013; Ritter et al, 2019)

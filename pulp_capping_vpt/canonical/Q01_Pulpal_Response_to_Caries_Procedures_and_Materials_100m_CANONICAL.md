@@ -115,7 +115,7 @@ Vasoconstrictors reduce pulpal blood flow in experimental animals (Fouad and Lev
 |---|---|---|
 | 5.5°C | Critical rise before irreversible injury | Tay, Messer and Schwartz, 2012 |
 | 11.0°C | Pulpal necrosis | Tay, Messer and Schwartz, 2012 |
-| 11°F | Destructive reaction even in a normal pulp | Marzouk et al, 1985 |
+| 11°F (about 6°C) | Destructive reaction even in a normal pulp | Marzouk et al, 1985 |
 | 10°C and 20°C (primates) | Irreversible change in 15%; abscess in 60% | Fouad and Levin, 2021 |
 | About 11°C (unanaesthetised human teeth) | No clinical or histological change at 2 to 3 months | Fouad and Levin, 2021 |
 
@@ -162,6 +162,8 @@ This combines a large area, great depth, heat, impression procedures, a leaking 
 |---|---|
 | Air abrasion | No more traumatic than rotary cutting (Hilton and Summitt, 2013) |
 | Laser preparation | With water coolant, minimal response compared with high-speed cutting (Hilton and Summitt, 2013). Fouad and Levin (2021) distinguish by type: Er:YAG is favourable, but Nd:YAG and, to a lesser degree, CO₂ lasers may cause charring and significant inflammation |
+| Pin placement | Inflammation under all types of pin; threaded and friction-locked pins may act through microcracks (Sikri, 2020) |
+| Cavity disinfectants | Peroxide, hypochlorite or calcium hydroxide solutions may be toxic (Fouad and Levin, 2021) |
 | Electrosurgery | Severe reaction if the probe touches a metallic restoration, worse with contact beyond 0.4 seconds (Hilton and Summitt, 2013) |
 | Direct resin provisional crowns; high-output curing lights | Rise may exceed 5.5°C where RDT is below 1 mm (Tay, Messer and Schwartz, 2012) |
 | Vital bleaching | Sensitivity in 15% to 65%, usually reversible (Duncan, Smith and Cooper, 2017). With 38% hydrogen peroxide no histologic effect was found in premolars, but coagulation necrosis was seen in incisors treated for 45 minutes (Fouad and Levin, 2021) |
@@ -211,16 +213,16 @@ Two points emerge. At RDT between 0.5 and 3.0 mm the materials did not differ in
 
 **Resin composite and adhesives.**
 
-- *Etching.* The pulp tolerates low pH if bacteria are excluded (Hilton and Summitt, 2013). With RDT below 0.3 mm, etch-and-rinse bonding gives a more intense response than bonding to unetched dentin (Tay, Messer and Schwartz, 2012).
+- *Etching.* The pulp tolerates low pH if bacteria and resin components are excluded (Hilton and Summitt, 2013). With RDT below 0.3 mm, etch-and-rinse bonding gives a more intense response than bonding to unetched dentin (Tay, Messer and Schwartz, 2012).
 - *Monomers.* Triethylene glycol dimethacrylate and hydroxyethyl methacrylate penetrate dentin readily (Fouad and Levin, 2021). They deplete glutathione and generate reactive oxygen species, leading to cell death. Resin globules in the pulp provoke a foreign body reaction (Tay, Messer and Schwartz, 2012).
-- *Shrinkage.* Contraction, estimated at 0.6% to 1.4% (Fouad and Levin, 2021), and cuspal flexure open gaps to bacteria.
+- *Shrinkage.* Contraction, estimated at 0.6% to 1.4% (Fouad and Levin, 2021) or 1.3% to 3.5% by type of composite (Sikri, 2020), and cuspal flexure open gaps to bacteria.
 - *Direct contact.* Dentin adhesives should not be used for direct pulp capping (Tay, Messer and Schwartz, 2012).
 
 **Amalgam.** The metal itself is well tolerated. Problems arise from early leakage, before corrosion products fill the gap, and from thermal conduction in deep cavities. Thermal sensitivity is usually minor and gone within 30 days (Hilton and Summitt, 2013).
 
 **Calcium hydroxide.** On intact deep dentin it preserves odontoblasts and gives the greatest reactionary dentin deposition, partly by dissolving growth factors out of the matrix (Tay, Messer and Schwartz, 2012). On an exposure, aqueous suspensions cause superficial necrosis, low-grade inflammation and then reorganisation within 30 days (Fouad and Levin, 2021). Bridges beneath the setting product Dycal often contained tunnel defects (Goodis et al, 2012).
 
-**Mineral trioxide aggregate (MTA) and other calcium silicates.** MTA also releases dentin matrix components (Tay, Messer and Schwartz, 2012). In a randomised trial on healthy human pulps, MTA wounds were mostly free of inflammation at one week and covered by a compact barrier within 3 months, more consistently than with Dycal (Goodis et al, 2012). These materials provide both a favourable response and a seal, and are preferred on exposed pulp.
+**Mineral trioxide aggregate (MTA) and other calcium silicates.** MTA also releases dentin matrix components (Tay, Messer and Schwartz, 2012). In a randomised trial on healthy human pulps, pulpotomy wounds under MTA were mostly free of inflammation at one week and covered by a compact barrier within 3 months, more consistently than with Dycal (Goodis et al, 2012). These materials provide both a favourable response and a seal, and are preferred on exposed pulp.
 
 # Clinical significance: protecting the pulp
 
@@ -247,4 +249,4 @@ The pulp answers caries, instruments and materials with the same limited reperto
 6. Bogen G, Dammaschke T, Chandler N. Vital pulp therapy. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. Elsevier; 2021. Ch.24.
 7. Bjørndal L. Vital pulp therapy for permanent molars. In: Peters OA, editor. The Guidebook to Molar Endodontics. Springer Nature Switzerland; 2025. Ch.5.
 8. Goodis HE, Marshall S, Tay FR, Marshall GW Jr. Repair of pulpal injury with dental materials. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's Dental Pulp. 2nd ed. Quintessence; 2012. Ch.13.
-9. Sikri VK. Textbook of Conservative and Restorative Dentistry. CBS Publishers & Distributors; 2020. Ch.31.
+9. Sikri VK. Textbook of Conservative and Restorative Dentistry. CBS Publishers & Distributors; 2020. Ch.17, 22 and 31.

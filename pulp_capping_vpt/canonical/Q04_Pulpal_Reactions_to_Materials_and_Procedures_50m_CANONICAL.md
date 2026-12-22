@@ -63,6 +63,8 @@ Cutting leaves a smear layer that reduces dentine permeability (Sikri, 2020). It
 | **Provisional resin crowns** | Exothermic setting heats the pulp (Tay, Messer and Schwartz, 2012) | Cool, or use an indirect method |
 | **Light curing** | Rise may exceed 5.5°C when RDT is under 1 mm (Tay, Messer and Schwartz, 2012) | Short cycles with air cooling |
 | **Vibration** | Rebound response in the pulp; microcracks in enamel (Marzouk et al, 1985) | Sharp, concentric burs and light contact |
+| **Pin placement** | Inflammation under all types of pin; microcracks may reach the pulp with threaded and friction-locked pins (Sikri, 2020) | Keep the pin channel away from the pulp |
+| **Cavity disinfection** | Hydrogen peroxide or hypochlorite may be toxic (Fouad and Levin, 2021) | Rely on caries removal and a good seal |
 | **Electrosurgery** | Severe if the tip touches a metallic restoration (Hilton and Summitt, 2013) | Avoid metal; keep contact below 0.4 second |
 | **Laser** | Minimal with water cooling (Hilton and Summitt, 2013); Nd:YAG may char dentine and inflame the pulp (Fouad and Levin, 2021) | Correct wavelength and water |
 | **Bleaching** | Sensitivity in 15–65% of patients (Duncan, Smith and Cooper, 2017) | Seal defects, limit time and heat |
@@ -99,9 +101,9 @@ It is thus a good dentine liner but not a pulp capping agent.
 
 ### Resin composite and adhesives
 
-1. **Etching.** The pulp tolerates low pH if bacteria are kept out (Hilton and Summitt, 2013). When RDT is below 0.3 mm the response is more intense than on unetched dentine (Tay, Messer and Schwartz, 2012).
+1. **Etching.** The pulp tolerates low pH if bacteria and resin components are kept out (Hilton and Summitt, 2013). When RDT is below 0.3 mm the response is more intense than on unetched dentine (Tay, Messer and Schwartz, 2012).
 2. **Monomer.** Hydroxyethyl methacrylate and triethylene glycol dimethacrylate pass through dentine (Fouad and Levin, 2021). They deplete glutathione and generate reactive oxygen species.
-3. **Shrinkage.** Marginal gaps admit bacteria.
+3. **Shrinkage.** Marginal gaps admit bacteria. Shrinkage is put at 0.6–1.4% by Fouad and Levin (2021), but at 1.3–3.5%, depending on the type of composite, by Sikri (2020).
 4. **Direct contact.** Resin globules cause a foreign body reaction, so adhesives should not be used for direct capping (Tay, Messer and Schwartz, 2012).
 
 ### Amalgam
@@ -114,7 +116,7 @@ In unexposed cavities it gives the highest odontoblast survival and the greatest
 
 ### Mineral trioxide aggregate and other calcium silicates
 
-Mineral trioxide aggregate releases dentine matrix components (Tay, Messer and Schwartz, 2012). In human teeth, exposures capped with it were covered by compact hard tissue within 3 months, more consistently than with hard-setting calcium hydroxide (Goodis et al, 2012). This group is preferred for direct contact with the pulp.
+Mineral trioxide aggregate releases dentine matrix components (Tay, Messer and Schwartz, 2012). In human teeth, pulpotomy wounds dressed with it were covered by compact hard tissue within 3 months, more consistently than with hard-setting calcium hydroxide (Goodis et al, 2012). This group is preferred for direct contact with the pulp.
 
 ## 3. Interaction of procedure and material
 
@@ -155,6 +157,6 @@ Most procedures and materials cause a mild, reversible reaction if enough dentin
 2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. Ishiyaku EuroAmerica; 1985.
 3. Hilton TJ, Summitt JB. Pulpal considerations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Quintessence; 2013. Ch.6.
 4. Tay FR, Messer H, Schwartz R. Caries, restorative dentistry, and the pulp. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's Dental Pulp. 2nd ed. Quintessence; 2012. Ch.14.
-5. Sikri VK. Textbook of Conservative and Restorative Dentistry. CBS Publishers & Distributors; 2020. Ch.31.
+5. Sikri VK. Textbook of Conservative and Restorative Dentistry. CBS Publishers & Distributors; 2020. Ch.17, 22 and 31.
 6. Fouad AF, Levin LG. Pulp reactions to caries and dental procedures. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. Elsevier; 2021. Ch.14.
 7. Duncan HF, Smith AJ, Cooper PR. Maintaining dental pulp vitality. In: Harty's Endodontics in Clinical Practice. 7th ed. Elsevier; 2017. Ch.5.
