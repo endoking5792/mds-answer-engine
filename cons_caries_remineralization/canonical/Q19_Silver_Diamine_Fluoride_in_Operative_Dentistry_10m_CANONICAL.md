@@ -31,7 +31,7 @@ Silver allergy; ulcerated gingiva or mucosa (relative) (Horst et al, 2016). Avoi
 2. Remove plaque and debris; excavation is not essential.
 3. Protect lips and gingiva with petroleum jelly. Isolate and dry.
 4. Apply a small amount with a microbrush for up to 3 minutes.
-5. Rinse, or cover with fluoride varnish.
+5. Rinse, or cover with fluoride varnish. Potassium iodide may lessen the stain (Fontana et al, 2016).
 6. Review at 1–2 weeks and reapply if the lesion is soft. Repeat every 6 months if not restored.
 
 **Diagram:** SDF applied to an open lesion, with a hard, black arrested surface over sound dentine.
@@ -56,12 +56,13 @@ An arrested lesion may receive glass ionomer (**SMART technique**) to restore fo
 
 ## Conclusion
 
-SDF is a simple means of arresting lesions, not a substitute for plaque control or restoration. It works best with repeated application, informed consent and regular review.
+SDF arrests lesions but does not replace plaque control or restoration. Repeat applications and review are needed.
 
 ## References
 
 1. Ferreira Zandoná AG, Ritter AV. Dental caries: etiology, clinical characteristics, risk assessment and management. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.2.
 2. Sakaguchi RL, Ferracane JL, Powers JM, editors. Craig's Restorative Dental Materials. 14th ed. St Louis: Elsevier; 2019. Ch.8 Preventive and intermediary materials.
 3. Horst JA, Ellenikiotis H, Milgrom PL. UCSF protocol for caries arrest using silver diamine fluoride: rationale, indications and consent. J Calif Dent Assoc. 2016;44(1):16-28. PMID 26897901.
-4. de Sales RA, Dantas JFS, da Silva JHO, de Bessa MS, Borges BCD, Santos PB. Does silver diamine fluoride compromise adhesion of restorative materials in dentin of primary teeth? A systematic review and meta-analysis. J Dent. 2026;168:106617. https://doi.org/10.1016/j.jdent.2026.106617. PMID 41802455.
-5. Worthington HV, Lewis SR, Glenny AM, Huang SS, Innes NP, O'Malley L, et al. Topical silver diamine fluoride (SDF) for preventing and managing dental caries in children and adults. Cochrane Database Syst Rev. 2024;11:CD012718. https://doi.org/10.1002/14651858.CD012718.pub2. PMID 39508296.
+4. Fontana M, Walsh LJ, Amaechi BT, Ngo HC. Aids to remineralization. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.5.
+5. de Sales RA, Dantas JFS, da Silva JHO, de Bessa MS, Borges BCD, Santos PB. Does silver diamine fluoride compromise adhesion of restorative materials in dentin of primary teeth? A systematic review and meta-analysis. J Dent. 2026;168:106617. https://doi.org/10.1016/j.jdent.2026.106617. PMID 41802455.
+6. Worthington HV, Lewis SR, Glenny AM, Huang SS, Innes NP, O'Malley L, et al. Topical silver diamine fluoride (SDF) for preventing and managing dental caries in children and adults. Cochrane Database Syst Rev. 2024;11:CD012718. https://doi.org/10.1002/14651858.CD012718.pub2. PMID 39508296.

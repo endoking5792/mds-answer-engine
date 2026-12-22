@@ -49,11 +49,12 @@ Sikri (2020) gives 0.5% hypochlorite in Carisolv; Banerjee and Watson (2015) giv
 
 ## Indications
 
-Anxious patients, children, special-care patients, root caries, deep lesions near the pulp and patients in whom anaesthesia is best avoided.
+Anxious patients, children, special-care patients, root caries, deep lesions near the pulp and patients best treated without anaesthesia.
 
 ## Evidence
 
 - Mean excavation time was 3.0 minutes with burs, 6.4 with enzyme gels and 8.1 with hypochlorite gels (Hamama et al, 2015).
+- Total time is similar once anaesthesia is counted (Mount, Walsh and Brostek, 2016).
 - Restoration failure did not differ significantly from mechanical removal, but certainty was low (Rossoni et al, 2022).
 
 ## Conclusion
@@ -65,4 +66,5 @@ Chemomechanical removal is a conservative, comfortable adjunct to rotary instrum
 1. Banerjee A, Watson TF. Pickard's Guide to Minimally Invasive Operative Dentistry. 10th ed. Oxford: Oxford University Press; 2015.
 2. Sikri VK. Dental caries. In: Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020.
 3. Hamama HH, Yiu CK, Burrow MF, King NM. Systematic review and meta-analysis of randomized clinical trials on chemomechanical caries removal. Oper Dent. 2015;40(4):E167-78. https://doi.org/10.2341/14-021-LIT. PMID 26167737.
-4. Rossoni NB, Cavalheiro CP, Casagrande L, Lenzi TL. Influence of the chemomechanical and mechanical carious tissue removal on the risk of restorative failure: a systematic review and meta-analysis. Clin Oral Investig. 2022;26(11):6457-6467. https://doi.org/10.1007/s00784-022-04695-4. PMID 36114390.
+4. Mount GJ, Walsh LJ, Brostek AM. Instruments used in cavity preparation. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.8.
+5. Rossoni NB, Cavalheiro CP, Casagrande L, Lenzi TL. Influence of the chemomechanical and mechanical carious tissue removal on the risk of restorative failure: a systematic review and meta-analysis. Clin Oral Investig. 2022;26(11):6457-6467. https://doi.org/10.1007/s00784-022-04695-4. PMID 36114390.

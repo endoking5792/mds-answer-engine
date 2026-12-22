@@ -6,7 +6,7 @@
 
 ## Introduction
 
-Medical management treats caries as a **disease**, by finding and correcting its causes in each patient, and not only as a hole to be drilled and filled. Disease-driving factors are balanced against protective factors (Fontana et al, 2016).
+Medical management treats caries as a **disease**, by finding and correcting its causes, not only as a hole to be filled. Disease-driving factors are balanced against protective factors (Fontana et al, 2016).
 
 ## Surgical and medical models
 
@@ -21,7 +21,7 @@ Restoration alone does not control the disease (Ferreira Zandoná and Ritter, 20
 
 ## Step 1: Assess risk
 
-Record past caries, active lesions, plaque, sugar frequency, fluoride use, salivary flow, medicines and social factors. Classify the patient as low, moderate or high risk. Bacterial tests mainly help motivation.
+Record past caries, active lesions, plaque, sugar frequency, fluoride use, salivary flow, medicines and social factors. Classify the patient as low, moderate or high risk. **CAMBRA** (caries management by risk assessment) is a widely used system (Ferreira Zandoná and Ritter, 2019). Bacterial tests mainly help motivation.
 
 ## Step 2: Correct the cause
 
