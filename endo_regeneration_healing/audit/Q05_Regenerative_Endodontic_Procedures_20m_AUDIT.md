@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: g_def,g_goal1,g_goal2,g_goal3,c_700,g_edta,g_clotgf,g_ind,g_ci,g_ci2,c_b1,c_b2,c_b4,c_b5,c_b6,c_b7,c_b8,c_b9,c_b10,c_fda,c_b3,g_tapc,g_clot15,v_2mm,v_follow,c_91,c_98,v_predict,i_50,v_hist,c_ger,t_62,g_fail,g_alt,g_dis,c_homing,c_nak,v_mature,v_matureno-->
+<!--LOC: g_def,g_goal1,g_goal2,g_goal3,c_700,g_edta,g_clotgf,g_ind,g_ci,g_ci2,c_b1,c_b2,c_b4,c_b5,c_b6,c_b7,c_b8,c_b9,c_b10,c_fda,c_b3,g_tapc,g_clot15,v_2mm,v_follow,c_91,c_98,v_predict,i_50,v_hist,c_ger,t_62,g_fail,g_alt,g_dis,c_homing,c_nak,v_mature,v_matureno, x_tap, x_cbct, x_826, x_major, c_chx, r_29-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 39, missing 0; quotes not found 0; answer body 741 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['17'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 45, missing 0; quotes not found 0; answer body 778 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['17', '83'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -62,6 +62,12 @@
 | 37 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1600 | "placement of sorted CD105+ DPSCs in a collagen gel to the midroot" | Verified |
 | 38 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.214 (printed p.193) | "At the present time, these approaches must be considered experimental" | Verified |
 | 39 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.214 (printed p.193) | "there is currently no evi- dence of an advantage over established conventional endodontic treatment" | Verified |
+| 40 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.211 (printed p.190) | "TAP: metronidazole, ciprofloxacin and minocycline" | Verified |
+| 41 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "REPs (n = 69) and apexification procedures (n = 34)" | Verified |
+| 42 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "greater than 0.24 mm in approximately 82.6% of the teeth" | Verified |
+| 43 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.213 (printed p.192) | "Persistent bacteria are a major cause of treatment failure" | Verified |
+| 44 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1624 | "an inactivation step with a solution of L-alpha-lecithin" | Verified |
+| 45 | Diogenes, Botero and Kang, 2021 | 10_10_Management_of_the_Vital_Pulp_and_of_Immature | PDF p.197 (printed p.190) | "reported the clinical outcome of 29 REP cases" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -82,6 +88,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader check | "the main cause of failure" corrected to "a major cause" (Vital Pulp Treatment Ch.9); paste composition, chlorhexidine warning and CBCT trial added; 62% given its denominator | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

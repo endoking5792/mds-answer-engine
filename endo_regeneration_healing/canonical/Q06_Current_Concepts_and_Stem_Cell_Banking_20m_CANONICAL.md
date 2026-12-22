@@ -63,7 +63,7 @@ According to their PubMed abstracts, five patients with pulpitis received their 
 **Types of bank**
 
 - **Autologous:** the donor's own cells; least risk of rejection or disease transmission. Umbilical cord storage is an example (Murray and García-Godoy, 2012).
-- **Allogeneic:** cells from another person; available when needed, but they require screening and matching.
+- **Allogeneic:** cells from another person, stored for patients who need them. The main risks are immune rejection and transmission of pathogens (Murray and García-Godoy, 2012).
 
 **Steps**
 

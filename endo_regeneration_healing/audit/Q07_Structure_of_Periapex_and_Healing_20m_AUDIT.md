@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: p_cem,p_cell,p_cemth,p_foram,p_min1,p_min2,p_seal,p_resorb,p_pdl,p_pdlw,p_sharp,p_mal,p_lam,f_inf,f_con,f_irr,f_sti,k7_begin,k7_time,k7_8,k7_steroid,k7_occl,k7_trab,k7_fibr,gu_red,gu_heal,gu_inev,gu_norm,h_start,h_regen,h_macro,h_bio,h_apop,h_pdl,h_cemroot,h_nodent,h_osteo,h_plates,h_scar,h_gtr,h_shar,h_kin,h_sdeb,h_goal,h_late-->
+<!--LOC: p_cem,p_cell,p_cemth,p_foram,p_min1,p_min2,p_seal,p_resorb,p_pdl,p_pdlw,p_sharp,p_mal,p_lam,f_inf,f_con,f_irr,f_sti,k7_begin,k7_time,k7_8,k7_steroid,k7_occl,k7_trab,k7_fibr,gu_red,gu_heal,gu_inev,gu_norm,h_start,h_regen,h_macro,h_bio,h_apop,h_pdl,h_cemroot,h_nodent,h_osteo,h_plates,h_scar,h_gtr,h_shar,h_kin,h_sdeb,h_goal,h_late, x_scar, x_scar2-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 45, missing 0; quotes not found 0; answer body 786 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['4', '20', '150'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 47, missing 0; quotes not found 0; answer body 775 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['4', '20', '150'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -68,6 +68,8 @@
 | 43 | Lin and Huang, 2021 | 16_16_Pathobiology_of_apical_periodontitis.md | PDF p.2102 | "Surgical debridement is very effective and of course quite rapid" | Verified |
 | 44 | Lin and Huang, 2021 | 16_16_Pathobiology_of_apical_periodontitis.md | PDF p.2102 | "to seal microbial etiology within the root canal system by root-end filling in most cases" | Verified |
 | 45 | Lin and Huang, 2021 | 16_16_Pathobiology_of_apical_periodontitis.md | PDF p.2102 | "may imply a higher risk of late failure" | Verified |
+| 46 | Sikri, 2019 | 07_7_Rationale_of_Endodontic_Treatment.md | PDF p.107 (printed p.86) | "A persistent area of rarefaction following endodontic treatment is not necessarily indicative of infection" | Verified |
+| 47 | Sikri, 2019 | 07_7_Rationale_of_Endodontic_Treatment.md | PDF p.107 (printed p.86) | "Such areas are designated as" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -88,6 +90,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader check | apical scar as a persisting radiolucency added from Sikri Ch.7 | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

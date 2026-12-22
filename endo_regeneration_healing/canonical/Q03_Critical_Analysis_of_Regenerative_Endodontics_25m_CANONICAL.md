@@ -6,7 +6,7 @@
 
 Regenerative endodontics consists of biologically based procedures designed to replace damaged dentin, root structures and cells of the pulp-dentin complex (Gopikrishna, 2021). It combines **stem cells, growth factors and a scaffold** in a disinfected canal.
 
-The field makes two different claims. The first is that revascularization heals immature necrotic teeth and lets the root grow. The second is that pulp can be regenerated. This analysis tests each claim against the evidence.
+The field makes two different claims. The first is that revascularization heals immature necrotic teeth and lets the root grow. The second is that pulp can be regenerated. 
 
 ## The rationale is sound
 
@@ -20,20 +20,20 @@ The mechanism has support. Provoked bleeding raised mesenchymal stem cell marker
 |---|---|---|
 | Heals apical periodontitis | About 91% after revascularization and 95% after apexification, no significant difference (Diogenes, Simon and Law, 2021) | **Established**, but not superior |
 | Retains the tooth | Survival 98% and 97% (Diogenes, Simon and Law, 2021) | **Established** in the short term |
-| Lengthens and thickens the root | Length +14.9% against +6.1%, and width +28.2% against 0.0%, for revascularization and MTA apexification; another study found growth highly variable and no better than apexification (Diogenes and Smith, 2019) | **Probable, not predictable** |
+| Lengthens and thickens the root | Length +14.9% against +6.1%, and width +28.2% against 0.0%, for revascularization and MTA apexification; another study found growth highly variable and no better than apexification (Diogenes and Smith, 2019). In a randomised CBCT trial about 83% of 69 teeth grew, and none of 34 after apexification (Diogenes, Simon and Law, 2021) | **Probable, not predictable** |
 | Restores sensation | Positive tests in about 50% of published cases (Diogenes and Smith, 2019) | **Possible** |
-| Regenerates pulp | Connective tissue with cementum or bone; no organised odontoblast layer (Widbiller and Galler, 2024) | **Not achieved** by revascularization |
+| Regenerates pulp | Connective tissue with cementum or bone; typically no organised odontoblast layer (Widbiller and Galler, 2024). One successful case showed odontoblast-like cells and tubular dentin (Diogenes, Simon and Law, 2021) | **Not achieved** reliably |
 
 The last line explains the change in vocabulary. What occurs is repair, and **guided endodontic repair** is the more honest name (Diogenes, Simon and Law, 2021).
 
-Does this matter to the patient? Most patients and parents simply want a tooth that is free of pain and works (Diogenes and Smith, 2019). By that standard the procedure succeeds. By the scientist's standard of histological regeneration, it does not.
+Most patients and parents simply want a tooth that is free of pain and works (Diogenes and Smith, 2019). By that standard the procedure succeeds. By histology it does not.
 
 ## Weaknesses in the evidence
 
 1. **Study design.** Most pooled studies were case series or retrospective (Diogenes, Simon and Law, 2021), and successful cases are more likely to be published. A systematic review of controlled trials judged the evidence limited (Widbiller and Galler, 2024).
 2. **Short follow-up.** Long-term observations are lacking (Widbiller and Galler, 2024), yet root fracture, the event that matters most, takes years to appear.
 3. **Measurement.** Root growth is judged on two-dimensional films that are hard to standardise in children.
-4. **Mixed causes.** Trauma, which damages the root sheath and papilla, is grouped with caries and developmental anomalies.
+4. **Mixed causes.** Trauma cases, which show less root development (Diogenes, Simon and Law, 2021), are grouped with caries and anomalies.
 5. **Surrogate benefit.** Thicker walls are assumed to resist fracture. Cementum-like tissue may not strengthen a root as dentin does.
 
 ## Clinical controversies
@@ -49,12 +49,12 @@ Does this matter to the patient? Most patients and parents simply want a tooth t
 ## Adverse effects
 
 - **Crown discoloration** from minocycline, MTA or blood.
-- **Intracanal calcification** in 62% of cases in one report (Diogenes, Botero and Kang, 2021), which may obstruct later root canal treatment.
+- **Intracanal calcification** in 62% of 29 cases (Diogenes, Botero and Kang, 2021), which may obstruct later root canal treatment.
 - Failure to obtain bleeding.
 - Late reinfection of a canal that has no root filling.
-- Several visits and long review, which depend on the child's cooperation.
+- Several visits and long review.
 
-These are usually manageable. A failed case can still receive an apical barrier.
+A failed case can still receive an apical barrier.
 
 ## Is true regeneration possible?
 
@@ -65,7 +65,7 @@ These are usually manageable. A failed case can still receive an apical barrier.
 - Five patients with pulpitis received their own pulp stem cells, without adverse events over 24 weeks (Nakashima et al., 2017).
 - Injured immature teeth given deciduous pulp stem cells in 26 patients showed vascular, innervated tissue at 12 months and more root growth than 10 apexification controls (Xuan et al., 2018).
 
-These trials are small. They do not address the cost of cell culture, the storage of cells, or long infected canals with a narrow blood supply. The approach remains **experimental**, and so does revitalization of mature teeth, which has no proven advantage over root canal treatment (Widbiller and Galler, 2024).
+These trials are small and do not settle cost or long, infected canals. The approach remains **experimental**, and so does revitalization of mature teeth, which has no proven advantage over root canal treatment (Widbiller and Galler, 2024).
 
 ## Where it should be used now
 
@@ -81,7 +81,6 @@ These trials are small. They do not address the cost of cell culture, the storag
 - Long-term randomised trials with fracture and survival as end points.
 - An agreed protocol and core outcome set.
 - Disinfectants that spare stem cells.
-- Injectable scaffolds that bring in blood vessels early.
 
 ## Conclusion
 

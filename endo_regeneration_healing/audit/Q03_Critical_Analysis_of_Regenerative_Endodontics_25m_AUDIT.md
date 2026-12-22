@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: g_def,g_revasc,g_revit,c_term,c_ger,c_700,s_1mm,s_1mmb,i_apex,i_1mg,c_b3,c_b8,v_2mm,c_91,c_98,c_149,c_61,c_282,i_000,i_50,i_var,v_predict,v_hist,v_bact,v_hers,v_mature,v_matureno,c_23,i_implant,c_caseser,v_long,v_limited,i_mpat,g_tapc,c_caoh,s_prpideal,c_prpdraw,c_prpdraw2,t_62,s_lim,g_dis,g_alt,c_nak,c_naksdf,c_noinf,pm_n1,pm_x1,pm_x2,r_anim,v_limited-->
+<!--LOC: g_def,g_revasc,g_revit,c_term,c_ger,c_700,s_1mm,s_1mmb,i_apex,i_1mg,c_b3,c_b8,v_2mm,c_91,c_98,c_149,c_61,c_282,i_000,i_50,i_var,v_predict,v_hist,v_bact,v_hers,v_mature,v_matureno,c_23,i_implant,c_caseser,v_long,v_limited,i_mpat,g_tapc,c_caoh,s_prpideal,c_prpdraw,c_prpdraw2,t_62,s_lim,g_dis,g_alt,c_nak,c_naksdf,c_noinf,pm_n1,pm_x1,pm_x2,r_anim,v_limited, x_cbct, x_826, x_trauma, x_tubular-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 50, missing 0; quotes not found 0; answer body 986 words (calibration 850-1000 for 25m); cited surnames not in references: none; body numbers without a locator: ['25'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 54, missing 0; quotes not found 0; answer body 974 words (calibration 850-1000 for 25m); cited surnames not in references: none; body numbers without a locator: ['25', '29', '83'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -72,6 +72,10 @@
 | 47 | PubMed abstract | pubmed_abstract_phrases.md | PubMed abstract, PMID 30135248 | "We examined 26 patients (26 teeth) after hDPSC implantation and 10 patients (10 teeth)" | Verified |
 | 48 | PubMed abstract | pubmed_abstract_phrases.md | PubMed abstract, PMID 30135248 | "equipped with blood vessels and sensory nerves at 12 months" | Verified |
 | 49 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.213 (printed p.192) | "Animal studies have shown that persisting bacteria" | Verified |
+| 50 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "REPs (n = 69) and apexification procedures (n = 34)" | Verified |
+| 51 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "greater than 0.24 mm in approximately 82.6% of the teeth" | Verified |
+| 52 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "trauma was associated with less development and greater incidence" | Verified |
+| 53 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1637 | "odontoblast-like cells were found and newly formed tubular dentin" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -93,6 +97,7 @@
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
 | 2026-12-23 | second-reader review | animal origin of the persisting-bacteria finding stated; systematic review judging the evidence limited added | locators and build_audit re-run |
+| 2026-12-23 | second-reader check | randomised CBCT trial (Cohen Ch.12) added to the root-growth evidence; "not achieved" qualified, because one human case showed tubular dentin; trauma point sourced; 62% given its denominator | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

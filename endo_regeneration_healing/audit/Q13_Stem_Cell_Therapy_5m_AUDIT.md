@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: g_scap,se_auto,c_homing,c_nak,v_mature,v_matureno,pm_x1,pm_x2,pm_h2,i_gmp-->
+<!--LOC: g_scap,se_auto,c_homing,c_nak,v_mature,v_matureno,pm_x1,pm_x2,pm_h2,i_gmp, x_allor, x_kissue-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 10, missing 0; quotes not found 0; answer body 191 words (calibration 160-200 for 5m); cited surnames not in references: none; body numbers without a locator: none.<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 12, missing 0; quotes not found 0; answer body 199 words (calibration 160-200 for 5m); cited surnames not in references: none; body numbers without a locator: none.<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -33,12 +33,14 @@
 | 8 | PubMed abstract | pubmed_abstract_phrases.md | PubMed abstract, PMID 30135248 | "equipped with blood vessels and sensory nerves at 12 months" | Verified |
 | 9 | PubMed abstract | pubmed_abstract_phrases.md | PubMed abstract, PMID 27837566 | "interdonor variability, cell culture-induced changes" | Verified |
 | 10 | Diogenes and Smith, 2019 | 29_Chapter_29_Regenerative_Endodontics.md | PDF p.825 (printed p.936) | "pulp stem cells to GMP standards" | Verified |
+| 11 | Murray and García-Godoy, 2012 | Chapter_05_Stem_Cells_and_Regeneration_of_the_Pulp | PDF p.181 | "The most serious disadvantages are the risks of immune rejection and pathogen transmission" | Verified |
+| 12 | Kim, 2016 | 11_12_pdf_p_297_306.md | PDF p.303 (printed p.277) | "immunorejection, tumorigenesis, pathogen transmission from donor cells, high cost" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
 
 - **[RECALL] / unverified:** Xuan 2018 is abstract only.
-- **Interpretation / synthesis:** cost and speed of culture are reasoning.
+- **Interpretation / synthesis:** none beyond the status column.
 - **Conflicting sources:** none.
 - **Numerical claims:** 12 months from the Xuan abstract.
 
@@ -53,6 +55,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader check | limitations were unsourced reasoning; replaced with the list in Current Therapy Ch.11 | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

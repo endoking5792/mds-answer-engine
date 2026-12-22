@@ -130,7 +130,7 @@ Several mechanisms have been proposed, and more than one may act in the same too
 | **Pulp construct** | Pulp tissue is grown on a scaffold in the laboratory and then implanted | Laboratory |
 | **Vital pulp therapy** | A calcium silicate cement recruits the pulp's own cells | Established, for vital pulps |
 
-Vital pulp therapy belongs in this list because it is a regenerative procedure carried out on a vital pulp. In a large practice-based trial, direct capping succeeded in 81.3% of teeth with MTA and 69.5% with calcium hydroxide. Even so, the hard-tissue bridge is better described as guided repair than as true regeneration (Diogenes and Smith, 2019).
+Vital pulp therapy is also regenerative. In a large practice-based trial, direct capping succeeded in 81.3% of teeth with MTA and 69.5% with calcium hydroxide. Even so, the hard-tissue bridge is better described as guided repair than as true regeneration (Diogenes and Smith, 2019).
 
 ## 8. The established procedure: revascularization
 
@@ -147,7 +147,7 @@ Vital pulp therapy belongs in this list because it is a regenerative procedure c
 
 **Root stage.** The benefit is greatest in early roots with thin walls. From stage 4 of root development the root is strong enough for either revitalization or an apical barrier (Widbiller and Galler, 2024).
 
-**Apical diameter.** Sikri (2019) advises more than 1.0 mm, although success has been seen at 0.3 mm. Diogenes and Smith (2019) state that a minimum clinical diameter has not been established. A narrow apex should therefore be treated as less favourable, not as an absolute bar.
+**Apical diameter.** Sikri (2019) advises more than 1.0 mm, although success has been seen at 0.3 mm. Diogenes and Smith (2019) state that a minimum clinical diameter has not been established. A narrow apex is therefore less favourable, not an absolute bar.
 
 ### 8.2 Principles of disinfection
 
@@ -168,7 +168,7 @@ The books disagree on the antibiotic concentration:
 | Gopikrishna (2021) | 0.1–1.0 mg/mL |
 | Sikri (2019) | 0.1 mg/mL |
 
-A strength of 1 mg/mL falls within the first three ranges and was harmless to SCAP in the laboratory, so it is a reasonable working figure.
+A strength of 1 mg/mL lies within the first three ranges and did not harm SCAP in the laboratory.
 
 ### 8.3 Clinical protocol
 
@@ -223,6 +223,7 @@ A tooth may succeed at the first level and fail at the third. That is the usual 
 | Survival | 98% after REP and 97% after apexification | Diogenes, Simon and Law, 2021 |
 | Root length | Increased 14.9% after revascularization and 6.1% after MTA apexification | Diogenes and Smith, 2019 |
 | Root width | Increased 28.2% after revascularization and 0.0% after MTA apexification | Diogenes and Smith, 2019 |
+| Root growth on CBCT (randomized trial) | About 83% of 69 REP teeth grew; none of 34 apexification teeth did | Diogenes, Simon and Law, 2021 |
 | Vitality response | Positive in about 50% of published cases | Diogenes and Smith, 2019 |
 | Intracanal calcification | Present to some degree in 62% of 29 cases | Diogenes, Botero and Kang, 2021 |
 
@@ -230,12 +231,12 @@ These figures need care. The pooled healing and survival data came mostly from c
 
 ### 9.3 What tissue forms
 
-Histology of treated human teeth usually shows vascular, innervated connective tissue with cementum-like or bone-like deposits on the walls. An organised odontoblast layer is absent (Widbiller and Galler, 2024). The result is repair, so the term **guided endodontic repair** has been proposed (Diogenes, Simon and Law, 2021). The tissue is alive and useful, but it is not pulp.
+Histology of treated human teeth usually shows vascular, innervated connective tissue with cementum-like or bone-like deposits on the walls. An organised odontoblast layer is typically absent (Widbiller and Galler, 2024), although one successful case showed odontoblast-like cells and tubular dentin (Diogenes, Simon and Law, 2021). The result is repair, so the term **guided endodontic repair** has been proposed (Diogenes, Simon and Law, 2021).
 
 ### 9.4 Factors that influence outcome
 
 - **Infection.** In animal studies, persisting bacteria are associated with reduced or absent hard-tissue deposition, even without a visible lesion (Widbiller and Galler, 2024).
-- **Cause of necrosis.** Trauma may destroy the root sheath and apical papilla. It accounts for about 49% of published cases (Diogenes and Smith, 2019). Results appear better where the cause was a developmental anomaly.
+- **Cause of necrosis.** Trauma may destroy the root sheath and apical papilla. It accounts for about 49% of published cases (Diogenes and Smith, 2019). In a CBCT trial, root growth was poorer after trauma than with a dental anomaly (Diogenes, Simon and Law, 2021), though Diogenes and Smith (2019) regard the effect of cause as still unknown.
 - **Stage and age.** A wide apex and a young patient favour cell entry. The supply of stem cells falls with age.
 - **Coronal seal.** Leakage reinfects the new tissue.
 
@@ -261,17 +262,17 @@ Histology of treated human teeth usually shows vascular, innervated connective t
 | Predictability | Healing good; growth variable | Healing good | Healing good; slow |
 | Main risk | Staining, calcification | Thin walls remain | Fracture: 23% within 18 months in one study (Diogenes, Simon and Law, 2021) |
 
-The barrier remains the better choice when a post is needed, when review cannot be assured, or when the root is nearly complete.
+The barrier is the better choice when a post is needed or review cannot be assured.
 
 ## 11. Experimental approaches
 
 ### 11.1 Cell homing
 
-A disinfected canal is filled with a scaffold carrying chemotactic and growth factors, which draw in cells from the periapex. No cell culture is needed, so it is cheaper and easier to regulate than transplantation. Its weakness is that it still relies on whichever cells arrive.
+A disinfected canal is filled with a scaffold carrying chemotactic and growth factors, which draw in cells from the periapex. No cell culture is needed, so it is cheaper and easier to regulate than transplantation. In human teeth implanted in mice, collagen gel with several growth factors gave a vascular, innervated pulp-like tissue (Kim, 2016). Its weakness is that it still relies on whichever cells arrive.
 
 ### 11.2 Cell transplantation
 
-In dogs, sorted pulp stem cells in collagen, with SDF-1, regenerated pulp with nerves, vessels and odontoblast-like cells along the walls (Diogenes, Simon and Law, 2021). These and most other animal successes were in canals without a history of infection, so they cannot be carried over directly to the infected teeth seen in practice.
+In dogs, sorted pulp stem cells in collagen, with SDF-1, regenerated pulp with nerves, vessels and odontoblast-like cells along the walls (Diogenes, Simon and Law, 2021). These animal canals had no history of infection, unlike most teeth seen in practice.
 
 Three early human trials are important. According to their PubMed abstracts:
 
@@ -279,9 +280,9 @@ Three early human trials are important. According to their PubMed abstracts:
 |---|---|---|
 | Nakashima et al., 2017 | 5 patients with irreversible pulpitis; own mobilised pulp cells with G-CSF in collagen | No adverse events in 24 weeks; dentin formation in 3 of 5 |
 | Xuan et al., 2018 | Immature injured teeth; own deciduous pulp cells in 26 patients, apexification in 10 | Vascular, innervated tissue at 12 months and longer roots than after apexification |
-| Brizuela et al., 2020 | 36 patients with **mature** necrotic teeth; donor umbilical cord cells or root canal treatment | 100% clinical efficacy in both groups at 12 months; more positive pulp tests with cells |
+| Brizuela et al., 2020 | 36 patients with **mature** necrotic teeth; donor umbilical cord cells or root canal treatment | 100% clinical efficacy in both groups at 12 months; positive pulp tests increased after cell treatment |
 
-They show that the approach is feasible and safe in the short term. They are small, and tissue quality in the living patient can only be inferred from tests and imaging.
+These small trials suggest short-term safety; tissue quality can only be inferred from tests and imaging.
 
 ### 11.3 Obstacles to clinical use
 
@@ -296,7 +297,7 @@ The apex of a mature tooth is narrow, stem cells are fewer and further root grow
 
 ## 12. Future directions
 
-Likely developments include injectable hydrogels carrying several growth factors, scaffolds that release antibiotics slowly, stored autologous cells, and long-term randomised trials with agreed outcome measures. Cell homing is probably the most practical route, because it needs no cell laboratory.
+Likely developments include injectable hydrogels carrying growth factors, scaffolds that release antibiotics slowly, stored autologous cells and long-term randomised trials. Cell homing is probably the most practical route.
 
 ## 13. Conclusion
 
@@ -312,6 +313,7 @@ Regenerative endodontics applies tissue engineering to the root canal. Revascula
 6. Kang MK, Bogen G. Regenerative approaches in endodontic therapies of immature teeth. In: Chugal N, Lin LM, editors. Endodontic prognosis: clinical guide for optimal treatment outcome. Cham: Springer; 2017. Ch.5.
 7. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
 8. Diogenes AR, Smith AJ. Regenerative endodontics. In: Rotstein I, Ingle JI, editors. Ingle's endodontics. 7th ed. Raleigh (NC): PMPH USA; 2019. Ch.29.
-9. Nakashima M, Iohara K, Murakami M, Nakamura H, Sato Y, Ariji Y, et al. Pulp regeneration by transplantation of dental pulp stem cells in pulpitis: a pilot clinical study. Stem Cell Res Ther. 2017;8(1):61. doi:10.1186/s13287-017-0506-5
-10. Xuan K, Li B, Guo H, Sun W, Kou X, He X, et al. Deciduous autologous tooth stem cells regenerate dental pulp after implantation into injured teeth. Sci Transl Med. 2018;10(455):eaaf3227. doi:10.1126/scitranslmed.aaf3227
-11. Brizuela C, Meza G, Urrejola D, Quezada MA, Concha G, Ramírez V, et al. Cell-based regenerative endodontics for treatment of periapical lesions: a randomized, controlled phase I/II clinical trial. J Dent Res. 2020;99(5):523-9. doi:10.1177/0022034520913242
+9. Kim SG. Dental pulp regeneration. In: Jain P, editor. Current therapy in endodontics. Ames (IA): Wiley Blackwell; 2016. Ch.11.
+10. Nakashima M, Iohara K, Murakami M, Nakamura H, Sato Y, Ariji Y, et al. Pulp regeneration by transplantation of dental pulp stem cells in pulpitis: a pilot clinical study. Stem Cell Res Ther. 2017;8(1):61. doi:10.1186/s13287-017-0506-5
+11. Xuan K, Li B, Guo H, Sun W, Kou X, He X, et al. Deciduous autologous tooth stem cells regenerate dental pulp after implantation into injured teeth. Sci Transl Med. 2018;10(455):eaaf3227. doi:10.1126/scitranslmed.aaf3227
+12. Brizuela C, Meza G, Urrejola D, Quezada MA, Concha G, Ramírez V, et al. Cell-based regenerative endodontics for treatment of periapical lesions: a randomized, controlled phase I/II clinical trial. J Dent Res. 2020;99(5):523-9. doi:10.1177/0022034520913242

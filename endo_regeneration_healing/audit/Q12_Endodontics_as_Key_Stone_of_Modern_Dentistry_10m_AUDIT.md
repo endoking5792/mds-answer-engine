@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: w_hunt,w_ext,w_30,w_goal,w_three,w_recon,w_irr,w_abut,w_serve,w_natural,w_fee,w_contra,w_rest,sk_save,k7_orth,pe_iso,u_pend,u_role,v_tr,r_overd-->
+<!--LOC: w_hunt,w_ext,w_30,w_goal,w_three,w_recon,w_irr,w_abut,w_serve,w_natural,w_fee,w_contra,w_rest,sk_save,k7_orth,pe_iso,u_pend,u_role,v_tr,r_overd, x_apexi, x_apexo, x_resect-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 20, missing 0; quotes not found 0; answer body 398 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: none.<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 23, missing 0; quotes not found 0; answer body 398 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: none.<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -43,11 +43,14 @@
 | 18 | Gulabivala and Ng, 2019 | 33_Chapter_33_Outcomes_of_Endodontic_Therapy.md | PDF p.891 (printed p.1019) | "relegated to the subordinate role of" | Verified |
 | 19 | Sigurdsson and Bourguignon, 2017 | 12_12_Endodontic_Aspects_of_Traumatic_Injuries.md | PDF p.257 (printed p.241) | "conservative treatment by partial pulpotomy is the first treatment option" | Verified |
 | 20 | Weine, 2004 | 01_Chapter_1_History_of_endodontics.md | PDF p.41 (printed p.13) | "to anchor an overdenture" | Verified |
+| 21 | Sikri, 2019 | 38_38_Regenerative_Endodontics.md | PDF p.648 (printed p.627) | "This treatment modality aids in closing the apical foramen" | Verified |
+| 22 | Sikri, 2019 | 38_38_Regenerative_Endodontics.md | PDF p.649 (printed p.628) | "A vital pulp therapy procedure performed to encourage continued development of root" | Verified |
+| 23 | Gulabivala and Ng, 2014 | 12_12_The_perio_endo_interface.md | PDF p.334 (printed p.325) | "complete root-canal treatment first followed by the resective surgery" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
 
-- **[RECALL] / unverified:** marks need confirming. Apexification has no locator here.
+- **[RECALL] / unverified:** marks need confirming. No factual row is now without a locator.
 - **Interpretation / synthesis:** No book opened uses the word keystone for endodontics; the argument is synthesis built on book facts. Paediatric and overdenture rows are reasoning.
 - **Conflicting sources:** none.
 - **Numerical claims:** 1910 and late 1930s from Weine.
@@ -64,6 +67,7 @@
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
 | 2026-12-23 | second-reader review | overdenture support now has a locator (Weine Ch.1 figure); no change to the answer | locators and build_audit re-run |
+| 2026-12-23 | second-reader check | no change to the text; apexification, apexogenesis and root-resection statements now have locators, and Sikri Ch.38 added to the reference | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: s_def,c_blue,c_scaf,g_scaf3,g_scafab,g_scafadv,se_biodeg,se_pore,se_rate,s_screq,c_ideal,se_soft,c_nat,c_syn,c_syn2,se_synt,se_chit,s_inorg,s_natfib,s_rgd,c_clotmaj,v_dimclot,g_clotgf,c_700,c_clotdiff,c_clottox,v_coll,s_collag,c_prp,s_prpprep,s_prpclot,s_prpmta,g_prf,g_prfspin,g_prflay,s_prf,s_prfgf,s_prpideal,s_prpadv,s_prpdis,c_prpdraw,c_prpdraw2,v_apc,v_apcev,v_apcrep,k_nodiff,c_nak,k_nev,c_glue,c_fibrin,se_immune,se_chips,se_smear,c_decell,c_decellh,c_decells,c_dogpulp,c_thirdm,se_syndraw,c_mice,c_plga,c_osteod,se_cap,c_hydro,c_hydroinj,c_tune,c_pura,k_gel,k_barr,k_anim,se_3tech,k_ecto,c_vessel,c_noinf-->
+<!--LOC: s_def,c_blue,c_scaf,g_scaf3,g_scafab,g_scafadv,se_biodeg,se_pore,se_rate,s_screq,c_ideal,se_soft,c_nat,c_syn,c_syn2,se_synt,se_chit,s_inorg,s_natfib,s_rgd,c_clotmaj,v_dimclot,g_clotgf,c_700,c_clotdiff,c_clottox,v_coll,s_collag,c_prp,s_prpprep,s_prpclot,s_prpmta,g_prf,g_prfspin,g_prflay,s_prf,s_prfgf,s_prpideal,s_prpadv,s_prpdis,c_prpdraw,c_prpdraw2,v_apc,v_apcev,v_apcrep,k_nodiff,c_nak,k_nev,c_glue,c_fibrin,se_immune,se_chips,se_smear,c_decell,c_decellh,c_decells,c_dogpulp,c_thirdm,se_syndraw,c_mice,c_plga,c_osteod,se_cap,c_hydro,c_hydroinj,c_tune,c_pura,k_gel,k_barr,k_anim,se_3tech,k_ecto,c_vessel,c_noinf, x_contract, x_lowcell, x_photo-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 74, missing 0; quotes not found 0; answer body 1959 words (calibration 1700-2000 for 50m); cited surnames not in references: none; body numbers without a locator: ['4', '5.1', '5.2', '5.3', '5.4', '6', '8', '9', '11', '13', '50'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 77, missing 0; quotes not found 0; answer body 1997 words (calibration 1700-2000 for 50m); cited surnames not in references: none; body numbers without a locator: ['4', '5.1', '5.2', '5.3', '5.4', '6', '8', '9', '11', '13', '50'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -97,6 +97,9 @@
 | 72 | Kim, 2016 | 11_12_pdf_p_297_306.md | PDF p.301 (printed p.275) | "Current clinical protocols have only allowed ectopic tissue formation in the root canal" | Verified |
 | 73 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1597 | "nearly all cells of the body are within 0.1 to 1 mm of a blood vessel" | Verified |
 | 74 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1602 | "were in root canals without history of infection and pulpal necrosis" | Verified |
+| 75 | Sikri, 2019 | 38_38_Regenerative_Endodontics.md | PDF p.653 (printed p.632) | "pulp cells in collagen matrices undergo marked contraction" | Verified |
+| 76 | Sikri, 2019 | 38_38_Regenerative_Endodontics.md | PDF p.653 (printed p.632) | "problems of low cell survival and limited control over tissue formation exist" | Verified |
+| 77 | Sikri, 2019 | 38_38_Regenerative_Endodontics.md | PDF p.654 (printed p.633) | "photopolymerizable (injectable scaffold)" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -117,6 +120,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader check | unsourced "collagen has little strength" replaced (Sikri credits collagen with great tensile strength; its stated drawback is contraction); hydrogel limits now sourced; calcium phosphate finding marked as unpublished | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

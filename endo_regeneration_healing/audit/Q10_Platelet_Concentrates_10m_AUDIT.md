@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: c_prp,c_prf,c_prpdraw,c_prpdraw2,s_prpideal,s_prpprep,s_prpclot,s_prpdis,s_prf,s_prfgf,g_prf,g_prfspin,g_prflay,v_apc,v_apcev,v_apcrep,k_nodiff,se_auto,r_plate-->
+<!--LOC: c_prp,c_prf,c_prpdraw,c_prpdraw2,s_prpideal,s_prpprep,s_prpclot,s_prpdis,s_prf,s_prfgf,g_prf,g_prfspin,g_prflay,v_apc,v_apcev,v_apcrep,k_nodiff,se_auto,r_plate, x_pdgf, x_chair, c_prpdraw2-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 19, missing 0; quotes not found 0; answer body 391 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['4'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 22, missing 0; quotes not found 0; answer body 399 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['4'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -42,6 +42,8 @@
 | 17 | Kim, 2016 | 11_12_pdf_p_297_306.md | PDF p.301 (printed p.275) | "No significant differences in histological outcomes were found among three experimental groups" | Verified |
 | 18 | Murray and García-Godoy, 2012 | Chapter_05_Stem_Cells_and_Regeneration_of_the_Pulp | PDF p.180 | "stem cells have the fewest problems with immune rejection and pathogen transmission" | Verified |
 | 19 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1390 | "the addition of autologous platelet concentrate to the surgical site decreased postsurgical pain and may accelerate the healing process" | Verified |
+| 20 | Sikri, 2019 | 38_38_Regenerative_Endodontics.md | PDF p.656 (printed p.635) | "It is rich in pre-existing growth factors like PDGF" | Verified |
+| 21 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1594 | "being fairly easy to prepare in a dental setting" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -63,6 +65,7 @@
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
 | 2026-12-23 | second-reader review | unsourced use in periapical defects replaced by the finding in Cohen Ch.11 | locators and build_audit re-run |
+| 2026-12-23 | second-reader check | "degrades as new tissue forms" corrected: Cohen Ch.12 says timing of breakdown is not controlled; "little risk of rejection" was credited to a source that does not say it, replaced | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

@@ -51,5 +51,5 @@ Endodontics removes disease while keeping the tooth on which other treatment is 
 
 1. Weine FS. Basis for successful endodontics. In: Endodontic therapy. 6th ed. St Louis: Mosby; 2004. Ch.1.
 2. Gulabivala K, Ng YL, editors. Endodontics. 4th ed. Edinburgh: Mosby; 2014. Ch.12, The perio–endo interface.
-3. Sikri VK. Essentials of endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.7, Rationale of endodontic treatment; Ch.10, Endodontic case selection: treatment planning.
+3. Sikri VK. Essentials of endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.7, Rationale of endodontic treatment; Ch.10, Endodontic case selection: treatment planning; Ch.38, Regenerative endodontics.
 4. Gulabivala K, Ng YL. Outcomes of endodontic therapy. In: Rotstein I, Ingle JI, editors. Ingle's endodontics. 7th ed. Raleigh (NC): PMPH USA; 2019. Ch.33.

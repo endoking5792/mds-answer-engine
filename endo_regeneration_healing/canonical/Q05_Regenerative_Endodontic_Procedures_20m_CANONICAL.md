@@ -36,8 +36,8 @@ Disinfection and a tight coronal seal are essential to all three.
 1. Consent, anaesthesia, rubber dam and access.
 2. Do not file the walls, which are already thin.
 3. Irrigate with 1.5% NaOCl, 20 mL for 5 minutes, then saline, 20 mL for 5 minutes. Keep the needle about 1 mm from the root end.
-4. Dry with paper points.
-5. Place calcium hydroxide or a dilute triple antibiotic paste. Avoid minocycline in anterior teeth because it stains.
+4. Avoid chlorhexidine, which is toxic to stem cells. Dry with paper points.
+5. Place calcium hydroxide or a dilute triple antibiotic paste (ciprofloxacin, metronidazole and minocycline). Avoid minocycline in anterior teeth because it stains.
 6. Seal for 2–4 weeks.
 
 **Visit 2: bleeding and seal**
@@ -66,7 +66,7 @@ Review at 6, 12, 18 and 24 months, then yearly for five years (Widbiller and Gal
 ## Outcome
 
 - Healing was about 91% after REPs and 95% after apexification, and survival was 98% and 97%. The two treatments did not differ significantly (Diogenes, Simon and Law, 2021).
-- Root growth is common but cannot be predicted in the individual tooth (Widbiller and Galler, 2024).
+- In a randomised CBCT trial about 83% of 69 REP teeth grew and none of 34 after apexification (Diogenes, Simon and Law, 2021). Growth still cannot be predicted in the individual tooth (Widbiller and Galler, 2024).
 - About half of published cases respond to vitality tests (Diogenes and Smith, 2019).
 - The new tissue is connective tissue with cementum or bone, without an organised odontoblast layer (Widbiller and Galler, 2024). It is repair, or **guided endodontic repair**, and not true pulp.
 
@@ -74,8 +74,8 @@ Review at 6, 12, 18 and 24 months, then yearly for five years (Widbiller and Gal
 
 - Crown staining from minocycline, MTA or blood.
 - Insufficient bleeding.
-- Persistent infection, the main cause of failure.
-- Canal calcification, seen in 62% of cases in one report (Diogenes, Botero and Kang, 2021).
+- Persistent infection, a major cause of failure (Widbiller and Galler, 2024).
+- Canal calcification, seen in 62% of 29 cases in one report (Diogenes, Botero and Kang, 2021).
 - More visits than a one-visit apical barrier.
 
 **If the procedure fails,** repeat it, place an apical barrier or carry out conventional treatment.

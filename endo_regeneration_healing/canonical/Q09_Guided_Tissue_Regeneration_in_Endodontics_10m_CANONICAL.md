@@ -10,7 +10,7 @@ Guided tissue regeneration (GTR) is a surgical method in which a **barrier membr
 
 ## Principle
 
-Different cells repopulate a wound at different rates. Soft-tissue cells move faster than hard-tissue cells, and epithelium may grow down the root. The barrier excludes them and keeps space for cells from the ligament and bone (Johnson, Fayad and Berman, 2021).
+Soft-tissue cells move faster than hard-tissue cells, and epithelium may grow down the root. The barrier excludes them and keeps space for cells from the ligament and bone (Johnson, Fayad and Berman, 2021).
 
 **Diagram:** root-end filling, graft in the crypt, and membrane extending over sound bone beneath the flap.
 
@@ -21,7 +21,7 @@ Different cells repopulate a wound at different rates. Soft-tissue cells move fa
 - endodontic–periodontal lesions treated surgically
 - furcation perforations communicating with the marginal periodontium (Sikri, 2019).
 
-In Kim and Kratchman's classification, classes A to C heal well without a barrier; **classes D to F usually need graft and barrier** (Torabinejad et al., 2017).
+Von Arx and Cochran group suitable lesions as **class I** (no marginal lesion; Ib is through-and-through), **II** (with marginal lesion) and **III** (lateral or furcation) (Sikri, 2019). In Kim and Kratchman's classification, classes A to C heal well without a barrier; **classes D to F usually need graft and barrier** (Torabinejad et al., 2017).
 
 ## Materials
 
@@ -38,7 +38,8 @@ In Kim and Kratchman's classification, classes A to C heal well without a barrie
 3. Extend the resorbable membrane **2–3 mm** beyond the crypt margins.
 4. Cover it completely with the flap.
 5. Avoid postoperative compression, which would collapse the membrane.
-6. Smoking is a contraindication (Johnson, Fayad and Berman, 2021).
+
+Smoking is a contraindication (Johnson, Fayad and Berman, 2021).
 
 ## Evidence
 
@@ -46,11 +47,11 @@ In Kim and Kratchman's classification, classes A to C heal well without a barrie
 - With graft and membrane, 86% of apicomarginal cases healed at 12 months.
 - With intact buccal bone, a resorbable membrane gave **no benefit** (Johnson, Fayad and Berman, 2021).
 
-Sikri (2019) favours GTR with grafting for long-term results, but records that some authors question it, because root-end surgery already heals predictably.
+Sikri (2019) finds graft plus membrane better than membrane alone, but records that some authors question GTR, as root-end surgery already heals predictably.
 
 ## Limitations
 
-Cost, longer wound care and postoperative complications are concerns. The origin of the material must be discussed with the patient (Johnson, Fayad and Berman, 2021).
+Cost, longer wound care, complications and the origin of the material must be discussed (Johnson, Fayad and Berman, 2021).
 
 ## Conclusion
 

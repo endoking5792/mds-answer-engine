@@ -40,13 +40,13 @@ Gopikrishna (2021) lists these possible mechanisms:
 | Surviving apical pulp cells, guided by Hertwig's epithelial root sheath | Atubular dentin; apexogenesis |
 | Dental pulp stem cells | Tertiary or atubular dentin |
 | Periodontal ligament stem cells | Cementum with Sharpey's fibres |
-| Apical papilla or bone marrow cells | Mixed hard tissue |
+| Apical papilla or bone marrow cells | Continued root development; tissue type not stated |
 
 Growth factors in the clot support all of these, and several may act together.
 
 ## Case selection
 
-**Indications:** a necrotic pulp with an immature apex, a restorable tooth that can be isolated, no need for a post, and a cooperative young patient (Gopikrishna, 2021). Thin-walled roots benefit most.
+**Indications:** a necrotic pulp with an immature apex, a restorable tooth that can be isolated, no need for a post, and a cooperative young patient (Gopikrishna, 2021).
 
 **Contraindications:** a tooth just replanted after avulsion, a tooth needing a post, inability to isolate, and serious medical compromise.
 
@@ -59,7 +59,7 @@ Growth factors in the clot support all of these, and several may act together.
 1. Obtain consent; give anaesthesia; place rubber dam; open the access.
 2. Irrigate with 1.5% NaOCl, 20 mL for 5 minutes, then saline, 20 mL for 5 minutes, with the needle about 1 mm from the root end.
 3. Dry, without filing the walls.
-4. Place calcium hydroxide or a low-concentration antibiotic paste below the cemento-enamel junction (CEJ).
+4. Place calcium hydroxide, or dilute triple antibiotic paste (ciprofloxacin, metronidazole, minocycline), below the cemento-enamel junction (CEJ).
 5. Seal for 2–4 weeks.
 
 **Second visit**
@@ -90,14 +90,14 @@ Review at 6, 12, 18 and 24 months and then yearly for five years (Widbiller and 
 ## Outcome
 
 - Healing is about 91%, against 95% for apexification. Survival is 98% against 97% (Diogenes, Simon and Law, 2021). Neither difference is significant.
-- Root length rose 14.9% and width 28.2% in one study, against 6.1% and 0.0% with MTA apexification (Diogenes and Smith, 2019). Growth in the individual tooth is unpredictable.
+- Root length rose 14.9% and width 28.2% in one study, against 6.1% and 0.0% with MTA apexification (Diogenes and Smith, 2019). In a randomised CBCT trial about 83% of 69 teeth grew (Diogenes, Simon and Law, 2021), but growth in one tooth is unpredictable.
 - About 50% of published cases respond to vitality tests (Diogenes and Smith, 2019).
 - Histology shows connective tissue with cementum or bone and no organised odontoblast layer (Widbiller and Galler, 2024). This is **repair**.
 
 ## Factors influencing success
 
 - Degree of disinfection: in animals, persisting bacteria reduce hard-tissue formation.
-- Cause: trauma may destroy the root sheath and papilla.
+- Cause: root growth is poorer after trauma.
 - Stage of root development, apical width and age.
 - Adequate bleeding and a stable clot.
 - Quality of the coronal seal.
@@ -117,7 +117,7 @@ Revascularization is established for **immature** necrotic teeth. Its use in **m
 
 ## Conclusion
 
-Pulp revascularization turns a disinfected, empty canal into a space that living tissue can enter. It relies on apical stem cells, a blood clot, growth factors and a tight seal. It usually heals apical periodontitis and may complete the root, but it gives guided repair and not a new pulp.
+Pulp revascularization relies on apical stem cells, a blood clot, growth factors and a tight seal. It usually heals apical periodontitis and may complete the root, but it gives guided repair and not a new pulp.
 
 ## References
 

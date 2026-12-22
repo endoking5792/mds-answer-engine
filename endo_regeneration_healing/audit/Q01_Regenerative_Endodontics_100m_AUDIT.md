@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: c_def,g_def,g_revasc,g_revit,v_reg,t_repair,s_te,c_term,c_3y,v_no,s_iwaya,v_iw,s_bt,v_bt,g_hist,g_hist2,c_71,s_ada,v_rec,g_goal1,g_goal2,g_goal3,s_goal3,p_triad,se_plur,g_scap,g_ipapc,g_five,c_700,c_sc,c_lac,c_ter,c_foss,c_solub,g_edta,g_clotgf,c_single,c_scaf,se_biodeg,se_pore,se_rate,c_ideal,c_nat,c_syn,c_syn2,c_hydroinj,c_decellh,c_decells,c_clotdiff,c_clottox,s_prpideal,c_prpdraw,c_prpdraw2,v_apc,v_apcev,v_apcrep,g_mech1,g_mech2,g_mech3,g_mech4,i_free,se_3tech,i_vpt,i_mta,g_ind,g_ind2,g_ci,g_ci2,v_asa,v_stage,s_1mm,s_1mmb,i_apex,c_b1,c_b2,c_b3,c_b4,c_b5,c_b6,c_b7,c_b8,c_b9,c_b10,c_b11,v_naocl,c_chx,c_noscap,c_1mg,c_350,c_caoh,c_fda,i_1mg,g_tapc,s_01,g_clot15,v_2mm,i_disc,v_follow,c_91,c_98,c_caseser,c_149,c_61,c_282,i_000,i_50,t_62,i_var,v_predict,v_hist,c_ger,v_bact,v_hers,i_49,s_lim,g_fail,g_alt,g_noobt,i_implant,c_23,c_nak,c_naksdf,c_gcsf,c_noinf,pm_n1,pm_n2,pm_x1,pm_x2,pm_b1,pm_b3,pm_b2,c_vessel,i_gmp,p_ectopic,v_mature,v_matureno,r_anim,r_29-->
+<!--LOC: c_def,g_def,g_revasc,g_revit,v_reg,t_repair,s_te,c_term,c_3y,v_no,s_iwaya,v_iw,s_bt,v_bt,g_hist,g_hist2,c_71,s_ada,v_rec,g_goal1,g_goal2,g_goal3,s_goal3,p_triad,se_plur,g_scap,g_ipapc,g_five,c_700,c_sc,c_lac,c_ter,c_foss,c_solub,g_edta,g_clotgf,c_single,c_scaf,se_biodeg,se_pore,se_rate,c_ideal,c_nat,c_syn,c_syn2,c_hydroinj,c_decellh,c_decells,c_clotdiff,c_clottox,s_prpideal,c_prpdraw,c_prpdraw2,v_apc,v_apcev,v_apcrep,g_mech1,g_mech2,g_mech3,g_mech4,i_free,se_3tech,i_vpt,i_mta,g_ind,g_ind2,g_ci,g_ci2,v_asa,v_stage,s_1mm,s_1mmb,i_apex,c_b1,c_b2,c_b3,c_b4,c_b5,c_b6,c_b7,c_b8,c_b9,c_b10,c_b11,v_naocl,c_chx,c_noscap,c_1mg,c_350,c_caoh,c_fda,i_1mg,g_tapc,s_01,g_clot15,v_2mm,i_disc,v_follow,c_91,c_98,c_caseser,c_149,c_61,c_282,i_000,i_50,t_62,i_var,v_predict,v_hist,c_ger,v_bact,v_hers,i_49,s_lim,g_fail,g_alt,g_noobt,i_implant,c_23,c_nak,c_naksdf,c_gcsf,c_noinf,pm_n1,pm_n2,pm_x1,pm_x2,pm_b1,pm_b3,pm_b2,c_vessel,i_gmp,p_ectopic,v_mature,v_matureno,r_anim,r_29, x_cbct, x_826, x_trauma, x_etiounk, x_tubular, x_vperf, x_kcock, x_kvasc-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 138, missing 0; quotes not found 0; answer body 3486 words (calibration 3200-3500 for 100m); cited surnames not in references: none; body numbers without a locator: ['5.1', '5.2', '5.3', '8.1', '8.3', '8.4', '9.1', '9.2', '9.3', '9.4', '11.1', '11.2', '11.3', '11.4', '13', '17', '1966', '1971', '2017', '2018', '2019', '2020', '2021'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 146, missing 0; quotes not found 0; answer body 3491 words (calibration 3200-3500 for 100m); cited surnames not in references: none; body numbers without a locator: ['5.1', '5.2', '5.3', '8.1', '8.3', '8.4', '9.1', '9.2', '9.3', '9.4', '11.1', '11.2', '11.3', '11.4', '13', '17', '83', '1966', '1971', '2017', '2018', '2019', '2020', '2021'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -161,6 +161,14 @@
 | 136 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.214 (printed p.193) | "there is currently no evi- dence of an advantage over established conventional endodontic treatment" | Verified |
 | 137 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.213 (printed p.192) | "Animal studies have shown that persisting bacteria" | Verified |
 | 138 | Diogenes, Botero and Kang, 2021 | 10_10_Management_of_the_Vital_Pulp_and_of_Immature | PDF p.197 (printed p.190) | "reported the clinical outcome of 29 REP cases" | Verified |
+| 139 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "REPs (n = 69) and apexification procedures (n = 34)" | Verified |
+| 140 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "greater than 0.24 mm in approximately 82.6% of the teeth" | Verified |
+| 141 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "trauma was associated with less development and greater incidence" | Verified |
+| 142 | Diogenes and Smith, 2019 | 29_Chapter_29_Regenerative_Endodontics.md | PDF p.833 (printed p.944) | "on the outcomes of REPs are still unknown" | Verified |
+| 143 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1637 | "odontoblast-like cells were found and newly formed tubular dentin" | Verified |
+| 144 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1625 | "needles with a closed end and side-port vents" | Verified |
+| 145 | Kim, 2016 | 11_12_pdf_p_297_306.md | PDF p.303 (printed p.277) | "collagen gels with a cocktail of growth factors" | Verified |
+| 146 | Kim, 2016 | 11_12_pdf_p_297_306.md | PDF p.303 (printed p.277) | "Pulp-like connective tissues with vasculatures and nerves" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -182,6 +190,7 @@
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
 | 2026-12-23 | second-reader review | hard-tissue finding attributed to animal studies; 62% calcification given its denominator (29 cases) | locators and build_audit re-run |
+| 2026-12-23 | second-reader check | unsourced sentence that developmental-anomaly cases do better replaced by the CBCT trial in Cohen Ch.12, with the opposite view in Ingle Ch.29; CBCT trial result and the one human case with tubular dentin added; cell-homing experiment (Kim, 2016) added; Brizuela wording corrected (pulp tests rose within the cell group; no between-group test in the abstract) | every ledger row read in the book; three trial abstracts re-read on PubMed; build_audit re-run |
 
 ## Final audit checklist
 

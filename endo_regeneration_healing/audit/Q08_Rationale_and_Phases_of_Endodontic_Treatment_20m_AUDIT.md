@@ -77,6 +77,7 @@
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
 | 2026-12-23 | second-reader review | entombment statement now sourced (Lin and Huang) and cited | locators and build_audit re-run |
+| 2026-12-23 | second-reader check | no change needed | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

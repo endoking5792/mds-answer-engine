@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: gf_def,gf_tgf,gf_fgf,gf_pdgf,gf_ngf,gf_caoh,s_bmp,c_foss,c_solub,g_edta,g_clotgf,c_single,c_tnf,gf_tnfi,gf_drug,c_naksdf,c_gcsf-->
+<!--LOC: gf_def,gf_tgf,gf_fgf,gf_pdgf,gf_ngf,gf_caoh,s_bmp,c_foss,c_solub,g_edta,g_clotgf,c_single,c_tnf,gf_tnfi,gf_drug,c_naksdf,c_gcsf, x_cap, x_bmpod-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 17, missing 0; quotes not found 0; answer body 197 words (calibration 160-200 for 5m); cited surnames not in references: none; body numbers without a locator: ['5'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 19, missing 0; quotes not found 0; answer body 199 words (calibration 160-200 for 5m); cited surnames not in references: none; body numbers without a locator: ['5', '7'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -40,6 +40,8 @@
 | 15 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1592 | "(e.g., dexamethasone, insulin) are drugs already approved for human use" | Verified |
 | 16 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1600 | "the chemotactic factor stromal-derived factor 1 (SDF-1)" | Verified |
 | 17 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1600 | "concentration gradient of granulocyte colonystimulating factor (G-CSF)" | Verified |
+| 18 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1588 | "reported following pulp capping with fibroblast growth factor (FGF), TGF-β1" | Verified |
+| 19 | Murray and García-Godoy, 2012 | Chapter_05_Stem_Cells_and_Regeneration_of_the_Pulp | PDF p.185 | "stimulates differentiation of postnatal pulp stem cells into an odontoblastoid morphology" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -60,6 +62,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader check | definition widened to morphogens and cytokines; BMP effect on odontoblast-like cells added (Seltzer and Bender Ch.5, Grossman Ch.12); evidence for exogenous factors in pulp capping added | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

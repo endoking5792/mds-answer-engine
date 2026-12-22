@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: g_op1,g_op2,gt_beat,gt_mot,gt_epi,gt_dog,a_deng,a_kk,a_def,gt_20,gt_15,gs_cls,gs_1b,gs_2,gs_3,gs_quest,gs_pred,gs_comb,gt_res,gt_ptfe,gt_graft,gt_2mm,gt_clos,gt_comp,gt_smk,gt_pec,gt_fast,gt_86,gt_no,gt_cost,h_gtr,r_gtnon,r_gtcomp-->
+<!--LOC: g_op1,g_op2,gt_beat,gt_mot,gt_epi,gt_dog,a_deng,a_kk,a_def,gt_20,gt_15,gs_cls,gs_1b,gs_2,gs_3,gs_quest,gs_pred,gs_comb,gt_res,gt_ptfe,gt_graft,gt_2mm,gt_clos,gt_comp,gt_smk,gt_pec,gt_fast,gt_86,gt_no,gt_cost,h_gtr,r_gtnon,r_gtcomp, x_gtr1-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 33, missing 0; quotes not found 0; answer body 378 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['4', '10', '12'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 34, missing 0; quotes not found 0; answer body 392 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['4', '10', '12'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -56,6 +56,7 @@
 | 31 | Lin and Huang, 2021 | 16_16_Pathobiology_of_apical_periodontitis.md | PDF p.2101 | "to prevent ingrowth of fibroblasts from periosteum or submucosa into the bony defect" | Verified |
 | 32 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1495 | "with and without the use of nonresorbable membrane" | Verified |
 | 33 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1498 | "potential postoperative complications related specifically to these techniques and materials" | Verified |
+| 34 | Sikri, 2019 | 32_32_Surgical_Endodontics.md | PDF p.598 (printed p.577) | "It has been established that GTR improves healing of transosseous defects" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -77,6 +78,7 @@
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
 | 2026-12-23 | second-reader review | membrane in the 20-defect study named as nonresorbable; unsourced membrane exposure/infection replaced by the wording of Cohen Ch.11 | locators and build_audit re-run |
+| 2026-12-23 | second-reader check | von Arx and Cochran classification added (its locators were in the ledger but it was missing from the answer); smoking moved out of the numbered steps; Sikri comparison of graft plus membrane added | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

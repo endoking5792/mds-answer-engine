@@ -53,7 +53,7 @@ The mechanism is similar, but the speed and aim differ (Lin and Huang, 2021).
 ## Types of healing
 
 - **Regeneration** restores cementum, ligament and bone. This is how most apical periodontitis lesions heal (Lin and Huang, 2021).
-- **Repair by scar** replaces lost bone with fibrous tissue. It is possible when both the buccal and the lingual or palatal plates are destroyed, because the periosteum is extensively damaged. If surgery is needed in such cases, a membrane with bone graft may be used to keep fibroblasts out of the defect (Lin and Huang, 2021).
+- **Repair by scar** replaces bone with fibrous tissue. The radiolucency of an **apical scar** persists but does not necessarily mean infection (Sikri, 2019). Scar is possible when both the buccal and the lingual or palatal plates are destroyed, because the periosteum is extensively damaged. At surgery, a membrane with bone graft may keep fibroblasts out (Lin and Huang, 2021).
 
 ## Factors that delay healing
 
@@ -67,7 +67,7 @@ The patient should be free of symptoms, swelling and sinus tract. On the radiogr
 
 ## Conclusion
 
-The ligament and bone contain cells able to form new cementum, ligament and bone. The operator removes the infection and seals the tooth; the host then completes the healing.
+The operator removes the infection and seals the tooth; the host then completes the healing.
 
 ## References
 

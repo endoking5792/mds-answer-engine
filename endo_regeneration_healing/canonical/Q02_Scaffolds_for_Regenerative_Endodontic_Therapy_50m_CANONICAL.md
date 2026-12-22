@@ -108,7 +108,7 @@ In dogs, one comparison found no significant histological difference between can
 
 ## 6. Natural scaffolds
 
-**Collagen.** Collagen is the main protein of the pulp matrix and allows good cell attachment. In dogs, pulp stem cells carried in a collagen gel regenerated innervated, vascular pulp (Diogenes, Simon and Law, 2021). An early collagen-calcium phosphate gel was used in immature pulpless teeth (Kim, 2016). Collagen has little strength.
+**Collagen.** Collagen is the main protein of the pulp matrix and allows good cell attachment. In dogs, pulp stem cells carried in a collagen gel regenerated innervated, vascular pulp (Diogenes, Simon and Law, 2021). An early collagen-calcium phosphate gel was used in immature pulpless teeth (Kim, 2016). Its drawback is that pulp cells in a collagen matrix contract markedly, which affects regeneration (Sikri, 2019).
 
 **Fibrin.** Fibrin is already used in medicine as a surgical glue. It can be loaded with growth factors or dentin matrix proteins, which makes it a strong candidate for the canal (Diogenes, Simon and Law, 2021).
 
@@ -138,7 +138,7 @@ In human root segments implanted in mice, stem cells on a PLGA scaffold produced
 Hydroxyapatite, tricalcium phosphate and calcium polyphosphate are used mainly to improve bone conductivity. Opinions on their value for pulp differ:
 
 - Sikri (2019) describes them as very effective for tissue engineering with pulp stem cells.
-- Murray and García-Godoy (2012) saw few or no living cells on a calcium phosphate scaffold, while cells survived well on polylactic acid and collagen.
+- Murray and García-Godoy (2012) report, from unpublished work, few or no living cells on a calcium phosphate scaffold, while cells survived well on polylactic acid and collagen.
 
 The results probably depend on the form and surface of the material.
 
@@ -150,7 +150,7 @@ Hydrogels are networks of water-loving polymers that absorb several times their 
 - They can carry chemotactic and angiogenic factors for **cell homing**.
 - Their stiffness and breakdown can be adjusted.
 
-**Self-assembling peptide gels** such as Puramatrix contain short sequences like those found in natural tissue, which improves cell attachment and proliferation (Diogenes, Simon and Law, 2021). Their main limits are low strength and a lack of clinical evidence.
+**Self-assembling peptide gels** such as Puramatrix contain short sequences like those found in natural tissue, which improves cell attachment and proliferation (Diogenes, Simon and Law, 2021). Their main limits are low cell survival, poor control over the tissue formed (Sikri, 2019) and a lack of clinical evidence. Light-curable gels, which become rigid after injection, are one answer (Sikri, 2019).
 
 ## 10. How the scaffold is used
 

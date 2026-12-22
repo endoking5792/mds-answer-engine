@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: s_1mm,i_apex,c_ageing,c_inf,g_ind,g_ind2,c_noscap,c_caoh,g_edta,g_clotgf,v_bact,v_hers,v_predict,c_clotdiff,c_b1,c_b2,c_b8,c_b7-->
+<!--LOC: s_1mm,i_apex,c_ageing,c_inf,g_ind,g_ind2,c_noscap,c_caoh,g_edta,g_clotgf,v_bact,v_hers,v_predict,c_clotdiff,c_b1,c_b2,c_b8,c_b7, x_most, x_major, x_k11, x_trauma-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 18, missing 0; quotes not found 0; answer body 188 words (calibration 160-200 for 5m); cited surnames not in references: none; body numbers without a locator: ['1.0', '17'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 22, missing 0; quotes not found 0; answer body 199 words (calibration 160-200 for 5m); cited surnames not in references: none; body numbers without a locator: ['1.0', '17'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -41,12 +41,16 @@
 | 16 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1629 | "positioned approximately 1 mm from root end" | Verified |
 | 17 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1630 | "at least to the level of the cementoenamel junction, but preferably coronal to it" | Verified |
 | 18 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1630 | "rotating a precurved K-file size #25 at 2 mm past the apical foramen" | Verified |
+| 19 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.213 (printed p.192) | "root canal infection is considered to be one of the most important" | Verified |
+| 20 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.213 (printed p.192) | "Persistent bacteria are a major cause of treatment failure" | Verified |
+| 21 | Kim, 2016 | 11_12_pdf_p_297_306.md | PDF p.303 (printed p.277) | "An apical opening of 1.1 mm in diameter or larger is desirable" | Verified |
+| 22 | Diogenes, Simon and Law, 2021 | 12_12_Regenerative_endodontics.md | PDF p.1634 | "trauma was associated with less development and greater incidence" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
 
 - **[RECALL] / unverified:** none in the answer
-- **Interpretation / synthesis:** ranking infection as the most important factor is reasoning from the sources.
+- **Interpretation / synthesis:** none; the rank of infection now follows Vital Pulp Treatment Ch.9.
 - **Conflicting sources:** minimum apical opening: Sikri versus Ingle's, shown.
 - **Numerical claims:** see ledger.
 
@@ -61,6 +65,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader check | "the most important factor" corrected to "one of the most important" and attributed; Kim 1.1 mm apical figure and the trauma outcome added | every ledger row read in the book; build_audit re-run |
 
 ## Final audit checklist
 

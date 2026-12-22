@@ -37,18 +37,18 @@ Plasma rich in growth factors (PRGF) is a related product.
 
 ## Uses in endodontics
 
-- scaffold in revascularization, especially when bleeding cannot be provoked
+- scaffold in revascularization when bleeding fails
 - addition to the surgical site in periradicular surgery. In one clinical study this reduced postoperative pain, and it may speed healing (Johnson, Fayad and Berman, 2021).
 
 ## Mode of action
 
-The fibrin matrix holds platelets and cytokines and helps fibroblasts and endothelial cells to migrate. It degrades as new tissue forms.
+The fibrin matrix holds platelets and cytokines and helps fibroblasts and endothelial cells to migrate. PRF is rich in growth factors such as PDGF (Sikri, 2019). PRP breaks down at a rate that cannot be controlled (Diogenes, Simon and Law, 2021).
 
 ## Advantages and limitations
 
 | Advantages | Limitations |
 |---|---|
-| Autologous; little risk of rejection | Venous blood is needed, which is difficult in children |
+| Autologous; easily prepared in the clinic | Venous blood is needed, which is difficult in children |
 | Rich in growth factors | Growth-factor content cannot be controlled |
 | PRF needs no added chemicals | Centrifuge is needed |
 | Useful when the canal does not bleed | Too weak to support a coronal restoration |
@@ -63,7 +63,7 @@ The fibrin matrix holds platelets and cytokines and helps fibroblasts and endoth
 
 ## Conclusion
 
-Platelet concentrates are useful autologous alternatives to a blood clot. Superiority is not proven, so the clot remains the first choice and PRF or PRP is kept for selected cases.
+Superiority over a blood clot is unproven, so the clot remains first choice and PRF or PRP suits selected cases.
 
 ## References
 

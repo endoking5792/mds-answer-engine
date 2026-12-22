@@ -2,7 +2,7 @@
 
 **Marks:** 5 · Short note
 
-**Definition.** Signalling molecules, or growth factors, are proteins that bind to cell receptors and induce proliferation or differentiation (Sikri, 2019). In endodontics they guide stem cells to form dentin, bone or vessels.
+**Definition.** Signalling molecules include growth factors, morphogens and cytokines. Growth factors are proteins that bind to cell receptors and induce proliferation or differentiation (Sikri, 2019).
 
 ## Endogenous
 
@@ -11,7 +11,7 @@ Sources: **dentin matrix**, platelets of the clot, and pulp or immune cells.
 | Molecule | Action |
 |---|---|
 | TGF-β | Odontoblast differentiation, dentin matrix secretion |
-| BMP | Osteoblast differentiation, mineralization |
+| BMP | Osteoblast and odontoblast-like differentiation, mineralization |
 | FGF | Angiogenesis, cell migration |
 | PDGF | Connective tissue proliferation |
 | NGF | Nerve survival and growth |
@@ -20,10 +20,10 @@ They are trapped in dentin during its formation and released by EDTA, calcium hy
 
 ## Exogenous
 
-These are added from outside, on a scaffold or capping material:
+Added from outside:
 
-- recombinant BMP
-- stromal-derived factor 1 and G-CSF, which attract cells (cell homing)
+- FGF, TGF-β1 and BMP-7 in pulp capping, which gave odontoblast-like cells (Diogenes, Simon and Law, 2021)
+- stromal-derived factor 1 and G-CSF, for cell homing
 - drugs with similar effects, such as dexamethasone and insulin.
 
 Their use in the canal is **experimental**.
@@ -33,7 +33,7 @@ Their use in the canal is **experimental**.
 - One factor is unlikely to give maximal differentiation (Diogenes, Simon and Law, 2021).
 - TNF-α has been reported to stimulate odontoblastic differentiation (Diogenes, Simon and Law, 2021) and also to impair it (Diogenes and Smith, 2019).
 
-**Conclusion.** Releasing endogenous factors with EDTA is current practice; adding exogenous factors is still under study.
+**Conclusion.** Endogenous factors are released by EDTA in current practice; exogenous factors remain under study.
 
 ## References
 
