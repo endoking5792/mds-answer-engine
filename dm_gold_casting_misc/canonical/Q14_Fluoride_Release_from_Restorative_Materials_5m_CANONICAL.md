@@ -15,7 +15,7 @@
 
 ## Pattern in glass ionomers
 
-- **Burst:** mostly in the first 24 hours, as acid dissolves the glass (Ritter et al, 2019).
+- **Burst:** first 24 hours, as acid dissolves the glass (Ritter et al, 2019).
 - **Slow phase:** about 1 ppm after 10 days (Sakaguchi et al, 2019), but detectable for years.
 
 Compomers show no initial burst (McCabe and Walls, 2008).
@@ -30,9 +30,9 @@ Glass ionomers absorb fluoride from toothpaste or gel and release it again, resi
 
 ## Does it prevent caries?
 
-Demineralization nearby falls in the laboratory, and silicates had no recurrent caries. For present materials clinical proof is **unclear** (Sakaguchi et al, 2019). Without recharge, release is probably too low; composite and amalgam have no effect (Ritter et al, 2019).
+Clinical proof is **unclear** (Sakaguchi et al, 2019). Recurrent caries was not found under silicates. Modern glass ionomers probably release too little without recharge; composite and amalgam have no effect (Ritter et al, 2019).
 
-Use glass ionomers for root lesions and high-risk patients.
+Glass ionomers suit root lesions and high-risk patients.
 
 ## References
 
