@@ -74,7 +74,7 @@ Speeds then stopped rising, and the emphasis moved to control, visibility and hy
 | Method | Position |
 |---|---|
 | Air abrasion (1950s, later revived) | No vibration; but no tactile sense and messy dust |
-| Ultrasonic (1950s, revived with CVD tips) | Quiet and gentle to the adjacent tooth; slow |
+| Ultrasonic tips (from the 1950s, revived with CVD) | Quiet and gentle to the adjacent tooth; slow |
 | Laser | No contact or vibration, but slow and costly. It may never replace the high-speed handpiece (Ritter et al, 2019) |
 | Robotic preparation | Yuan et al (2016) prepared 15 extracted molars with a laser robot in an average of 17 minutes; experimental |
 
@@ -98,5 +98,5 @@ Rotary cutting has moved from a hand-turned drill at 300 rpm to turbines near 30
 1. Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019.
 2. Garg N, Garg A. Textbook of Preclinical Conservative Dentistry. 1st ed. New Delhi: Jaypee Brothers; 2011. Ch.5.
 3. Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. Gurgaon: Wolters Kluwer (India); 2020.
-5. Choi C, Driscoll CF, Romberg E. Comparison of cutting efficiencies between electric and air-turbine dental handpieces. J Prosthet Dent. 2010;103(2):101-107. PMID 20141814.
-6. Yuan F, Wang Y, Zhang Y, et al. An automatic tooth preparation technique: a preliminary study. Sci Rep. 2016;6:25281. PMID 27125874.
+4. Choi C, Driscoll CF, Romberg E. Comparison of cutting efficiencies between electric and air-turbine dental handpieces. J Prosthet Dent. 2010;103(2):101-107. PMID 20141814.
+5. Yuan F, Wang Y, Zhang Y, et al. An automatic tooth preparation technique: a preliminary study. Sci Rep. 2016;6:25281. PMID 27125874.

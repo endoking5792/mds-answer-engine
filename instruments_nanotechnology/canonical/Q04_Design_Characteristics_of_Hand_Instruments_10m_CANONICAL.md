@@ -51,7 +51,7 @@ A single-planed instrument has its bends in one plane and can cut directly and l
 
 ## Conclusion
 
-A well-designed instrument is balanced, sharp, correctly angled and easy to hold. Balance gives control, and the bevel decides where and in which direction it cuts.
+Balance gives control, and the bevel decides where and in which direction it cuts.
 
 ## References
 
