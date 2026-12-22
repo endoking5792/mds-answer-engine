@@ -25,7 +25,8 @@
 - [x] Q21 10m
 - [x] Q22 10m
 - [x] Q23 10m
-- [ ] Q24 alternative methods of caries removal (next)
+- [x] Q24 7m
+- [ ] Q25 radiation caries (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
