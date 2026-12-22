@@ -4,17 +4,17 @@
 
 ## Definition
 
-Articulating paper is a thin strip or horseshoe coated with coloured ink or wax. It marks tooth contacts when the patient closes or slides.
+Articulating paper is a thin strip or horseshoe coated with coloured ink or wax. It marks tooth contacts.
 
 ## Types (Sikri, 2017)
 
 | Material | Thickness | Mark |
 |---|---|---|
-| Paper | 40 to 200 µm | Larger, made under pressure; tends to exaggerate |
-| Silk | Varies | Tear-resistant, follows cusps |
+| Paper | 40 to 200 µm | Larger, made under pressure; darker where contact is heavy |
+| Silk | Not stated | Tear-resistant, follows cusps |
 | Foil | 8 to 12 µm | Pinpoint, accurate |
 
-Shimstock is an 8 µm foil for fine occlusal adjustment (Banerjee and Watson, 2015). It is held between the teeth and pulled to test whether a contact grips.
+Shimstock is a thin foil, 8 µm (Banerjee and Watson, 2015) or 12 µm (Hilton et al, 2013), for fine adjustment. A tooth in true contact holds it firmly when pulled.
 
 ## Choice
 
@@ -26,19 +26,19 @@ Shimstock is an 8 µm foil for fine occlusal adjustment (Banerjee and Watson, 20
 1. Record contacts **before** tooth preparation, so margins avoid them.
 2. Find high points after a restoration.
 3. Mark centric and excursive contacts in two colours.
-4. Adjust crowns, inlays and dentures.
+4. Adjust crowns and dentures.
 
 ## Method
 
-Dry the teeth. Hold the paper in Miller forceps, ask the patient to tap, then slide with a second colour. Reduce only the marks that interfere, and repeat with thinner paper until contacts are even.
+Dry the teeth. Support the full length of paper in forceps. Ask the patient to tap gently, as hard biting can break new amalgam, then slide with a second colour. Reduce interfering marks and repeat until contacts are even.
 
 ## Reading the marks
 
-A dark mark is a heavy contact, and one with a light centre is heavier still (Ritter et al, 2019). Size is a poor guide to force: the largest mark matched the most forceful tooth in only 38.3% of quadrants (Qadeer et al, 2012).
+A dark mark is a heavy contact, and one with a light centre is heavier still (Ritter et al, 2019). Size is a poor guide to force: in 30 women, the largest mark matched the most forceful tooth in only 38.3% of quadrants (Qadeer et al, 2012).
 
 ## Limits
 
-Saliva and reuse reduce accuracy, so use each piece once on dry teeth (Saraçoğlu and Özpinar, 2002). Polished ceramic marks poorly. Force and timing need computerized analysis such as T-Scan.
+Saliva and reuse reduce accuracy, so use each piece once on dry teeth (Saraçoğlu and Özpinar, 2002). Polished ceramic and metal mark poorly unless the paper carries a bonding agent (Sikri, 2017). Force needs computerized analysis (T-Scan).
 
 ## References
 

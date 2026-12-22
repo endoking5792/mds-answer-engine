@@ -11,7 +11,7 @@ A hatchet is a hand cutting instrument whose cutting edge lies in the same plane
 | | Ordinary hatchet (excavator) | Enamel hatchet (chisel) |
 |---|---|---|
 | Blade | Small and light | Larger and heavier |
-| Bevel | Both sides (bibevelled) | One side only |
+| Bevel | Both sides (bibevelled) | One side; Marzouk et al (1985) also accept a bibevelled form |
 | Pairs | Not needed | Right and left |
 | Use | Retentive areas and internal line angles, mainly in anterior teeth for direct gold | Cleaving undermined enamel, planing walls |
 
@@ -21,19 +21,18 @@ A hatchet is a hand cutting instrument whose cutting edge lies in the same plane
 
 ## Formula
 
-Three numbers, for example 10-7-14: blade 1 mm wide, 7 mm long, at 14 centigrades to the handle.
+Three numbers, for example 10-7-14: blade 1 mm wide, 7 mm long, at 14 centigrades (about 50°) to the handle.
 
 ## Uses of the enamel hatchet
 
 1. Plane facial and lingual walls of the proximal box with a push stroke.
 2. Scrape the gingival wall with a lateral stroke.
-3. Its side edges plane the occlusal and gingival walls of posterior class V preparations.
+3. Its side (secondary) edges plane the occlusal and gingival walls of posterior class V preparations.
 
 ## How to use
 
 - Hold the edge down and pointing away. If the bevel is on the right, it is the right instrument, and it scrapes from right to left.
-- Use a modified pen grasp, a firm rest and a sharp edge.
-- Cut thin slices along the enamel rods.
+- Use a modified pen grasp, a firm rest and a sharp edge, and cut along the enamel rods.
 
 ## Hatchet v/s gingival margin trimmer
 

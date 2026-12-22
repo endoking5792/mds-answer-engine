@@ -13,7 +13,7 @@
 
 ## Four-number formula
 
-G.V. Black's formula describes the blade. Angles are in centigrades (100 to a circle).
+G.V. Black's formula describes the blade. Angles are read clockwise in centigrades (100 to a circle, so 14 is about 50°).
 
 | Number | Meaning | In 13-95-10-14 |
 |---|---|---|
@@ -28,7 +28,7 @@ The second number is used only when the edge is not at a right angle to the blad
 
 **Design:** an enamel hatchet with a curved blade and an oblique cutting edge, made in right and left pairs.
 
-**Types:** a second number of 90 to 100 is for the distal margin, and 75 to 85 for the mesial. The 100 and 75 pairs suit inlay bevels, and the 90 and 85 pairs suit amalgam.
+**Types:** a second number of 90 to 100 is for the distal margin, and 75 to 85 for the mesial. The 100 and 75 pairs suit inlay bevels, and the 90 and 85 pairs suit direct restorations such as amalgam.
 
 **Uses**
 

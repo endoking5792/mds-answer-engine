@@ -15,19 +15,20 @@
 
 | Design | Indication |
 |---|---|
-| Wide, light handle | Less fatigue. A 10 mm, 15 g handle needed the least pinch force (Dong et al, 2006) |
-| Carbide-tipped blade | Longer sharpness; brittle, sharpen on diamond |
-| Off-angle hatchet | Walls with difficult access |
-| Titanium nitride-coated or anodized composite instruments | Placing composite without sticking |
-| Thin flexible spatula and interproximal carver | Anterior layering, contact finishing |
+| Wide, light handle | Less muscle load. A 10 mm, 15 g handle needed the least pinch force in simulated scaling (Dong et al, 2006) |
+| Carbide-tipped blade | Most efficient cutting, but brittle (Marzouk et al, 1985); sharpen on diamond |
+| Off-angle hatchet (blade turned 45°) | Walls with difficult access |
+| Titanium nitride-coated condenser | Condensing composite with less sticking |
+| Thin flexible spatula; interproximal carver | Shaping veneers; removing proximal excess |
 | Contact-forming instrument | Holds the matrix against the adjacent tooth during curing |
-| Micro-instruments | Work under magnification, small cavities |
+| Micro placement instrument | Tiny amounts of liner or base |
 | ART set | Caries removal without a handpiece |
 
-Smaller kits have replaced Black's long set of 96 instruments. Hilton et al (2013) list only 12 hand cutting instruments. The trend is towards fewer cutting instruments and more for placing composite.
+Black's long set had 96 instruments; Hilton et al (2013) list only 12 hand cutting instruments. The trend is towards fewer cutting instruments and more for placing composite.
 
 ## References
 
 1. Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019.
 2. Dong H, Barr A, Loomer P, et al. The effects of periodontal instrument handle design on hand muscle load and pinch force. J Am Dent Assoc. 2006;137(8):1123-1130. PMID 16873329.
-3. Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Chicago: Quintessence; 2013. Ch.7.
+3. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. New Delhi: Ishiyaku EuroAmerica/AITBS; 1985.
+4. Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Chicago: Quintessence; 2013. Ch.7.
