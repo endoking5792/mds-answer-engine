@@ -26,7 +26,7 @@ Resting flow below 0.1 ml/min or stimulated flow below 0.7 ml/min is abnormal (W
 
 ## 3. Effect on operative procedures
 
-- **Bonding:** salivary contamination can lower the bond strength of some dentine adhesives. A dry field matters more than how it is obtained; several studies found rubber dam and good cotton-roll isolation equal (Summitt, 2013). If contamination occurs, clean and repeat the adhesive step.
+- **Bonding:** salivary contamination can lower the bond strength of some dentine adhesives. A dry field matters more than how it is obtained; several studies found rubber dam and good cotton-roll isolation equal (Summitt, 2013). If contaminated, rinse and reapply the adhesive (Bourgi et al, 2023).
 - **Amalgam:** moisture during placement may cause delayed expansion, corrosion, tarnish and loss of strength (Torres, Patil and Batista, 2020).
 - **Glass ionomer:** protect the fresh surface from early moisture and drying.
 - **Impressions and cementation:** saliva reduces detail and weakens the lute.
@@ -58,5 +58,6 @@ Saliva should be preserved in the patient but excluded from the cavity. Its flow
 1. Bresciani E, Torres CRG, Wiegand A. Dentin hypersensitivity and cracked teeth. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.18.
 2. Walsh LJ, Ford PJ. Lifestyle factors affecting tooth structure loss. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.16.
 3. Summitt JB. Field isolation. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.8.
-4. Torres CRG, Patil S, Batista GR. Amalgam restorations. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.11.
-5. Mount GJ, Ngo HC. Glass-ionomer materials. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.9.
+4. Bourgi R, Cuevas-Suárez CE, Devoto W, Monjarás-Ávila AJ, Monteiro P, Kharma K, et al. Effect of contamination and decontamination methods on the bond strength of adhesive systems to dentin: a systematic review. J Esthet Restor Dent. 2023;35(8):1218-1238. https://doi.org/10.1111/jerd.13078. PMID 37395344.
+5. Torres CRG, Patil S, Batista GR. Amalgam restorations. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.11.
+6. Mount GJ, Ngo HC. Glass-ionomer materials. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.9.

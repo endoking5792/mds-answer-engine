@@ -40,7 +40,7 @@ Diet causes caries mainly by its **local effect** on dental plaque. Fermentable 
 
 - **Cheese** supplies calcium, phosphate and casein and stimulates saliva.
 - **Xylitol** is scarcely metabolised by plaque bacteria.
-- Fibrous foods increase saliva.
+- Fibrous foods stimulate saliva but do not clean teeth.
 - Fats may coat teeth.
 - Protein deficiency during tooth development increases susceptibility (Sikri, 2020).
 
@@ -54,7 +54,7 @@ Record a diet diary, confine sugar to meals, avoid it at bedtime, choose water o
 
 ## Conclusion
 
-Frequent, retained sugar, especially sucrose, drives caries. Reducing it treats the cause.
+Frequent, retained sugar, especially sucrose, drives caries.
 
 ## References
 

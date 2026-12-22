@@ -6,7 +6,7 @@
 
 ## Introduction
 
-Senile caries is the older term for caries in later life. It is mostly **root caries**, together with new decay around existing restorations. Age itself is not the cause; exposed roots, medicines and loss of independence are.
+Senile caries is another name for **root caries** (Sikri, 2020), seen mainly in older people, often with new decay around restorations. Age itself is not the cause; exposed roots, medicines and loss of independence are.
 
 ## Why older people are at risk
 
@@ -59,8 +59,9 @@ Management aims to maintain a comfortable, functional dentition, not perfection.
 
 ## References
 
-1. Matis BA, González-Cabezas C, Cochran MA. Diagnosis and treatment of root caries. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.13.
-2. Ferreira Zandoná AG, Ritter AV. Dental caries: etiology, clinical characteristics, risk assessment and management. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.2.
-3. Walls AWG, Pretty IA. Oral care of older people. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.15.
-4. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
-5. Chan AKY, Tamrakar M, Jiang CM, Tsang YC, Leung KCM, Chu CH. Clinical evidence for professionally applied fluoride therapy to prevent and arrest dental caries in older adults: a systematic review. J Dent. 2022;125:104273. https://doi.org/10.1016/j.jdent.2022.104273. PMID 36058347.
+1. Sikri VK. Dental caries. In: Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020.
+2. Matis BA, González-Cabezas C, Cochran MA. Diagnosis and treatment of root caries. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.13.
+3. Ferreira Zandoná AG, Ritter AV. Dental caries: etiology, clinical characteristics, risk assessment and management. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.2.
+4. Walls AWG, Pretty IA. Oral care of older people. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.15.
+5. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
+6. Chan AKY, Tamrakar M, Jiang CM, Tsang YC, Leung KCM, Chu CH. Clinical evidence for professionally applied fluoride therapy to prevent and arrest dental caries in older adults: a systematic review. J Dent. 2022;125:104273. https://doi.org/10.1016/j.jdent.2022.104273. PMID 36058347.
