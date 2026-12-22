@@ -20,7 +20,7 @@
 
 ## Factors
 
-Release depends on the matrix, porosity and filler. It rises in acid, and is lower in artificial saliva (Anusavice et al, 2013).
+Release depends on the matrix, porosity and filler. It rises in acid (Anusavice et al, 2013).
 
 ## Recharge
 
@@ -29,13 +29,13 @@ Glass ionomers take up fluoride from toothpaste or gel and release it again. Res
 ## Benefits
 
 - Less demineralization and more remineralization nearby
-- Some effect on plaque bacteria and acid
+- Some effect on plaque acid
 
 ## Does it prevent caries?
 
 Silicates rarely had recurrent caries. For present materials the clinical proof is **not clear** (Sakaguchi et al, 2019), and long-term release is probably below the protective level unless recharged (Ritter et al, 2019).
 
-Glass ionomers suit high-risk and root lesions, with fluoride toothpaste and diet control.
+Glass ionomers suit high-risk and root lesions, with fluoride toothpaste.
 
 ## References
 
