@@ -1,0 +1,23 @@
+# Q18 Sprue former (10 marks)
+L = {
+ 'ksrm': ('mar', 'pattern in order to create an area in the mold'),
+ 'kspu': ('ana', 'provide a channel through which molten alloy can reach the mold'),
+ 'kswc': ('ana', 'Wax sprue formers are more common than plastic'),
+ 'ksto': ('ana', 'plastic sprues soften at temperatures above the melting point'),
+ 'ksth': ('mar', 'three types of sprue formers available'),
+ 'kstu': ('mar', 'Metal sprue formers can be supplied in solid or hollow'),
+ 'ksdi': ('ana', 'approximately the same size as the thickest area'),
+ 'ksdm': ('mar', 'diameter should be greater than the thickest part of the wax'),
+ 'ksga': ('mar', '8 being almost 3 mm in diameter'),
+ 'ksbu': ('ana', 'the point of greatest bulk in the pattern'),
+ 'ksfl': ('ana', 'generally flared for high-density gold alloys'),
+ 'ks45': ('ana', '45° angle to the proximal area'),
+ 'ksri': ('ana', 'broad flat surface at a right angle'),
+ 'ks6m': ('ana', 'within 6 mm of the trail'),
+ 'ksnu': ('mar', 'one sprue is quite sufficient'),
+ 'ksre': ('ana', 'the pattern area should solidify first and the reservoir last'),
+ 'ksin': ('ana', 'indirect spruing for multiple single units'),
+ 'kssu': ('ana', 'suck-back'),
+ 'kssl': ('ana', 'does not solidify before it fills the mold'),
+ 'ksla': ('ana', 'delicate pattern could cause distortion'),
+}

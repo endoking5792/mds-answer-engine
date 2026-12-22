@@ -1,0 +1,20 @@
+# Q20 Wetting agents in conservative dentistry (7 marks)
+L = {
+ 'kwde': ('ana', 'A surface-active substance that can be applied to a solid substrate'),
+ 'kwsp': ('ana', 'sprays a surfactant (also called debubblizer)'),
+ 'kwso': ('ana', 'A dilute solution of soap is also an effective surfactant'),
+ 'kwex': ('bha', 'sodium lauryl sulphate'),
+ 'kwhy': ('cra', 'hydrophilic end is in the water'),
+ 'kw35': ('bha', '35.3 20°C'),
+ 'kw90': ('rit', 'Contact angles less than 90 degrees are considered to be wett'),
+ 'kwno': ('bha', 'causes nodules of casting'),
+ 'kwni': ('ana', 'A nonionic surfactant can be added to the paste'),
+ 'kwdi': ('ana', 'preferably with a lubricant containing a wetting agent'),
+ 'kwto': ('mar', 'usually a modified soap'),
+ 'kwli': ('bha', 'surfactants or wetting agents like lignin sulphonate'),
+ 'kwre': ('cra', 'rewetting agent (surfactant solutions in water)'),
+ 'kwen': ('pet', 'surfactants do not enhance the ability of NaOCl to dissolve pulp tissue'),
+ 'kwbr': ('cra', 'painting with a dry brush'),
+ 'kwth': ('ana', 'the wetting agent be applied in a thin layer'),
+ 'kwdl': ('ana', 'long immersion time may cause the surfactant'),
+}

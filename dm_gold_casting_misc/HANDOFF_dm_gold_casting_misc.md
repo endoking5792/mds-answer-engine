@@ -17,12 +17,8 @@
 - [x] Q13 5m
 - [x] Q14 5m
 - [x] Q15 100m
-- [ ] Q16 20m (next)
-- [ ] Q16 20m
-- [ ] Q17 20m
-- [ ] Q18 10m
-- [ ] Q19 7m
-- [ ] Q20 7m
+- [x] Q16 20m
+- [ ] Q17 20m (next)
 - [ ] topic review
 
 Same file layout and commands as cons_caries_remineralization. Shared book locators are in `locators_core.py`, journal notes in `audit/_lit_notes.md`.

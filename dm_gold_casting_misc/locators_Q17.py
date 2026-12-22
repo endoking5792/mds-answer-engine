@@ -1,0 +1,21 @@
+# Q17 Indications, contraindications, advantages and disadvantages of cast gold (20 marks)
+L = {
+ 'kiext': ('mar', 'Extensive tooth involvement'),
+ 'kispl': ('mar', 'Splinting teeth loosened by periodontitis'),
+ 'kidis': ('mar', 'fabricate new restorations in similar materials'),
+ 'kidia': ('rit', 'Posterior Diastema Closure and Occlusal Plane Correction'),
+ 'kienr': ('rit', 'restored with a cast metal onlay, provided that the'),
+ 'kirpa': ('rit', 'withstand the forces imparted by the partial denture'),
+ 'kiyou': ('rit', 'Clinical crowns are shorter with larger pulp chambers'),
+ 'kidec': ('mar', 'Developing and deciduous teeth'),
+ 'kihig': ('mar', 'Patients with uncontrollable plaque and high caries'),
+ 'kiama': ('mar', 'imal contact or in occlusion with an amalgam restoration'),
+ 'kivis': ('rit', 'invisible at a conversational distance'),
+ 'ki5x': ('mar', 'five times the ultimate strengths of amalgam'),
+ 'kivoi': ('mar', 'fewer voids, no layering effect'),
+ 'kiunr': ('rit', 'alloys are unreactive in the oral environment'),
+ 'kitmp': ('rit', 'casionally loosen or break, requiring additional visits'),
+ 'kierr': ('rit', 'step process tend to be compounded'),
+ 'kihof': ('hil', 'small inlays have been shown to exhibit the highest failure rate'),
+ 'kiweak': ('mar', 'the weakest link in any cast restoration'),
+}

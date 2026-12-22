@@ -1,0 +1,21 @@
+# Q19 Soldering technique (7 marks)
+L = {
+ 'ktga': ('bha', 'about 0.1 to 0.3 mm'),
+ 'ktgp': ('ana', 'has never been precisely defined'),
+ 'kt45': ('ana', 'brazing requires a heating temperature above 450 °C'),
+ 'ktwe': ('ana', 'metal surfaces to be joined will melt and fuse locally'),
+ 'kt65': ('bha', '>650 fineness'),
+ 'kt55': ('ana', 'at least 55.6 °C lower than the solidus'),
+ 'ktsi': ('bha', 'used for brazing base metal alloy castings'),
+ 'ktfl': ('bha', 'The composition of brazing borax flux for gold alloys'),
+ 'ktfb': ('bha', 'The composition of fluoride, fluxes for base metal alloys'),
+ 'ktan': ('bha', 'suspension of rouge (Fe2O3)'),
+ 'ktpr': ('ana', 'the best choice is propane'),
+ 'ktin': ('ana', 'This process is called investment soldering'),
+ 'ktac': ('ana', 'temporary material like acrylic resin or sticky wax'),
+ 'kttp': ('ana', 'the tip of the reducing zone'),
+ 'ktke': ('ana', 'until the filler metal has flowed completely into the connection'),
+ 'ktfr': ('ana', 'This process is called free-hand soldering'),
+ 'ktpi': ('bha', 'leaving small pits in the surface'),
+ 'ktla': ('ana', 'Laser welding in an argon gas atmosphere'),
+}
