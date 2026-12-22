@@ -11,7 +11,7 @@ Non-fluoride remineralising agents return mineral to early lesions, or favour th
 ## Why are they needed?
 
 - Calcium can limit fluoride-driven repair, especially in dry mouth (Fontana et al, 2016).
-- Fluoride may seal the surface while the lesion body stays porous.
+- Repair is mostly at the surface; the body regains little mineral (Kidd and Fejerskov, 2016).
 - Swallowed fluoride causes fluorosis in young children.
 
 ## Classification
@@ -61,8 +61,9 @@ Hydroxyapatite and arginine are the most promising alternatives, and calcium pho
 ## References
 
 1. Fontana M, Walsh LJ, Amaechi BT, Ngo HC. Aids to remineralization. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.5.
-2. Golzio Navarro Cavalcante B, Schulze Wenning A, Szabó B, László Márk C, Hegyi P, Borbély J, et al. Combined casein phosphopeptide-amorphous calcium phosphate and fluoride is not superior to fluoride alone in early carious lesions: a meta-analysis. Caries Res. 2024;58(1):1-16. https://doi.org/10.1159/000533547. PMID 37883928.
-3. Chatzidimitriou K, Theodorou K, Seremidi K, Kloukos D, Gizani S, Papaioannou W. The role of hydroxyapatite-based, fluoride-free toothpastes on the prevention and the remineralization of initial caries lesions: a systematic review and meta-analysis. J Dent. 2025;156:105691. https://doi.org/10.1016/j.jdent.2025.105691. PMID 40107597.
-4. Yin W, Zhou Z, Huang RZ, Sun G, Zhong Y, Yang Z, et al. Arginine dentifrices and childhood caries prevention: a randomized clinical trial. JDR Clin Trans Res. 2026;11(2):204-214. https://doi.org/10.1177/23800844251361471. PMID 40794532.
-5. Alkilzy M, Tarabaih A, Santamaria RM, Splieth CH. Self-assembling peptide P11-4 and fluoride for regenerating enamel. J Dent Res. 2018;97(2):148-154. https://doi.org/10.1177/0022034517730531. PMID 28892645.
-6. Slayton RL, Urquhart O, Araujo MWB, Fontana M, Guzmán-Armstrong S, Nascimento MM, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions: a report from the American Dental Association. J Am Dent Assoc. 2018;149(10):837-849.e19. https://doi.org/10.1016/j.adaj.2018.07.002. PMID 30261951.
+2. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
+3. Golzio Navarro Cavalcante B, Schulze Wenning A, Szabó B, László Márk C, Hegyi P, Borbély J, et al. Combined casein phosphopeptide-amorphous calcium phosphate and fluoride is not superior to fluoride alone in early carious lesions: a meta-analysis. Caries Res. 2024;58(1):1-16. https://doi.org/10.1159/000533547. PMID 37883928.
+4. Chatzidimitriou K, Theodorou K, Seremidi K, Kloukos D, Gizani S, Papaioannou W. The role of hydroxyapatite-based, fluoride-free toothpastes on the prevention and the remineralization of initial caries lesions: a systematic review and meta-analysis. J Dent. 2025;156:105691. https://doi.org/10.1016/j.jdent.2025.105691. PMID 40107597.
+5. Yin W, Zhou Z, Huang RZ, Sun G, Zhong Y, Yang Z, et al. Arginine dentifrices and childhood caries prevention: a randomized clinical trial. JDR Clin Trans Res. 2026;11(2):204-214. https://doi.org/10.1177/23800844251361471. PMID 40794532.
+6. Alkilzy M, Tarabaih A, Santamaria RM, Splieth CH. Self-assembling peptide P11-4 and fluoride for regenerating enamel. J Dent Res. 2018;97(2):148-154. https://doi.org/10.1177/0022034517730531. PMID 28892645.
+7. Slayton RL, Urquhart O, Araujo MWB, Fontana M, Guzmán-Armstrong S, Nascimento MM, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions: a report from the American Dental Association. J Am Dent Assoc. 2018;149(10):837-849.e19. https://doi.org/10.1016/j.adaj.2018.07.002. PMID 30261951.

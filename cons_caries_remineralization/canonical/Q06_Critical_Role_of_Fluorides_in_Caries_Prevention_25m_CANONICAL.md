@@ -40,8 +40,8 @@ Porous, carious enamel takes up much more fluoride than sound enamel, so the age
 | **High-fluoride paste** | 5000 ppm | 32% (Ferreira Zandoná and Ritter, 2019) | For high risk and root caries; keep from children |
 | **Rinse** | 230 ppm daily, 900 ppm weekly | 27% (Marinho et al, 2016) | Little added value at low risk |
 | **Gel** | 1.23% APF, 4 minutes | 28%, but 21% in placebo-controlled trials (Marinho et al, 2015) | Ingestion risk; acid gel damages glass ionomer and composite fillers |
-| **Older solutions** | 2% NaF; 8% stannous fluoride | 40–50% each (Ferreira Zandoná and Ritter, 2019) | Stannous fluoride stains; metallic taste |
-| **Varnish** | 5% NaF, 22,600 ppm | 43% permanent, 37% primary surfaces (Marinho et al, 2013) | Sets on contact with saliva; safe for young children |
+| **Older solutions** | 2% NaF; 8% stannous fluoride | 40–50% each (Ferreira Zandoná and Ritter, 2019) | Stannous form stains |
+| **Varnish** | 5% NaF, 22,600 ppm | 43% permanent, 37% primary surfaces (Marinho et al, 2013) | Preferred for young children, but Kidd and Fejerskov (2016) avoid it under 3 years |
 | **Silver diamine fluoride** | 38%, 44,800 ppm | Probably prevents root caries; may arrest primary caries (Worthington et al, 2024) | Black staining |
 | **Tablets, salt** | Systemic | Weak | Limited role; fluorosis (Kidd and Fejerskov, 2016) |
 

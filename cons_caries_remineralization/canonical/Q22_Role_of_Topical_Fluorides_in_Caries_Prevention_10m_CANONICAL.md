@@ -2,7 +2,7 @@
 
 **Marks:** 10 · Short essay
 
-**Answer blueprint:** Definition → mechanism → classification → agents with evidence → varnish technique → choice by risk → safety → conclusion.
+**Answer blueprint:** Mechanism → agents with evidence → varnish technique → choice by risk → safety.
 
 ## Introduction
 
@@ -32,15 +32,16 @@ Topical fluorides are applied directly to erupted teeth. Fluoride prevents carie
 |---|---|---|
 | **Varnish** | 5% NaF, 22,600 ppm | 43% permanent, 37% primary surfaces (Marinho et al, 2013) |
 | **APF gel** | 1.23%, 4 minutes | 28% (Marinho et al, 2015) |
+| **Older solutions** | 2% NaF; 8% stannous fluoride (stains) | 40–50% (Ferreira Zandoná and Ritter, 2019) |
 | **SDF** | 38%, 44,800 ppm | Probably prevents new root caries (Worthington et al, 2024) |
 
-Fluoride-releasing glass ionomer is a further local source. Percentages **cannot be added**: a rinse, gel or varnish used with toothpaste gave only about 10% more benefit than toothpaste alone (Marinho et al, 2004).
+Percentages **cannot be added**: a rinse, gel or varnish used with toothpaste gave only about 10% more benefit than toothpaste alone (Marinho et al, 2004).
 
 ## Varnish technique
 
 1. Remove gross plaque and dry the teeth.
 2. Paint a thin layer on all susceptible surfaces; it sets on contact with saliva.
-3. Ask the patient to avoid hard food and brushing for some hours.
+3. No brushing until next day. No eating for 30 minutes (Kidd and Fejerskov, 2016) or several hours (Ferreira Zandoná and Ritter, 2019).
 
 ## Choice by risk
 
@@ -60,7 +61,7 @@ Fluoride-releasing glass ionomer is a further local source. Percentages **cannot
 
 ## Conclusion
 
-Fluoride toothpaste is the foundation of prevention for everyone. Varnish and high-fluoride paste are added for those at risk, with plaque and diet control.
+Fluoride toothpaste is the foundation. Varnish and high-fluoride paste are added for those at risk, with plaque and diet control.
 
 ## References
 
@@ -69,6 +70,7 @@ Fluoride toothpaste is the foundation of prevention for everyone. Varnish and hi
 3. Marinho VC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. Cochrane Database Syst Rev. 2016;7:CD002284. https://doi.org/10.1002/14651858.CD002284.pub2. PMID 27472005.
 4. Marinho VC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. Cochrane Database Syst Rev. 2013;7:CD002279. https://doi.org/10.1002/14651858.CD002279.pub2. PMID 23846772.
 5. Marinho VC, Worthington HV, Walsh T, Chong LY. Fluoride gels for preventing dental caries in children and adolescents. Cochrane Database Syst Rev. 2015;6:CD002280. https://doi.org/10.1002/14651858.CD002280.pub2. PMID 26075879.
-6. Worthington HV, Lewis SR, Glenny AM, Huang SS, Innes NP, O'Malley L, et al. Topical silver diamine fluoride (SDF) for preventing and managing dental caries in children and adults. Cochrane Database Syst Rev. 2024;11:CD012718. https://doi.org/10.1002/14651858.CD012718.pub2. PMID 39508296.
-7. Marinho VC, Higgins JP, Sheiham A, Logan S. Combinations of topical fluoride (toothpastes, mouthrinses, gels, varnishes) versus single topical fluoride for preventing dental caries in children and adolescents. Cochrane Database Syst Rev. 2004;1:CD002781. https://doi.org/10.1002/14651858.CD002781.pub2. PMID 14973992.
-8. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
+6. Ferreira Zandoná AG, Ritter AV. Dental caries: etiology, clinical characteristics, risk assessment and management. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.2.
+7. Worthington HV, Lewis SR, Glenny AM, Huang SS, Innes NP, O'Malley L, et al. Topical silver diamine fluoride (SDF) for preventing and managing dental caries in children and adults. Cochrane Database Syst Rev. 2024;11:CD012718. https://doi.org/10.1002/14651858.CD012718.pub2. PMID 39508296.
+8. Marinho VC, Higgins JP, Sheiham A, Logan S. Combinations of topical fluoride (toothpastes, mouthrinses, gels, varnishes) versus single topical fluoride for preventing dental caries in children and adolescents. Cochrane Database Syst Rev. 2004;1:CD002781. https://doi.org/10.1002/14651858.CD002781.pub2. PMID 14973992.
+9. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
