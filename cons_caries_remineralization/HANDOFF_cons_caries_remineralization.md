@@ -9,7 +9,8 @@
 - [x] Q05 25m
 - [x] Q06 25m
 - [x] Q07 25m
-- [ ] Q08 25m recent trends in remineralization (next)
+- [x] Q08 25m
+- [ ] Q09 20m chemistry of remineralization and agents (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
