@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Endodontic treatment is carried out inside a space that the operator cannot see directly. Radiography supplies the missing view at every stage: it helps to find the disease, shows the anatomy to be negotiated, controls the length and quality of the work, and is the main record of healing. It also has firm limits. A radiograph is a two-dimensional shadow of a three-dimensional object, and it must be read together with the history, clinical examination and pulp tests, never in place of them.
+Endodontic treatment is carried out inside a space that the operator cannot see directly. Radiography supplies the missing view at every stage: it helps to find the disease, shows the anatomy to be negotiated, controls the length and quality of the work, and is the main record of healing. It also has firm limits. A radiograph is a two-dimensional shadow of a three-dimensional object, and it must be read with the history, examination and pulp tests, never in place of them.
 
 ## Historical development
 
@@ -12,14 +12,15 @@ Endodontic treatment is carried out inside a space that the operator cannot see 
 |---|---|
 | 1895 | Roentgen discovers X-rays |
 | 1896 | Walkhoff makes the first dental radiograph |
-| 1890s | C. Edmund Kells makes the first intraoral radiograph in the United States and is remembered for using radiographs in root canal treatment |
+| 1896 | C. Edmund Kells makes the first intraoral radiograph on a patient in the United States and describes the paralleling technique |
+| 1899 | Kells uses radiographs to find tooth length during root canal treatment |
 | 1904 | Weston Price introduces the bisecting angle technique |
 | 1925 | Raper introduces the bitewing radiograph |
-| 1947 | Fitzgerald introduces the long-cone paralleling technique |
+| 1947 | Fitzgerald introduces the long cone and makes the paralleling technique popular |
 | 1984 | Mouyen introduces direct digital radiography (RadioVisioGraphy) |
 | 1998 | Cone beam computed tomography (CBCT) is first described for dentistry |
 
-(Kfir and Basrani, 2012; Lam, 2012b)
+(Kfir and Basrani, 2012; Lam, 2012b; Walton et al, 2019)
 
 ## Principles of image formation
 
@@ -75,7 +76,7 @@ The rule is used to separate and name canals, to find a missed canal, to show on
 
 ### 4. Bitewing radiograph
 
-This view shows caries depth, the margins and depth of restorations, pulp chamber size, calcifications and crestal bone. It is a valuable supplement to the periapical view when judging restorability (Cash and Basrani, 2012).
+This view shows caries depth, restorations, pulp chamber size, calcifications and crestal bone. It is a valuable supplement to the periapical view when judging restorability (Cash and Basrani, 2012).
 
 ### 5. Occlusal and panoramic views
 
@@ -83,7 +84,7 @@ Occlusal films help when opening is limited or gagging is severe, and they show 
 
 ### 6. Radiographs with the rubber dam in place
 
-The dam and its frame should stay in position to protect the field from saliva. A radiolucent frame, an endodontic holder with room for files, or a hemostat makes this possible. The hemostat handle guides the cone, lets the patient close slightly, which relaxes the mylohyoid muscle, and shows any movement before exposure (Walton et al, 2019).
+The dam and its frame should stay in position to protect the field from saliva. A radiolucent frame, an endodontic holder with room for files, or a hemostat makes this possible. A film held in a hemostat lets the patient close slightly, which relaxes the mylohyoid muscle, and the handle guides the cone (Walton et al, 2019).
 
 ## Normal radiographic anatomy
 
@@ -150,7 +151,7 @@ The immediate postoperative radiograph records the length, density and taper of 
 
 ### D. Follow-up
 
-Healing is judged by comparing films taken with the same geometry. About 1 year may be needed to assess the overall outcome of chronic apical periodontitis, and some 90% of the lesions that develop after filling of vital teeth can be detected by then (Ørstavik, 2012). Complete healing of a large lesion may take several years. A lesion that is getting smaller in a comfortable tooth should be observed, not re-treated.
+Films taken with the same geometry are compared. About 1 year may be needed to assess the overall outcome of chronic apical periodontitis, and some 90% of the lesions that develop after filling of vital teeth can be detected by then (Ørstavik, 2012). Complete healing of a large lesion may take several years. A lesion that is getting smaller in a comfortable tooth should be observed, not re-treated.
 
 The **periapical index (PAI)** makes this judgement more consistent:
 
@@ -166,7 +167,7 @@ Scores above 2 are commonly counted as disease (Ørstavik, 2012; Gopikrishna, 20
 
 ### E. Records, teaching and research
 
-Radiographs form part of the legal record, help to explain treatment to the patient, and allow outcomes to be audited.
+Radiographs form part of the legal record, help to explain treatment and allow audit.
 
 ## Limitations of conventional radiography
 
@@ -192,7 +193,7 @@ Radiographs form part of the legal record, help to explain treatment to the pati
 
 (Lam, 2012a)
 
-Film resolves more than this. Lam (2012a) gives over 22 line pairs/mm, while Nair, Levin and Nair (2021) give 16, or 20-24 with magnification. The gap matters little in practice, because the unaided eye resolves only about 8. For endodontics, CCD and CMOS systems are preferred because the image appears at once with good contrast and resolution (Nair, Levin and Nair, 2021).
+These are older median figures. The newest CCD sensors exceed 20 line pairs/mm and plates reach 13, close to film at over 22 (Lam, 2012a). Nair, Levin and Nair (2021) give film 16, or 20-24 with magnification, and rate current sensors as equal or better. The unaided eye resolves only about 8. For endodontics, CCD and CMOS systems are preferred because the image appears at once with good contrast and resolution (Nair, Levin and Nair, 2021).
 
 ### Advantages
 
@@ -200,7 +201,7 @@ Film resolves more than this. Lam (2012a) gives over 22 line pairs/mm, while Nai
 - Lower dose, about 55% less than D-speed film (Lam, 2012a). The saving over faster film is smaller.
 - No darkroom or chemicals.
 - Adjustment of contrast, magnification and measurement after calibration.
-- Easy storage and transfer in the DICOM format, and better patient education.
+- Easy storage and transfer (DICOM format).
 
 ### Disadvantages
 
@@ -274,7 +275,7 @@ No dose is regarded as completely safe, so three principles apply: **justificati
 - Stand behind a barrier or at a safe distance and angle from the beam.
 - Monitor staff exposure and test equipment regularly.
 
-**Shielding.** Textbooks advise a lead apron, and thyroid shielding for children (Kfir and Basrani, 2012; Nair, Levin and Nair, 2021). Advice has since changed: the American Dental Association's recommendations of 2024 (Benavides et al, 2024) were announced as no longer advising thyroid collars, with the stress placed on collimation and correct positioning. Local regulations must still be followed.
+**Shielding.** Kfir and Basrani (2012) advise a lead shield or apron for the thyroid and pelvis. The National Council on Radiation Protection does not require aprons if its other measures are strictly followed, but requires thyroid shielding for children (Nair, Levin and Nair, 2021). Advice has changed again: the American Dental Association's recommendations of 2024 (Benavides et al, 2024) were announced as no longer advising thyroid collars, with the stress placed on collimation and correct positioning. Local regulations must still be followed.
 
 ## Critical appraisal
 
@@ -294,16 +295,16 @@ No dose is regarded as completely safe, so three principles apply: **justificati
 
 ## Conclusion
 
-Endodontic radiography guides diagnosis, treatment and follow-up, but it does not replace clinical judgement. Well-made periapical radiographs taken at more than one angle remain its foundation. Digital receptors make them faster and safer, and limited-field CBCT answers selected questions that they cannot. The best practice is the least exposure that gives the information needed, read carefully and interpreted with the clinical findings.
+Well-made periapical radiographs taken at more than one angle remain its foundation. Digital receptors make them faster and safer, and limited-field CBCT answers selected questions that they cannot. The best practice is the least exposure that gives the information needed.
 
 ## References
 
 1. Kfir A, Basrani B. General principles of radiology in endodontics. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.1.
-2. Basrani B. Radiographic considerations during the endodontic treatment. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.13.
-3. Lam EWN. Introduction to cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.20. (2012b)
+2. Lam EWN. Introduction to cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.20. (2012b)
+3. Walton RE, et al. Analog radiography. In: Ingle's Endodontics. 7th ed. Raleigh: PMPH-USA; 2019. Ch.9A.
 4. Lam EWN. Intraoral digital imaging. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.4. (2012a)
 5. Cash M, Basrani B. Intraoral radiographic principles and techniques. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.2.
-6. Walton RE, et al. Analog radiography. In: Ingle's Endodontics. 7th ed. Raleigh: PMPH-USA; 2019. Ch.9A.
+6. Basrani B. Radiographic considerations during the endodontic treatment. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.13.
 7. Estrela C, Bueno MR, Alencar AHG. Interpretation of periapical lesions using cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.21.
 8. Torneck CD. Radiographic considerations before the endodontic treatment is initiated. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.5. (2012a)
 9. Torneck CD. Radiographic expression of endodontic disease. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.7. (2012b)

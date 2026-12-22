@@ -8,7 +8,7 @@ For most of its history endodontics was a specialty of touch. The operator felt 
 
 ## Why vision matters in endodontics
 
-- The unaided eye resolves only about 0.2 mm (Sikri, 2019), while many orifices, isthmuses and cracks are finer.
+- The unaided eye resolves only about 0.2 mm, against 0.01 mm at ×20 under a microscope (Sikri, 2019). Many orifices, isthmuses and cracks are finer than the eye can separate.
 - The field is deep, dark and wet, and is often seen indirectly.
 - Much of the root canal system lies outside the visible field.
 - Missed anatomy leaves infected tissue behind, and searching blindly removes sound dentine.
@@ -33,6 +33,8 @@ Visual enhancement therefore has two aims: to find what would be missed, and to 
 ### 1. Magnification and coaxial light
 
 Loupes are practical up to about ×3.5 to ×4.5, whereas a microscope offers a range of powers with light along the line of sight, so the field is free of shadow (Rubinstein, 2017; Sikri, 2019). It also allows an upright, neutral posture.
+
+**Adoption.** Microscope training became compulsory in American postgraduate endodontic programmes in 1997. Average use among endodontists rose from 52% in a 1999 report to 90% in 2008 (Rubinstein, 2017). Visual enhancement has therefore already become part of the specialty.
 
 **Clinical effects**
 
@@ -70,13 +72,13 @@ Here the plan is projected over the operator's view, so the eyes need not leave 
 
 ### 3. Three-dimensional screen-based viewing
 
-Stereoscopic cameras send the image to a monitor and the operator works with the head up. Posture, teaching and teamwork may improve, because everyone sees the same field. Whether this will replace the microscope is not known.
+Two cameras send a stereoscopic image to a monitor and the operator works with the head up. The assistant can watch the same field on a second screen, which may help posture, teaching and teamwork. Whether this will replace the microscope is not known (Rubinstein, 2017).
 
 ### 4. Artificial intelligence
 
 Software can mark periapical radiolucencies and outline canals.
 
-- On periapical and panoramic images, pooled sensitivity was 0.94 and specificity 0.96, from only four studies with unclear to high risk of bias (Pul and Schwendicke, 2024).
+- On radiographs, pooled sensitivity was 0.94 and specificity 0.96, from only four studies with unclear to high risk of bias (Pul and Schwendicke, 2024).
 - On CBCT, pooled sensitivity was 88.2% and specificity 85.1%, with very low certainty of evidence (Howait and Al-Habib, 2026).
 
 Its probable role is as a second reader that reduces oversight and saves time. It cannot examine the patient or accept responsibility.

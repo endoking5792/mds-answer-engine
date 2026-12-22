@@ -46,7 +46,7 @@ The image is sharp, cheap, quick and low in dose. It is also a two-dimensional s
 
 Two groups of receptor are used (Lam, 2012a):
 
-- **Solid-state sensors (CCD and CMOS):** give an immediate image and resolve about 11 line pairs/mm. They are rigid, 4-7 mm thick and costly.
+- **Solid-state sensors (CCD and CMOS):** give an immediate image and resolve about 11 line pairs/mm, with over 20 for the newest CCD sensors. They are rigid, 4-7 mm thick and costly.
 - **Photostimulable phosphor plates:** are thin and flexible, and resolve about 8 line pairs/mm. They must be scanned and are easily scratched.
 
 **Benefits in endodontics**
@@ -63,7 +63,7 @@ Enhancement does not add information that was not recorded, so the original imag
 
 ## 3. Computed tomography
 
-Early work with medical CT showed teeth in three dimensions, but a resolution of 0.6 mm was too coarse for canal detail. It was helpful for showing the mandibular canal before surgery (Mirfendereski and Peters, 2012). High dose, cost and limited access have restricted its use, and CBCT has replaced it for most dental purposes.
+A fan-shaped beam records successive slices. Early work with medical CT showed teeth in three dimensions, but a resolution of 0.6 mm was too coarse for canal detail. It was helpful for showing the mandibular canal before surgery (Mirfendereski and Peters, 2012). High dose, about 2100 µSv for a head examination against 20-500 µSv for a typical CBCT (Nair, Levin and Nair, 2021), cost and limited access have restricted its use, and CBCT has replaced it for most dental purposes.
 
 **Micro-CT** resolves detail to within a few microns. It is non-destructive, so the same extracted tooth can be scanned before and after shaping or filling. It is a laboratory method and cannot be used in patients.
 
@@ -123,7 +123,7 @@ Doppler can also follow healing through the change in blood flow. In a systemati
 
 ### Limits
 
-Sound does not pass well through thick cortical bone, so the method suits lesions with thin or perforated bone. It depends on the operator and does not show canal detail.
+Sound is totally reflected at the surface of intact bone (Cotti and Campisi, 2012), so the method suits lesions with thin or perforated bone. It depends on the operator and does not show canal detail.
 
 ## 6. Magnetic resonance imaging
 
@@ -148,7 +148,7 @@ Scanning is slow and expensive, and conventional pacemakers and nearby metal are
 
 - **Operating microscope and endoscope:** show surface detail such as orifices, cracks and resected root ends. They complement radiographs, which show depth.
 - **Photographs:** record discolouration, swelling, cracks and surgical findings.
-- **Surface scan with CBCT:** the two data sets are merged to print an access guide or to steer a bur by dynamic navigation.
+- **Surface scan with CBCT:** the two data sets are merged to print an access guide or to steer a bur by dynamic navigation. Both are more accurate than freehand work (Nair, Levin and Nair, 2021).
 - **Artificial intelligence:** pooled sensitivity of 0.94 and specificity of 0.96 are reported for periapical radiolucencies, but from only four studies with unclear to high risk of bias (Pul and Schwendicke, 2024). The clinician remains responsible for the diagnosis.
 
 ## Comparison of the main methods

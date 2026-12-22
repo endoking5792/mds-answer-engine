@@ -26,9 +26,11 @@ CBCT is an extraoral digital method in which a cone-shaped X-ray beam and a flat
 | Beam | Fan-shaped | Cone-shaped |
 | Acquisition | Successive slices | Whole volume in one rotation |
 | Voxel | Often longer in one direction | Isotropic |
-| Dose | High | Lower, especially with a small field |
+| Dose | About 2100 µSv for a head examination | About 20-500 µSv for a typical study |
 | Soft tissue contrast | Good | Poor |
 | Use in endodontics | Rare | Selected cases |
+
+(Nair, Levin and Nair, 2021)
 
 ## Technical choices that matter
 
@@ -137,7 +139,7 @@ This knowledge allows a smaller and better-placed access cavity (Bóveda, 2012).
 
 ### 3. Calcified canals and guided access
 
-The scan shows the depth at which a calcified canal becomes visible and its position in the root. In **static guided endodontics**, the CBCT is merged with an intraoral surface scan and a printed template directs the bur. In **dynamic navigation**, cameras track the handpiece against the scan in real time.
+The scan shows the depth at which a calcified canal becomes visible and its position in the root. In **static guided endodontics**, the CBCT is merged with an intraoral surface scan and a printed template directs the bur. In **dynamic navigation**, cameras track the handpiece against the scan in real time. Both are more accurate than freehand work (Nair, Levin and Nair, 2021).
 
 In a comparison on calcified teeth, canals were found in 91.7% with guidance and 41.7% without, with less loss of tooth structure (Nair, Levin and Nair, 2021). A later review of 56 studies agreed that guidance generally improves canal location, but it did not find guidance always superior to conventional access by an expert (Alvear Terranova et al, 2026).
 
@@ -238,7 +240,8 @@ The fair conclusion is that CBCT answers more questions, but more information is
 
 - **Artificial intelligence** can mark periapical lesions on scans. In a pooled analysis of seven studies sensitivity was 88.2% and specificity 85.1%, but the certainty of evidence was very low (Howait and Al-Habib, 2026). It remains an aid to the clinician.
 - **Guided access and navigation** have moved the scan from diagnosis into treatment.
-- **Artefact reduction software, low-dose protocols and finer voxels** aim to improve root-filled teeth and lower exposure, but image quality for the specific task still has to be checked.
+- **Metal artefact reduction software** removes part of the streaking, but diagnostic detail may be lost as well, which matters most when a vertical root fracture is sought (Nair, Levin and Nair, 2021).
+- **Low-dose protocols** suit tasks that need less resolution.
 
 ## Clinical examples of sensible use
 
@@ -258,12 +261,12 @@ CBCT is the most important addition to endodontic imaging since digital radiogra
 
 1. Lam EWN. Introduction to cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.20.
 2. Nair MK, Levin MD, Nair UP. Radiographic interpretation. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.2.
-3. American Association of Endodontists; American Academy of Oral and Maxillofacial Radiology. AAE and AAOMR joint position statement: use of cone beam computed tomography in endodontics 2015 update. J Endod. 2015;41(9):1393-1396. PMID 26320105.
-4. Sousa Melo SL, Fayad MI, Gohel A, Johnson BR, Kalathingal S, Mahdian M, et al. AAE and AAOMR joint position statement: use of cone-beam computed tomography in endodontics 2025 update. J Endod. 2026;52(1):4-13. https://doi.org/10.1016/j.joen.2025.09.008. PMID 41412684.
-5. Patel S, Brown J, Semper M, Abella F, Mannocci F. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. Int Endod J. 2019;52(12):1675-1678. https://doi.org/10.1111/iej.13187. PMID 31301231.
-6. Leonardi Dutra K, Haas L, Porporatti AL, Flores-Mir C, Nascimento Santos J, Mezzomo LA, et al. Diagnostic accuracy of cone-beam computed tomography and conventional radiography on apical periodontitis: a systematic review and meta-analysis. J Endod. 2016;42(3):356-364. https://doi.org/10.1016/j.joen.2015.12.015. PMID 26902914.
-7. Estrela C, Bueno MR, Alencar AHG. Interpretation of periapical lesions using cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.21.
-8. Bóveda ZC. Clinical impact of cone beam computed tomography in root canal treatment. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.23.
+3. Bóveda ZC. Clinical impact of cone beam computed tomography in root canal treatment. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.23.
+4. American Association of Endodontists; American Academy of Oral and Maxillofacial Radiology. AAE and AAOMR joint position statement: use of cone beam computed tomography in endodontics 2015 update. J Endod. 2015;41(9):1393-1396. PMID 26320105.
+5. Sousa Melo SL, Fayad MI, Gohel A, Johnson BR, Kalathingal S, Mahdian M, et al. AAE and AAOMR joint position statement: use of cone-beam computed tomography in endodontics 2025 update. J Endod. 2026;52(1):4-13. https://doi.org/10.1016/j.joen.2025.09.008. PMID 41412684.
+6. Patel S, Brown J, Semper M, Abella F, Mannocci F. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. Int Endod J. 2019;52(12):1675-1678. https://doi.org/10.1111/iej.13187. PMID 31301231.
+7. Leonardi Dutra K, Haas L, Porporatti AL, Flores-Mir C, Nascimento Santos J, Mezzomo LA, et al. Diagnostic accuracy of cone-beam computed tomography and conventional radiography on apical periodontitis: a systematic review and meta-analysis. J Endod. 2016;42(3):356-364. https://doi.org/10.1016/j.joen.2015.12.015. PMID 26902914.
+8. Estrela C, Bueno MR, Alencar AHG. Interpretation of periapical lesions using cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.21.
 9. Alvear Terranova A, Ordóñez Balladares M, Bermudez Velásquez A, Guerrero Ferreccio J, Verdy León M, Pacheco Tovar K, et al. Accuracy and tooth structure preservation of static and dynamic guided endodontics in teeth with pulp canal obliteration: a systematic review. Dent J (Basel). 2026;14(11):740. https://doi.org/10.3390/dj14110740. PMID 43082385.
 10. PradeepKumar AR, Shemesh H, Nivedhitha MS, Hashir MMJ, Arockiam S, Uma Maheswari TN, et al. Diagnosis of vertical root fractures by cone-beam computed tomography in root-filled teeth with confirmation by direct visualization: a systematic review and meta-analysis. J Endod. 2021;47(8):1198-1214. https://doi.org/10.1016/j.joen.2021.04.022. PMID 33984375.
 11. Kfir A, Basrani B. General principles of radiology in endodontics. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.1.

@@ -1,0 +1,75 @@
+# Locators added in the second-reader check (2026-12-23). Keys start with w2_.
+import os, glob
+_T = os.environ.get('MDS_TEXTBOOKS', os.path.expanduser('~/mds-textbooks/'))
+F_EXTRA = {
+ 'c1': (glob.glob(_T + '/Cohen*/01_1_*.md')[0], None, 'Berman and Rotstein, 2021'),
+ 'c26': (glob.glob(_T + '/Cohen*/26_*.md')[0], None, 'Setzer, 2021'),
+ 'r14': (glob.glob(_T + '/Endodontic_Radiology*/14_*.md')[0], 20, 'Malkhassian, Plazas and Nahmias, 2012'),
+}
+L = {
+ # Q01
+ 'w2_kells99': ('ing', 'Kells was using the X-ray to determine tooth length'),
+ 'w2_kellspar': ('r1', 'originally introduced in 1896 by C.E. Kells'),
+ 'w2_new20': ('r4', 'greater than 20 lp/mm and 13 lp/mm'),
+ 'w2_coheq': ('coh', 'equally good or better than that of conventional intraoral radiographic film'),
+ 'w2_apron': ('coh', 'use of leaded aprons on patients shall not be required if all other'),
+ 'w2_blur': ('r1', 'It may be caused by movement of the patient, film, or tube during exposure'),
+ 'w2_cone': ('r2', 'This positioning error is termed “a cone-cut”'),
+ 'w2_horiz': ('r2', 'X-ray beam is directed through the interproximal contacts'),
+ 'w2_barrier': ('r1', 'operator shall stand outside the path'),
+ 'w2_scratch': ('r4', 'damaged by scratches or abrasions'),
+ 'w2_implantdev': ('ing', 'Patients with biomedical devices such as pacemakers'),
+ 'w2_ususe': ('ing', 'US examination exhibits a high sensitivity (0.95)'),
+ # Q02, Q03, Q10
+ 'w2_fan': ('coh', 'uses a cone beam instead of a fan-shaped beam'),
+ 'w2_slices': ('coh', 'images are acquired multiple slices at a time'),
+ 'w2_500': ('coh', 'only about 20 to 500'),
+ 'w2_2100': ('coh', 'would approach 2100'),
+ 'w2_soft': ('coh', 'soft-tissue imaging is better with MDCT'),
+ 'w2_mar': ('coh', 'potential for loss of diagnostic information as well'),
+ 'w2_rec8': ('coh', 'nonsurgical re-treatment to assess endodontic treatment complications'),
+ 'w2_rec10': ('coh', 'imaging modality of choice for surgical placement of implants'),
+ 'w2_rec11': ('coh', 'diagnosis and management of limited dento-alveolar trauma'),
+ 'w2_dyn': ('coh', 'dynamic navigation systems provide improved accuracy when compared with freehand'),
+ 'w2_ingsoft': ('ing', 'contrast between soft tissues is generally poor'),
+ # Q03, Q04
+ 'w2_usbone': ('r19', 'Total reflection also occurs at the surface of bone'),
+ 'w2_micro10': ('sik', 'Microscope (high) 20X 0.01 10'),
+ 'w2_headsup': ('rub', 'allows the operator to work in a heads-up position'),
+ 'w2_3dunk': ('rub', 'could replace the SOM in apical surgery is unknown'),
+ # Q05
+ 'w2_ldf': ('c1', 'method used to assess blood flow in microvascular systems'),
+ 'w2_ldfr': ('c1', 'this technology is not being used routinely in the dental practice'),
+ 'w2_ox': ('c1', 'designed to measure the oxygen concentration in the blood and the pulse rate'),
+ 'w2_oxr': ('c1', 'no obstruction from restorations, which can sometimes limit the usefulness'),
+ 'w2_eal': ('r14', 'calculates the difference between two electrical impedances in the canal'),
+ 'w2_ealm': ('r14', 'do not work properly in the presence of metallic restorations'),
+ # Q06
+ 'w2_cavct': ('dac', 'cavitated lesions can be detected more accurately compared with standard methods'),
+ 'w2_metal': ('dac', 'if metallic restorations are present and it provides a high radiation dose'),
+ 'w2_foti': ('dac', 'Lesion appears dark on light background'),
+ 'w2_qlfd': ('dac', 'appears darker than sound enamel tissue due to light scattering'),
+ # Q09
+ 'w2_scan': ('ing', 'digitize the image by secondary capture'),
+ 'w2_comp': ('r1', 'Digital images have been shown to perform comparably with conventional intraoral film'),
+ # Q13 to Q18
+ 'w2_reinf': ('bab', 'fails to increase the fracture resistance of endodontically treated'),
+ 'w2_hunter': ('bab', 'then a post may potentially strengthen the tooth'),
+ 'w2_ss110': ('die', 'flexural modulus approximates 110 GPa'),
+ 'w2_ti66': ('die', 'titanium posts are less rigid (66 GPa)'),
+ 'w2_otto': ('lep', '95% for full crowns and 90.5% for endocrowns'),
+ 'w2_short': ('die', 'Favorable option for short clinical crowns'),
+ 'w2_supra': ('die', 'sufficient tissue to provide supragingival restoration margins'),
+ 'w2_carbon': ('die', 'The original fiber posts consisted of carbon fibers'),
+ 'w2_light': ('lep', 'despite having a chemical initiation component, sufficient light curing should still be perform'),
+ 'w2_thin': ('die', 'fiber posts are generally contraindicated'),
+ 'w2_bond': ('c26', 'wait for 2 to 3 weeks prior to placing a definitive adhesive restoration'),
+ 'w2_bondo': ('c26', 'temporarily compromised by the oxygen released during a bleaching process'),
+ 'w2_bar': ('c26', 'will furthermore reduce the risk of cervical root resorption'),
+ 'w2_selfret': ('stu', 'self-threading pins are the most retentive of the three types'),
+ 'w2_elec': ('aod', 'considered for elective root canal treatment prior to provision of an indirect restoration'),
+ 'w2_pindec': ('aod', 'use of dentine pins has decreased as the use of amalgam has declined'),
+ 'w2_par': ('die', 'Indirect post and core fabrication helps to achieve proper parallelism'),
+ 'w2_core2': ('die', 'more than 2 mm of sound tooth structure should remain at the margin'),
+ 'w2_spher': ('aod', 'can be prepared 10–15 minutes following placement'),
+}
