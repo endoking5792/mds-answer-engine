@@ -1,0 +1,8 @@
+# HANDOFF: esthetics_smile_design
+
+## Progress
+- [x] _QUESTIONS.md (19 answers planned)
+- [x] Q01 100m
+- [ ] Q02 75m (next)
+
+Same file layout and commands as cons_caries_remineralization. Shared book locators are in `locators_core.py`, journal notes in `audit/_lit_notes.md`; `locators_Qnn.py` exists only where an answer needs its own source.
