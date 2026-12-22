@@ -1,0 +1,11 @@
+# Notes from abstracts opened on 2026-12-22/23 through a web retrieval tool. The tool returned citation details and a summary, not the raw abstract, so figures need one check against the abstract before publication. "PDF page" numbers here are just entry numbers.
+<!-- PDF page 1 -->
+Antonelli R, Massei V, Ferrari E, Gallo M, Pertinhez TA, Vescovi P, Pizzi S, Meleti M. Curr Issues Mol Biol 2024;46(5):4234-4250. doi 10.3390/cimb46050258. PMID 38785526. 16 studies: 15 case-control and 1 cross-sectional. All reported significant differences in salivary molecules between subjects with and without caries. Limitation: included studies employ different DMFT values to establish a high risk of caries. Candidate molecules should be the target of clinical research to validate or exclude their relevance as biomarkers.
+<!-- PDF page 2 -->
+dos Santos Letieri A et al. Arch Oral Biol 2022;144:105545. doi 10.1016/j.archoralbio.2022.105545. 14 observational studies, 3,644 participants aged 3-17. Association with caries found in some studies and not in others. There is no consistent definition of hyposalivation for this age group. (The per-study counts returned by the tool did not add up to 14, so they are not used.)
+<!-- PDF page 3 -->
+Ammar N, Kühnisch J. Jpn Dent Sci Rev 2024;60:128-136. doi 10.1016/j.jdsr.2024.02.001. PMID 38450159. 14 articles; five pooled: pooled sensitivity 0.87 and specificity 0.89; sensitivity 0.84 for dentine caries and 0.71 for enamel caries. Most studies had unclear or high risk of bias; high-quality, externally validated studies lacking.
+<!-- PDF page 4 -->
+Slayton RL et al. J Am Dent Assoc 2018;149(10):837-849.e19. doi 10.1016/j.adaj.2018.07.002. PMID 30261951. 11 recommendations. Most effective interventions include 38% silver diamine fluoride, sealants, 5% sodium fluoride varnish, 1.23% acidulated phosphate fluoride gel, and 5,000 ppm fluoride toothpaste or gel (1.1% NaF). The panel recommends against 10% casein phosphopeptide-amorphous calcium phosphate.
+<!-- PDF page 5 -->
+Dhar V et al. J Am Dent Assoc 2023;154(7):551-566.e51. doi 10.1016/j.adaj.2023.04.011. PMID 37380250. 16 recommendations and good practice statements, 4 on carious tissue removal. The panel conditionally recommended for the use of conservative CTR approaches, especially for advanced lesions.
