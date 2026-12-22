@@ -23,15 +23,15 @@
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
 |---|---|---|---|---|---|
-| 1 | Torabinejad et al., 2019 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "undesired proliferation" | Verified |
-| 2 | Torabinejad et al., 2019 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "maintain space" | Verified |
+| 1 | Torabinejad et al., 2017 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "undesired proliferation" | Verified |
+| 2 | Torabinejad et al., 2017 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "maintain space" | Verified |
 | 3 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1495 | "different types of cells repopulate a wound at different rates during healing" | Verified |
 | 4 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1495 | "more motile than the hard-tissue cells" | Verified |
 | 5 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1495 | "Successful treatment may depend more on controlling epithelial proliferation than root-end management" | Verified |
 | 6 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1495 | "minimized the formation of junctional epithelium" | Verified |
-| 7 | Torabinejad et al., 2019 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "through-and-through and large lesions was recommended" | Verified |
-| 8 | Torabinejad et al., 2019 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "Class A (no lesion), class B (small periapical lesion), and class C" | Verified |
-| 9 | Torabinejad et al., 2019 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "usually require concurrent use of bone grafting and barrier techniques" | Verified |
+| 7 | Torabinejad et al., 2017 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "through-and-through and large lesions was recommended" | Verified |
+| 8 | Torabinejad et al., 2017 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "Class A (no lesion), class B (small periapical lesion), and class C" | Verified |
+| 9 | Torabinejad et al., 2017 | 15_Chapter_15_Adjunctive_Procedures.md | PDF p.288 (printed p.275) | "usually require concurrent use of bone grafting and barrier techniques" | Verified |
 | 10 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1494 | "reducing the rate of complete healing by approximately 20% or more" | Verified |
 | 11 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1494 | "15 mm or greater in diameter" | Verified |
 | 12 | Sikri, 2019 | 32_32_Surgical_Endodontics.md | PDF p.598 (printed p.577) | "VonArx and Cochran2001" | Verified |

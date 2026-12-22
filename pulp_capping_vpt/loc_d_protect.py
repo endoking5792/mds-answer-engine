@@ -53,4 +53,7 @@ L = {
  'p_sikfac': ('sik', 'Restorative materials with good thermal conductivity'),
  'p_sikgalv': ('sik', 'Galvanic currents'),
  'p_eug': ('stu', 'eugenol has the potential to inhibit polymerization'),
+ 'p_pccbond': ('phi', 'Zinc polycarboxylate cement was the first dental cement to exhibit chemical bonding to teeth'),
+ 'p_pcc55': ('phi', 'is approximately 55 MPa, which is lower than that of zinc phosphate cement'),
+ 'p_zoeweak': ('phi', 'which makes the ZOE formulations best suited for provisional applications'),
 }

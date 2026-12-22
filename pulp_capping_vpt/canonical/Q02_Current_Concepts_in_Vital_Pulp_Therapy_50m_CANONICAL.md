@@ -53,11 +53,13 @@ Age is a minor factor, and the size of the exposure does not affect direct cappi
 
 (Fransson and Bjørndal, 2024; Bogen, Dammaschke and Chandler, 2021)
 
+The advised re-entry interval also varies, from 3–8 weeks (Gopikrishna, 2021) to 3–6 months (Sikri, 2019) and 6–12 months (Fransson and Bjørndal, 2024).
+
 Definitions of indirect capping differ. The American paediatric definition leaves some carious dentine in place, whereas the German literature refers to caries-free dentine (Bogen, Dammaschke and Chandler, 2021). Results of studies must be compared with this in mind.
 
 ## Concept 1: Avoid exposure in deep caries
 
-Selective removal means hard, clean dentine at the periphery for a good seal, with softer dentine retained over the pulp. Once sealed from its nutrient supply, the lesion arrests and becomes darker, harder and drier (Bjørndal, 2025).
+Selective removal means hard, clean dentine at the periphery for a good seal, with softer dentine retained over the pulp. Sealing changes the environment of the lesion, which may arrest and become darker, harder and drier (Bjørndal, 2025).
 
 | Lesion depth on radiograph | Suggested approach |
 |---|---|
@@ -139,5 +141,7 @@ Current VPT is biologically guided and minimally invasive. Exposure is avoided w
 3. Dammaschke T. Vital pulp treatment modalities: direct pulp capping. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.5.
 4. Bjørndal L. Vital pulp therapy for permanent molars. In: Peters OA, editor. The Guidebook to Molar Endodontics. Springer Nature Switzerland; 2025. Ch.5.
 5. Fransson H, Bjørndal L. Vital pulp treatment modalities: the management of deep caries using selective and non-selective removal of carious tissue, stepwise excavation and indirect pulp capping. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.4.
-6. Dal-Fabbro R, de Souza Araújo IJ, Bottino MC. Vital pulp treatment – material selection. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.7.
-7. Cushley S, Shimizu E, Kobayashi Y, Nagendrababu V. Outcome of vital pulp treatment and regenerative endodontics. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.10.
+6. Gopikrishna V. Vital pulp therapy and apexification. In: Grossman's Endodontic Practice. 14th ed. Wolters Kluwer; 2021. Ch.11.
+7. Sikri VK. Vital pulp therapy. In: Essentials of Endodontics. 2nd ed. CBS Publishers & Distributors; 2019. Ch.25.
+8. Dal-Fabbro R, de Souza Araújo IJ, Bottino MC. Vital pulp treatment – material selection. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.7.
+9. Cushley S, Shimizu E, Kobayashi Y, Nagendrababu V. Outcome of vital pulp treatment and regenerative endodontics. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.10.

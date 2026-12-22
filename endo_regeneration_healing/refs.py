@@ -6,7 +6,7 @@ R={
 'sik':"Sikri VK. Regenerative endodontics. In: Essentials of endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.38.",
 'gro':"Gopikrishna V, editor. Grossman's endodontic practice. 14th ed. Wolters Kluwer; 2021. Ch.12, Regenerative endodontics.",
 'gro3':"Gopikrishna V, editor. Grossman's endodontic practice. 14th ed. Wolters Kluwer; 2021. Ch.3, Rationale of endodontic treatment.",
-'sel':"Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.",
+'sel':"Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.",
 'prog':"Kang MK, Bogen G. Regenerative approaches in endodontic therapies of immature teeth. In: Chugal N, Lin LM, editors. Endodontic prognosis: clinical guide for optimal treatment outcome. Cham: Springer; 2017. Ch.5.",
 'tor':"Diogenes A, Botero T, Kang M. Management of the vital pulp and of immature teeth. In: Torabinejad M, Fouad AF, Shabahang S, editors. Endodontics: principles and practice. 6th ed. St Louis: Elsevier; 2021. Ch.10.",
 'vpt':"Widbiller M, Galler KM. Regenerative endodontics. In: Duncan HF, El-Karim IA, editors. Vital pulp treatment. Hoboken (NJ): Wiley Blackwell; 2024. Ch.9.",

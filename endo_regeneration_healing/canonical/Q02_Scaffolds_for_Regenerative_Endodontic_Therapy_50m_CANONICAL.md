@@ -186,6 +186,6 @@ The scaffold gives position, surface and signals to the cells that rebuild tissu
 1. Sikri VK. Regenerative endodontics. In: Essentials of endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.38.
 2. Diogenes A, Simon S, Law AS. Regenerative endodontics. In: Berman LH, Hargreaves KM, editors. Cohen's pathways of the pulp. 12th ed. St Louis: Elsevier; 2021. Ch.12.
 3. Gopikrishna V, editor. Grossman's endodontic practice. 14th ed. Wolters Kluwer; 2021. Ch.12, Regenerative endodontics.
-4. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
+4. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
 5. Widbiller M, Galler KM. Regenerative endodontics. In: Duncan HF, El-Karim IA, editors. Vital pulp treatment. Hoboken (NJ): Wiley Blackwell; 2024. Ch.9.
 6. Kim SG. Dental pulp regeneration. In: Jain P, editor. Current therapy in endodontics. Ames (IA): Wiley Blackwell; 2016. Ch.11.

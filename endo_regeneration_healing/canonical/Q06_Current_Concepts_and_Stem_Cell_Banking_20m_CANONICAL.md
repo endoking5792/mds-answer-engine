@@ -96,6 +96,6 @@ Regenerative endodontics aims to replace lost pulp and dentin with living tissue
 5. Xuan K, Li B, Guo H, Sun W, Kou X, He X, et al. Deciduous autologous tooth stem cells regenerate dental pulp after implantation into injured teeth. Sci Transl Med. 2018;10(455):eaaf3227. doi:10.1126/scitranslmed.aaf3227
 6. Hilkens P, Driesen RB, Wolfs E, Gervois P, Vangansewinkel T, Ratajczak J, et al. Cryopreservation and banking of dental stem cells. Adv Exp Med Biol. 2016;951:199-235. doi:10.1007/978-3-319-45457-3_17
 7. Duncan HF, Smith AJ, Cooper PR. Maintaining dental pulp vitality. In: Chong BS, editor. Harty's endodontics in clinical practice. 7th ed. Elsevier; 2017. Ch.5.
-8. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
+8. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
 9. Sikri VK. Regenerative endodontics. In: Essentials of endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.38.
 10. Thirumala S, Goebel WS, Woods EJ. Clinical grade adult stem cell banking. Organogenesis. 2009;5(3):143-54. doi:10.4161/org.5.3.9811

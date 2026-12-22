@@ -29,6 +29,6 @@
 
 ## References
 
-1. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
+1. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
 2. Xuan K, Li B, Guo H, Sun W, Kou X, He X, et al. Deciduous autologous tooth stem cells regenerate dental pulp after implantation into injured teeth. Sci Transl Med. 2018;10(455):eaaf3227. doi:10.1126/scitranslmed.aaf3227
 3. Widbiller M, Galler KM. Regenerative endodontics. In: Duncan HF, El-Karim IA, editors. Vital pulp treatment. Hoboken (NJ): Wiley Blackwell; 2024. Ch.9.

@@ -310,7 +310,7 @@ Regenerative endodontics applies tissue engineering to the root canal. Revascula
 4. Diogenes A, Botero T, Kang M. Management of the vital pulp and of immature teeth. In: Torabinejad M, Fouad AF, Shabahang S, editors. Endodontics: principles and practice. 6th ed. St Louis: Elsevier; 2021. Ch.10.
 5. Sikri VK. Regenerative endodontics. In: Essentials of endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.38.
 6. Kang MK, Bogen G. Regenerative approaches in endodontic therapies of immature teeth. In: Chugal N, Lin LM, editors. Endodontic prognosis: clinical guide for optimal treatment outcome. Cham: Springer; 2017. Ch.5.
-7. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
+7. Murray PE, García-Godoy F. Stem cells and regeneration of the pulpodentin complex. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's dental pulp. 2nd ed. Chicago: Quintessence; 2012. Ch.5.
 8. Diogenes AR, Smith AJ. Regenerative endodontics. In: Rotstein I, Ingle JI, editors. Ingle's endodontics. 7th ed. Raleigh (NC): PMPH USA; 2019. Ch.29.
 9. Nakashima M, Iohara K, Murakami M, Nakamura H, Sato Y, Ariji Y, et al. Pulp regeneration by transplantation of dental pulp stem cells in pulpitis: a pilot clinical study. Stem Cell Res Ther. 2017;8(1):61. doi:10.1186/s13287-017-0506-5
 10. Xuan K, Li B, Guo H, Sun W, Kou X, He X, et al. Deciduous autologous tooth stem cells regenerate dental pulp after implantation into injured teeth. Sci Transl Med. 2018;10(455):eaaf3227. doi:10.1126/scitranslmed.aaf3227

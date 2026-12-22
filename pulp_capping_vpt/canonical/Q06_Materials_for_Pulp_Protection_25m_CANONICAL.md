@@ -31,7 +31,7 @@ A natural gum or synthetic resin dissolved in an organic solvent, which evaporat
 
 - **Indications:** under amalgam and before cementation with zinc phosphate.
 - **Advantages:** simple and inexpensive. It reduces dentine permeability by 69% and leakage for 4–6 months (Hilton and Summitt, 2013).
-- **Limitations:** no thermal insulation; two coats are needed. It is not indicated under glass ionomer or bonded composite (Primus and Shen), because it prevents adhesion. It has largely been replaced by dentine sealers (Ritter et al, 2019).
+- **Limitations:** no thermal insulation; two coats are needed. It is not indicated under glass ionomer or bonded composite (Primus and Shen, 2013), because it prevents adhesion. It has largely been replaced by dentine sealers (Ritter et al, 2019).
 
 ### Resin sealers and bonding agents
 
@@ -45,7 +45,7 @@ A natural gum or synthetic resin dissolved in an organic solvent, which evaporat
 
 - **Indications:** deepest part of a cavity near the pulp; historically, pulp capping.
 - **Advantages:** high pH of 9–14, antibacterial action and promotion of sclerosis (Ritter et al, 2019). It neutralises acids moving towards the pulp.
-- **Limitations:** poor strength and insulation, solubility, and no adhesion. It must be kept off the margins (Primus and Shen), limited to the smallest area and covered with RMGI. Light-activated products are stronger and less soluble (Hilton and Summitt, 2013).
+- **Limitations:** poor strength and insulation, solubility, and no adhesion. It must be kept off the margins (Primus and Shen, 2013), limited to the smallest area and covered with RMGI. Light-activated products are stronger and less soluble (Hilton and Summitt, 2013).
 
 ### Glass ionomer and RMGI liners
 
@@ -60,11 +60,11 @@ A natural gum or synthetic resin dissolved in an organic solvent, which evaporat
 | **Zinc phosphate** | Under metallic restorations needing firm support | Strong; good insulator | Acidic; needs a sealer or liner beneath; no adhesion |
 | **Zinc oxide–eugenol** | Sedative base, temporary restoration | Bland, sedative, insulating | Weak; eugenol can inhibit resin polymerisation |
 | **Polycarboxylate** | Under metallic restorations | Low irritation; bonds to tooth | Lower strength; little dentine stimulation |
-| **Glass ionomer or RMGI** | Block-out, dentine replacement, sandwich technique | Adhesion, fluoride, support | Moisture-sensitive (conventional); toxic on exposed pulp |
+| **Glass ionomer or RMGI** | Block-out, dentine replacement, sandwich technique | Adhesion, fluoride, support | Conventional form damaged by acid etching; toxic on exposed pulp |
 
-(Hilton and Summitt, 2013; Ritter et al, 2019; Sikri, 2020; Primus and Shen)
+(Hilton and Summitt, 2013; Ritter et al, 2019; Sikri, 2020; Primus and Shen, 2013)
 
-A putty-like mix of zinc phosphate contains less free acid and is safer. Stronger bases such as zinc phosphate, polycarboxylate or glass ionomer are advised under direct gold (Primus and Shen).
+A putty-like mix of zinc phosphate contains less free acid and is safer. Stronger bases such as zinc phosphate, polycarboxylate or glass ionomer are advised under direct gold (Primus and Shen, 2013).
 
 ## 4. Pulp capping agents
 
@@ -102,6 +102,6 @@ Sealers block tubules, liners treat and seal, bases replace dentine, and capping
 1. Hilton TJ, Summitt JB. Pulpal considerations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Quintessence; 2013. Ch.6.
 2. Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. RELX India (Elsevier); 2019. Ch.6 Dental biomaterials.
 3. Sikri VK. Textbook of Conservative and Restorative Dentistry. CBS Publishers & Distributors; 2020. Ch.12 and Ch.31.
-4. Primus C, Shen C. Dental cements. In: Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. Elsevier. Ch.14.
+4. Primus C, Shen C. Dental cements. In: Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. Elsevier Saunders; 2013. Ch.14.
 5. Bogen G, Dammaschke T, Chandler N. Vital pulp therapy. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. Elsevier; 2021. Ch.24.
 6. Tay FR, Messer H, Schwartz R. Caries, restorative dentistry, and the pulp. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's Dental Pulp. 2nd ed. Quintessence; 2012. Ch.14.
