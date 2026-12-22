@@ -15,6 +15,7 @@
 - [x] Q11 10m
 - [x] Q12 10m
 - [x] Q13 100m
-- [ ] Q14 Anterior post-endodontic restorations (20m) (next)
+- [x] Q14 20m
+- [ ] Q15 Badly mutilated teeth (20m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
