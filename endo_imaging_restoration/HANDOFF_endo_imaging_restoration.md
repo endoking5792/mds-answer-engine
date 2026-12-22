@@ -20,6 +20,6 @@
 - [x] Q16 7m
 - [x] Q17 5m
 - [x] Q18 5m
-- [ ] topic review (next)
+- [x] topic review (`audit/AUDIT_2026-12-23.md`); Niranjan review next
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.

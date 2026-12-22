@@ -106,11 +106,13 @@ An endocrown is a single bonded restoration that replaces the crown and extends 
 ### Preparation
 
 1. Reduce the occlusal surface by about 2 mm.
-2. Prepare a flat, wide butt margin, in enamel where possible.
+2. Prepare a flat, wide margin above the gingiva, in enamel where possible.
 3. Remove undercuts from the chamber with slightly diverging walls, or fill them with composite.
 4. Seal the canal orifices and keep the chamber floor intact.
 5. Round the internal angles.
 6. Scan or take an impression, then bond under rubber dam.
+
+(Alani and Patel, 2025)
 
 ### Evidence
 
@@ -219,7 +221,7 @@ When a ferrule is essential, it may be gained by:
 - **surgical crown lengthening,** limited by furcations and appearance;
 - **surgical extrusion** in selected single-rooted teeth.
 
-**Deep margin elevation** raises a subgingival proximal margin with bonded composite so that an onlay can be scanned and bonded. It improves access but does not create a ferrule, and it needs perfect isolation and respect for the attachment.
+**Deep margin elevation** raises a subgingival proximal margin with bonded composite so that an onlay can be scanned and bonded (Alani and Patel, 2025). It improves access but does not create a ferrule, and it needs perfect isolation and respect for the attachment.
 
 ## 10. Digital technology
 
@@ -315,14 +317,15 @@ The main advance in restoring endodontically treated teeth is a change of princi
 2. Leprince JG, Hardy CMF, Daher R. Considerations for the restoration of root canal-treated molars. In: Peters OA, editor. The Guidebook to Molar Endodontics. 2nd ed. Cham: Springer Nature Switzerland; 2025. Ch.8.
 3. Fousekis E, Lolis A, Marinakis E, Oikonomou E, Foros P, Koletsi D, et al. Short fiber-reinforced composite resins as post-and-core materials for endodontically treated teeth: a systematic review and meta-analysis of in vitro studies. J Prosthet Dent. 2025;134(1):61-71. https://doi.org/10.1016/j.prosdent.2023.09.026. PMID 37919126.
 4. Sequeira-Byron P, Fedorowicz Z, Carter B, Nasser M, Alrowaili EF. Single crowns versus conventional fillings for the restoration of root-filled teeth. Cochrane Database Syst Rev. 2015;(9):CD009109. https://doi.org/10.1002/14651858.CD009109.pub3. PMID 26403154.
-5. Niakou A, Stratos A, Pissadakis M, Kamalakidis S, Michalakis P, Pissiotis A, et al. Complications and survival rates of endocrowns vs. crowns: a systematic review and meta-analysis. Int J Prosthodont. 2025 Oct 15. Online ahead of print. https://doi.org/10.11607/ijp.9498. PMID 41100150.
-6. Morimoto S, Arakaki Y, Raggio DP, Özcan M. One-piece endodontic crowns in posterior teeth: an overview of systematic reviews. J Prosthet Dent. 2025;134(6):2103-2116. https://doi.org/10.1016/j.prosdent.2024.09.001. PMID 39384464.
-7. European Society of Endodontology, developed by Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. Int Endod J. 2021;54(11):1974-1981. https://doi.org/10.1111/iej.13607. PMID 34378217.
-8. Campos GB, Pellizzer EP, de Carvalho RF, de Lima CO, E Oliveira HFF, de Oliveira Limirio JPJ, et al. Are CAD-CAM milled glass fiber posts better than prefabricated or custom glass fiber posts for endodontically treated teeth? A systematic review with meta-analysis. J Prosthet Dent. 2025;134(5):1542-1554. https://doi.org/10.1016/j.prosdent.2024.03.041. PMID 38724337.
-9. Yuen JJX, Beh YH, Saw ZK, Chua HS. Clinical outcomes of nonmetallic customized post-and-core systems: a systematic review. J Endod. 2026;52(4):525-537. https://doi.org/10.1016/j.joen.2025.11.015. PMID 41276246.
-10. Ferrari M, Vichi A, Fadda GM, Cagidiaco MC, Tay FR, Breschi L, et al. A randomized controlled trial of endodontically treated and restored premolars. J Dent Res. 2012;91(7 Suppl):72S-78S. https://doi.org/10.1177/0022034512447949. PMID 22699672.
-11. Jardim JS, Ferreira VMF, Fernandes E Oliveira HF, Faé DS, Lemos CAA. Is the use of an intraradicular post essential for reducing failures in restoring endodontically treated teeth? A systematic review and meta-analysis. J Dent. 2025;159:105739. https://doi.org/10.1016/j.jdent.2025.105739. PMID 40216072.
-12. Giok KC, Veettil SK, Menon RK. Comparative effectiveness of fiber and metal posts in the restoration of endodontically treated teeth: a systematic review with network meta-analysis. J Prosthet Dent. 2025;134(3):597-615. https://doi.org/10.1016/j.prosdent.2023.08.022. PMID 37827970.
-13. Baba NZ, Goodacre CJ. Contemporary restoration of endodontically treated teeth. In: Ingle's Endodontics. 7th ed. Raleigh: PMPH-USA; 2019. Ch.35.
-14. Hajeer O, Hasan A, Kanout C, Morad ML. Ferrule dimensions and restoration outcomes in endodontically treated teeth: a systematic review and meta-analysis. J Prosthodont. 2026;35(4):450-459. https://doi.org/10.1111/jopr.70099. PMID 41601347.
-15. Gibson T, Alsahafi T, Clark W, Duqum I, Culp L, Sulaiman TA. Fatigue resistance of 3D printed anatomic post-and-core after mastication simulation. J Prosthet Dent. 2023;130(6):858.e1-858.e6. https://doi.org/10.1016/j.prosdent.2023.09.010. PMID 37802733.
+5. Alani A, Patel M. Restoring root-canal-treated teeth. In: Adhesive Techniques in Restorative Dentistry. Cham: Springer; 2025. Ch. 6. (BDJ Clinician's Guides)
+6. Niakou A, Stratos A, Pissadakis M, Kamalakidis S, Michalakis P, Pissiotis A, et al. Complications and survival rates of endocrowns vs. crowns: a systematic review and meta-analysis. Int J Prosthodont. 2025 Oct 15. Online ahead of print. https://doi.org/10.11607/ijp.9498. PMID 41100150.
+7. Morimoto S, Arakaki Y, Raggio DP, Özcan M. One-piece endodontic crowns in posterior teeth: an overview of systematic reviews. J Prosthet Dent. 2025;134(6):2103-2116. https://doi.org/10.1016/j.prosdent.2024.09.001. PMID 39384464.
+8. European Society of Endodontology, developed by Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. Int Endod J. 2021;54(11):1974-1981. https://doi.org/10.1111/iej.13607. PMID 34378217.
+9. Campos GB, Pellizzer EP, de Carvalho RF, de Lima CO, E Oliveira HFF, de Oliveira Limirio JPJ, et al. Are CAD-CAM milled glass fiber posts better than prefabricated or custom glass fiber posts for endodontically treated teeth? A systematic review with meta-analysis. J Prosthet Dent. 2025;134(5):1542-1554. https://doi.org/10.1016/j.prosdent.2024.03.041. PMID 38724337.
+10. Yuen JJX, Beh YH, Saw ZK, Chua HS. Clinical outcomes of nonmetallic customized post-and-core systems: a systematic review. J Endod. 2026;52(4):525-537. https://doi.org/10.1016/j.joen.2025.11.015. PMID 41276246.
+11. Ferrari M, Vichi A, Fadda GM, Cagidiaco MC, Tay FR, Breschi L, et al. A randomized controlled trial of endodontically treated and restored premolars. J Dent Res. 2012;91(7 Suppl):72S-78S. https://doi.org/10.1177/0022034512447949. PMID 22699672.
+12. Jardim JS, Ferreira VMF, Fernandes E Oliveira HF, Faé DS, Lemos CAA. Is the use of an intraradicular post essential for reducing failures in restoring endodontically treated teeth? A systematic review and meta-analysis. J Dent. 2025;159:105739. https://doi.org/10.1016/j.jdent.2025.105739. PMID 40216072.
+13. Giok KC, Veettil SK, Menon RK. Comparative effectiveness of fiber and metal posts in the restoration of endodontically treated teeth: a systematic review with network meta-analysis. J Prosthet Dent. 2025;134(3):597-615. https://doi.org/10.1016/j.prosdent.2023.08.022. PMID 37827970.
+14. Baba NZ, Goodacre CJ. Contemporary restoration of endodontically treated teeth. In: Ingle's Endodontics. 7th ed. Raleigh: PMPH-USA; 2019. Ch.35.
+15. Hajeer O, Hasan A, Kanout C, Morad ML. Ferrule dimensions and restoration outcomes in endodontically treated teeth: a systematic review and meta-analysis. J Prosthodont. 2026;35(4):450-459. https://doi.org/10.1111/jopr.70099. PMID 41601347.
+16. Gibson T, Alsahafi T, Clark W, Duqum I, Culp L, Sulaiman TA. Fatigue resistance of 3D printed anatomic post-and-core after mastication simulation. J Prosthet Dent. 2023;130(6):858.e1-858.e6. https://doi.org/10.1016/j.prosdent.2023.09.010. PMID 37802733.
