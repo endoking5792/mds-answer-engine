@@ -1,10 +1,10 @@
-# Discuss your views on "Root canal sterilization." Enumerate any one of the methods of root canal sterilization.
+# Discuss your views on 'Root canal sterilization.' Enumerate any one of the methods of root canal sterilization.
 
 **Marks:** 10 · Short note
 
 **Answer blueprint:** Meaning of the term → why bacteria matter → can and must the canal be sterilized → present view → one method: chemomechanical preparation with calcium hydroxide → other methods named → conclusion.
 
-**The term.** Sterilization destroys all micro-organisms, including spores. "Root canal sterilization" is an old name for treating a canal until a culture was negative. The correct modern term is **disinfection**.
+**The term.** Sterilization destroys all micro-organisms, including spores. *Root canal sterilization* is an old name for treating a canal until a culture was negative. The correct modern term is **disinfection**.
 
 **Why bacteria matter.** The classic evidence is the study of exposed pulps in germ-free and conventional rats (Kakehashi et al, 1965). In teeth with apical periodontitis, complete healing occurred in 94% when the culture was negative at filling and in 68% when it was positive (Sjögren et al, 1997).
 
@@ -20,7 +20,7 @@
 1. The instruments and materials must be sterile. The canal is disinfected.
 2. Mechanical and chemical cleaning matter more than strong drugs. Formocresol has no place.
 3. Routine culturing is no longer needed (Weine, 2004), but fewer bacteria at filling still means better healing.
-4. Rubber dam and coronal seal are essential.
+4. Rubber dam and coronal seal matter.
 
 **One method: chemomechanical preparation with calcium hydroxide**
 
@@ -28,7 +28,7 @@
 2. Prepare the canal to length.
 3. Irrigate copiously with sodium hypochlorite.
 4. Remove the smear layer with 17% EDTA, then give a final hypochlorite rinse.
-5. Dry, and fill the canal with calcium hydroxide paste to working length.
+5. Dry, and fill with calcium hydroxide to working length.
 6. Seal the access for at least a week.
 7. Remove the paste, irrigate, dry and obturate.
 
