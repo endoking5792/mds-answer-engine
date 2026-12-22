@@ -29,7 +29,7 @@ Resting flow below 0.1 ml/min or stimulated flow below 0.7 ml/min is abnormal (W
 - **Bonding:** salivary contamination can lower the bond strength of some dentine adhesives. A dry field matters more than how it is obtained; several studies found rubber dam and good cotton-roll isolation equal (Summitt, 2013). If contaminated, rinse and reapply the adhesive (Bourgi et al, 2023).
 - **Amalgam:** moisture during placement may cause delayed expansion, corrosion, tarnish and loss of strength (Torres, Patil and Batista, 2020).
 - **Glass ionomer:** protect the fresh surface from early moisture and drying.
-- **Impressions and cementation:** saliva reduces detail and weakens the lute.
+- **Impressions and cementation:** saliva spoils detail in hydrophobic impression materials and degrades luting agents.
 
 **Control:** rubber dam, cotton rolls, saliva ejector, high-volume suction and retraction cord.
 

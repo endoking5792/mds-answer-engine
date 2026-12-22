@@ -12,7 +12,7 @@ Early caries can be repaired, provided it is found before cavitation. Reminerali
 2. **Crystal repair.** Calcium and phosphate from supersaturated saliva deposit on partly dissolved crystals, which act as nuclei. New crystals seldom form within the lesion (Kidd and Fejerskov, 2016).
 3. **Fluoride acts mainly at the surface.** Low, frequent concentrations slow dissolution and favour less soluble fluorapatite.
 4. **Calcium can limit repair**, especially in dry mouth. This is the basis of CPP-ACP, ACP and functionalised β-TCP (Fontana et al, 2016).
-5. **Surface repair is not full repair.** The surface may seal while the body stays porous. Many lesions arrest and leave a scar.
+5. **Surface repair is not full repair.** Diffusion is slow, so the lesion body regains little mineral. Many lesions arrest and leave a scar.
 6. **Biomimetic repair.** Nano-hydroxyapatite acts as a crystal template. Peptide P11-4 forms a scaffold inside the lesion; with varnish it gave more regression than varnish alone at 6 months (Alkilzy et al, 2018).
 7. **Dentine can also remineralise** if about 10% of its mineral remains (Kaidonis et al, 2016). This supports leaving firm dentine under a sealed restoration.
 8. **Control the cause first.** Plaque removal and less frequent sugar are needed for any agent to work.
@@ -26,7 +26,7 @@ A method should detect early lesions, measure them for monitoring and, ideally, 
 | Method | Principle | Value | Limitation |
 |---|---|---|---|
 | **ICDAS** | Visual grading of clean, dry teeth | Finds pre-cavitated stages; no equipment | Needs training |
-| **FOTI / DIFOTI** | Caries scatters light and looks dark; DIFOTI records it by camera | No radiation (Hogan, Pretty and Ellwood, 2019) | Does not measure depth |
+| **FOTI / DIFOTI** | Caries scatters light and looks dark; DIFOTI records it by camera | No radiation (Hogan, Pretty and Ellwood, 2019) | DIFOTI does not show depth |
 | **Near-infrared transillumination** | About 780 nm light | Proximal dentine lesions (Kühnisch, 2019) | Adjunct to radiographs |
 | **Laser fluorescence** (DIAGNOdent) | 655 nm light excites bacterial products | Numerical reading | False positives from debris; does not show activity |
 | **Quantitative light-induced fluorescence** | Demineralised enamel loses fluorescence; bacterial products glow red | Measures change over time (Kim, 2019) | Special equipment |

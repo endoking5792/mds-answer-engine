@@ -65,6 +65,8 @@ Dentine demineralises **before** the enamel cavitates. It is attacked faster tha
 
 (Ferreira Zandoná and Ritter, 2019.) Zones are less distinct in rapid caries.
 
+An older histological scheme names **five zones**, from the pulp outwards: fatty degeneration of Tomes' fibres, sclerosis, decalcification, bacterial invasion and decomposed dentine (Sikri, 2020).
+
 ## Stage 5: Response of the pulp–dentine complex
 
 | Attack | Response |
@@ -93,3 +95,4 @@ Caries begins as an ecological change in plaque and proceeds through subsurface 
 2. Bowen WH, Tenuta LMA, Koo H, Cury JA. Dental caries: etiology and pathogenesis. In: Lamont RJ, Hajishengallis G, Koo H, Jenkinson HF, editors. Oral Microbiology and Immunology. 3rd ed. Washington, DC: ASM Press; 2019. Ch.11.
 3. Kaidonis J, Townsend GC, McIntyre J, Richards LC, Hume WR. The oral environment and the main causes of tooth structure loss. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.1.
 4. Ferreira Zandoná AG, Ritter AV. Dental caries: etiology, clinical characteristics, risk assessment and management. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.2.
+5. Sikri VK. Dental caries. In: Textbook of Conservative and Restorative Dentistry. New Delhi: CBS Publishers & Distributors; 2020.
