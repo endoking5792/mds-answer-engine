@@ -27,3 +27,13 @@ Del Fabbro M, Corbella S, Sequeira-Byron P, et al. Cochrane Database Syst Rev 20
 Alvear Terranova A, Ordonez Balladares M, Bermudez Velasquez A, et al. Dent J (Basel) 2026;14(11):740. doi 10.3390/dj14110740. PMID 43082385. Static guided endodontics and dynamic navigation in pulp canal obliteration, 56 studies: canal localisation and trajectory generally improved; does not establish universal superiority over expert conventional access.
 <!-- PDF page 14 -->
 Wong J, Zhang C, Lee AHC. Diagnostics (Basel) 2025;15(24):3117. doi 10.3390/diagnostics15243117. PMID 41464117. Contemporary review of CBCT benefits and limitations; interpretation by trained individuals.
+<!-- PDF page 15 -->
+Naidu BT, Shetty A, Dsouza TS. BMC Oral Health 2026;26(1):1372. doi 10.1186/s12903-026-08565-3. PMID 42168985. AR guided endodontic microsurgery: three studies met the inclusion criteria (simulation, in vitro, cadaver); better spatial accuracy; one study reported increased residual lesion volume; no clinical validation.
+<!-- PDF page 16 -->
+Rewthamrongsris P, Chokechanachaisakul U, Khurshid Z, Osathanon T. Eur J Dent 2026 Jul 15 (online ahead of print). doi 10.1055/s-0046-1824743. PMID 42457140. 33 studies: 1 nonrandomized clinical trial, 1 case series, and 31 in vitro and cadaver studies; static guidance and dynamic navigation reduced deviation at the bur tip v freehand; AR data insufficient for pooling.
+<!-- PDF page 17 -->
+Del Fabbro M, Taschieri S, Lodi G, Banfi G, Weinstein RL. Cochrane Database Syst Rev 2015;(12):CD005969. doi 10.1002/14651858.CD005969.pub3. PMID 26650099. Magnification devices for endodontic therapy: No trials met the inclusion criteria for this review.
+<!-- PDF page 18 -->
+Setzer FC, Kohli MR, Shah SB, Karabucak B, Kim S. J Endod 2012;38(1):1-10. doi 10.1016/j.joen.2011.09.021. PMID 22152611. Pooled success 88% without and 94% with high magnification; significant for molars, no difference for premolars or anteriors.
+<!-- PDF page 19 -->
+Kapoor A, Alagarsamy R, Lal B, et al. J Endod 2025;51(7):879-889.e2. doi 10.1016/j.joen.2025.04.010. PMID 40287086. Dynamic navigation in patients: Fourteen articles (12 case reports and 2 case series); mean follow-up 9.9 months; high initial investment and steep learning curve.
