@@ -17,3 +17,13 @@ PradeepKumar AR, Shemesh H, Nivedhitha MS, et al. J Endod 2021;47(8):1198-1214. 
 Trindade JL, Maracci LM, Morgental RD, Liedke GS, Bier CAS. Aust Endod J 2025;51(2):536-553. doi 10.1111/aej.12964. PMID 40539414. 26 studies: CBCT changes diagnosis, treatment planning and confidence in complex cases, often leading to more invasive treatments.
 <!-- PDF page 9 -->
 Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry. J Am Dent Assoc 2024;155(4):280-293.e4. doi 10.1016/j.adaj.2023.12.002. PMID 38300176. The abstract does not mention shielding; the ADA news release on it is headed "using thyroid collars during radiographic exams no longer recommended by ADA" (adanews.ada.org, January 2024), and news reports say the same of lead aprons. Full text not read.
+<!-- PDF page 10 -->
+Howait M, Al-Habib MA. Diagnostics (Basel) 2026;16(21):3606. doi 10.3390/diagnostics16213606. PMID 43028477. AI for periapical lesions on CBCT, 18 studies; bivariate model (seven studies): sensitivity was 88.2% and specificity 85.1%; certainty of evidence very low; equivalence to clinicians not established.
+<!-- PDF page 11 -->
+Patel S, Foschi F, Mannocci F, Patel K. Int Endod J 2018;51(2):206-214. doi 10.1111/iej.12824. PMID 28746776. Three-dimensional classification of external cervical resorption: lesion height (1 at CEJ or coronal to crest, 2 coronal third, 3 mid-third, 4 apical third), circumferential spread (A to 90, B to 180, C to 270, D over 270 degrees) and proximity to the root canal (d dentine, p probable pulpal involvement).
+<!-- PDF page 12 -->
+Del Fabbro M, Corbella S, Sequeira-Byron P, et al. Cochrane Database Syst Rev 2016;10:CD005511. doi 10.1002/14651858.CD005511.pub3. PMID 27759881. No evidence that using CBCT rather than radiography for preoperative evaluation was advantageous for healing (RR 1.02, 95% CI 0.70 to 1.47; one RCT, 39 participants; very low quality evidence).
+<!-- PDF page 13 -->
+Alvear Terranova A, Ordonez Balladares M, Bermudez Velasquez A, et al. Dent J (Basel) 2026;14(11):740. doi 10.3390/dj14110740. PMID 43082385. Static guided endodontics and dynamic navigation in pulp canal obliteration, 56 studies: canal localisation and trajectory generally improved; does not establish universal superiority over expert conventional access.
+<!-- PDF page 14 -->
+Wong J, Zhang C, Lee AHC. Diagnostics (Basel) 2025;15(24):3117. doi 10.3390/diagnostics15243117. PMID 41464117. Contemporary review of CBCT benefits and limitations; interpretation by trained individuals.
