@@ -48,13 +48,11 @@ Conventional gold alloy castings, especially extracoronal ones such as full and 
 
 - No distortion from removing the pattern
 - Accurate fit: castings fitted better than those made with a stone die and gypsum-bonded investment (Kaplan and Newman, 1983)
-- Useful for large patterns
 
 ## Limitations
 
 - The gypsum binder breaks down on overheating, so it is **not suitable for high-fusing alloys** used in metal-ceramic work.
 - The die is destroyed, so a second die is needed for finishing.
-- An error in the casting means starting again from an impression or duplicate die.
 - Technique sensitive: expansion depends on the liquid and the mix.
 
 ## Comparison
