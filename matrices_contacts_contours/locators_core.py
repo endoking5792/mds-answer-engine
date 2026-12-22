@@ -19,7 +19,7 @@ F_EXTRA = {
  'ban': (_f('Pickards_Guide_to_Minimally_Invasive_Operative_Dentistry.md'), 11, 'Banerjee and Watson, 2015'),
  'sin': (_f('Essentials_of_Preclinical_Conservative_Dentistry_Harpreet_Singh.md'), 17, 'Singh, 2020'),
  'puc': (_f('Modern_Operative_Dentistry.md'), 11, 'Pucci et al, 2020'),
- 'toz': (_f('Modern_Operative_Dentistry.md'), 11, 'Torres and Zanatta, 2020'),
+ 'toz': (_f('Modern_Operative_Dentistry.md'), 7, 'Torres and Zanatta, 2020'),
 }
 L = {
  # tooth types and normal anatomy
