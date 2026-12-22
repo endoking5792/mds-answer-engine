@@ -23,7 +23,7 @@ For bridges, where alignment matters:
 4. When it sets, remove the index; flush sticky wax out with boiling water.
 5. Apply antiflux, then flux. Preheat gradually.
 6. Heat the parts with the **tip of the reducing zone** until they melt the solder. Hold the flame there until the gap is filled.
-7. Cool and remove the investment. Sandblast, boil in water for 5 minutes to clear flux (Anusavice et al, 2013), and polish.
+7. Cool; remove investment. Clear flux by sandblasting and boiling in water for 5 minutes (Anusavice et al, 2013). Pickle and polish.
 
 ## Free-hand soldering
 

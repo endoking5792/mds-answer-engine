@@ -10,7 +10,7 @@ New locators: `locators_second_e.py`, prefix `ye`. No journal article was opened
 - The three [RECALL] steps:
   - Index removal: sourced (Powers and Wataha Ch.12; Bhat flushes sticky wax with boiling water).
   - Preheating: sourced as gradual heating (Powers and Wataha), with the furnace mentioned in Craig Ch.17.
-  - Pickling after soldering: not found in the books searched. Craig describes pickling for castings only. Replaced by sandblasting and boiling in water for about 5 minutes (Phillips Ch.16).
+  - Pickling: sourced. Craig Ch.17 says soldered appliances are cleaned in warm solutions and that pickling removes oxide. Flux removal by sandblasting and boiling in water for about 5 minutes added before it (Phillips Ch.16).
 - Corrected: antiflux now comes before flux (Craig).
 - Added: gap of 0.13 mm (Craig), underheating as a fault, wrong gap as a cause of distortion, radiographic check.
 
@@ -30,7 +30,6 @@ New locators: `locators_second_e.py`, prefix `ye`. No journal article was opened
 1. Q06: Phillips says hardeners raise the abrasion resistance of stone dies; Craig 11th ed Ch.13 says they have little effect. The answer follows Phillips.
 2. Q06: 4 µm (Phillips) and 30 µm (Craig) for metal dies appear to be different tests.
 3. Q19: Craig prints the gap as "a few hundredths of a millimeter (0.13 mm)", which does not agree with itself. Phillips says the ideal gap has never been defined; this is now in the audit file only.
-4. Q19: many teachers expect pickling after soldering. Add it if you want it, but these books do not support it.
 
 ## Totals
 Answers checked: Q18, Q19, Q20 in full; Q06 for the die and electroforming content. Original ledger rows read: 55 of 55 for Q18 to Q20.
