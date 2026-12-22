@@ -73,7 +73,7 @@ Treatment is sequenced as disease control, tooth movement and gingival correctio
 ## Advantages
 
 - The end point is known before treatment.
-- The mock-up can be changed without harm.
+- The mock-up can be changed at any time without harm.
 - Depth cuts through the mock-up save enamel.
 - The dentist, technician and patient share one plan.
 
