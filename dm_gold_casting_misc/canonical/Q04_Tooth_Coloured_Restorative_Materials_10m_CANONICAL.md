@@ -42,12 +42,12 @@ Resin-modified glass ionomer is preferred for cervical lesions where appearance 
 
 (Ritter et al, 2019; feldspathic strength, Sakaguchi et al, 2019)
 
-Ceramics are colour stable but brittle, and rough ceramic wears opposing teeth. Metal-ceramic crowns still combine reasonable appearance with the longest service (Ritter et al, 2019).
+Ceramics are colour stable but brittle, and rough ceramic wears opposing teeth. Metal-ceramic crowns still give the longest service (Ritter et al, 2019).
 
 ## Choosing the material
 
 - **Load:** composite, lithium disilicate or zirconia for stress-bearing areas.
-- **Caries risk:** glass ionomers, with control of the disease.
+- **Caries risk:** glass ionomers.
 - **Isolation:** bonded materials need a dry field.
 - **Margin:** enamel favours bonding; root dentine favours glass ionomer.
 - **Extent:** large defects needing cuspal cover favour ceramics.
