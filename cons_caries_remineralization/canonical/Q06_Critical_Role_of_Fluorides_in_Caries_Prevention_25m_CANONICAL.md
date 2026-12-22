@@ -35,11 +35,12 @@ Porous, carious enamel takes up much more fluoride than sound enamel, so the age
 
 | Vehicle | Typical use | Evidence | Critical comment |
 |---|---|---|---|
-| **Water** | 0.7 ppm | 50–60% reduction in older data; about 15% difference now (Kidd and Fejerskov, 2016) | Passive and equitable; no individual choice |
+| **Water** | 0.7 ppm | 50–60% reduction in textbook tables (Ferreira Zandoná and Ritter, 2019); about 15% difference now (Kidd and Fejerskov, 2016) | Passive and equitable; no individual choice |
 | **Toothpaste** | 1000–1500 ppm, twice daily | High-certainty benefit at 1000–1250 ppm; dose-response (Walsh et al, 2019) | Best single method; needs free fluoride ion |
 | **High-fluoride paste** | 5000 ppm | 32% (Ferreira Zandoná and Ritter, 2019) | For high risk and root caries; keep from children |
 | **Rinse** | 230 ppm daily, 900 ppm weekly | 27% (Marinho et al, 2016) | Little added value at low risk |
 | **Gel** | 1.23% APF, 4 minutes | 28%, but 21% in placebo-controlled trials (Marinho et al, 2015) | Ingestion risk; acid gel damages glass ionomer and composite fillers |
+| **Older solutions** | 2% NaF; 8% stannous fluoride | 40–50% each (Ferreira Zandoná and Ritter, 2019) | Stannous fluoride stains; metallic taste |
 | **Varnish** | 5% NaF, 22,600 ppm | 43% permanent, 37% primary surfaces (Marinho et al, 2013) | Sets on contact with saliva; safe for young children |
 | **Silver diamine fluoride** | 38%, 44,800 ppm | Probably prevents root caries; may arrest primary caries (Worthington et al, 2024) | Black staining |
 | **Tablets, salt** | Systemic | Weak | Limited role; fluorosis (Kidd and Fejerskov, 2016) |
@@ -85,8 +86,8 @@ Fluoride's role is well proven but often misstated. It works chiefly by topical,
 1. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
 2. Fontana M, Walsh LJ, Amaechi BT, Ngo HC. Aids to remineralization. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.5.
 3. Borges AB, Torres CRG, Schlueter N. Preventive measures and minimally invasive restorative procedures. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.16.
-4. Walsh T, Worthington HV, Glenny AM, Marinho VC, Jeroncic A. Fluoride toothpastes of different concentrations for preventing dental caries. Cochrane Database Syst Rev. 2019;3:CD007868. https://doi.org/10.1002/14651858.CD007868.pub3. PMID 30829399.
-5. Ferreira Zandoná AG, Ritter AV. Dental caries: etiology, clinical characteristics, risk assessment and management. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.2.
+4. Ferreira Zandoná AG, Ritter AV. Dental caries: etiology, clinical characteristics, risk assessment and management. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.2.
+5. Walsh T, Worthington HV, Glenny AM, Marinho VC, Jeroncic A. Fluoride toothpastes of different concentrations for preventing dental caries. Cochrane Database Syst Rev. 2019;3:CD007868. https://doi.org/10.1002/14651858.CD007868.pub3. PMID 30829399.
 6. Marinho VC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. Cochrane Database Syst Rev. 2016;7:CD002284. https://doi.org/10.1002/14651858.CD002284.pub2. PMID 27472005.
 7. Marinho VC, Worthington HV, Walsh T, Chong LY. Fluoride gels for preventing dental caries in children and adolescents. Cochrane Database Syst Rev. 2015;6:CD002280. https://doi.org/10.1002/14651858.CD002280.pub2. PMID 26075879.
 8. Marinho VC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. Cochrane Database Syst Rev. 2013;7:CD002279. https://doi.org/10.1002/14651858.CD002279.pub2. PMID 23846772.
