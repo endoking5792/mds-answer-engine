@@ -19,6 +19,7 @@
 - [x] Q15 20m
 - [x] Q16 7m
 - [x] Q17 5m
-- [ ] Q18 Core build-up materials (5m) (next)
+- [x] Q18 5m
+- [ ] topic review (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
