@@ -16,7 +16,7 @@
 
 ## Source locator ledger
 
-<!--LOC: n_cerv, n_deflect, n_over, n_under, n_small, n_large, n_clean, n_same, n_improper, n_papilla, n_stab, h_over, h_broad, h_narrow, h_occl, h_ging, h_open, a_mrplane, a_mrh, a_mrabs, a_fossa, a_thin, g_fossa, g_occemb, k_open, z_finish, z_bact, z_comp, z_glaze, z_sub, z_hanc, z_imp, z_jern, z_three, z_path, z_smooth, z_supra, c_burn, d_hold-->
+<!--LOC: z_gicdeg, n_cerv, n_deflect, n_over, n_under, n_small, n_large, n_clean, n_same, n_improper, n_papilla, n_stab, h_over, h_broad, h_narrow, h_occl, h_ging, h_open, a_mrplane, a_mrh, a_mrabs, a_fossa, a_thin, g_fossa, g_occemb, k_open, z_finish, z_bact, z_comp, z_glaze, z_sub, z_hanc, z_imp, z_jern, z_three, z_path, z_smooth, z_supra, c_burn, d_hold-->
 
 <!--CHECK-->Checked by build_audit.py: LOC keys 39, missing 0; quotes not found 0; answer body 702 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['2', '5', '6', '7', '20'].<!--/CHECK-->
 

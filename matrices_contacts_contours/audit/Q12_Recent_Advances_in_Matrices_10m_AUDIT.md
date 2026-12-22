@@ -16,7 +16,7 @@
 
 ## Source locator ledger
 
-<!--LOC: d_dep, m_deform, o_one, c_ring, c_v, c_tine, c_long, c_clear, c_burn, w_flex, w_class, w_refl, v_v3, v_wave, v_adv, v_cerv, x_noamal, x_cerv, o_autosm, p_list, z_inst, j_liu, j_ana, j_kam, j_wir, j_abb, j_vol-->
+<!--LOC: x_sil, x_nonst, d_dep, m_deform, o_one, c_ring, c_v, c_tine, c_long, c_clear, c_burn, w_flex, w_class, w_refl, v_v3, v_wave, v_adv, v_cerv, x_noamal, x_cerv, o_autosm, p_list, z_inst, j_liu, j_ana, j_kam, j_wir, j_abb, j_vol-->
 
 <!--CHECK-->Checked by build_audit.py: LOC keys 27, missing 0; quotes not found 0; answer body 400 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['3', '10'].<!--/CHECK-->
 

@@ -18,18 +18,17 @@ These are matrix bands that stay in place without a separate retainer, such as t
 
 (Marzouk et al, n.d.; Overton et al, 2013a) SuperMat is another example (Banerjee and Watson, 2015).
 
-Sectional bands have no Tofflemire-type retainer, but a spring ring usually holds them.
+Sectional bands also need no such retainer, but usually need a spring ring.
 
 ## Advantages
 
 - Better access and visibility
 - Comfortable for patients who cannot tolerate a retainer
-- Useful when little tooth remains
 - Anatomical and T-bands do not deform the tooth
 
 ## Disadvantages
 
-- Contouring and wedging are still needed
+- Contouring and wedging still needed
 - Custom bands take time
 - Removal needs cutting in some types
 
@@ -39,7 +38,7 @@ Choose the size, seat the band, tighten, wedge, burnish and restore. Then clip t
 
 ## Conclusion
 
-They are most useful for large amalgams and where a retainer is in the way.
+Most useful for large amalgams and where a retainer is in the way.
 
 ## References
 

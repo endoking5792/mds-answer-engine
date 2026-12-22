@@ -9,14 +9,14 @@
 
 ## Retrieval record
 
-- **Sources consulted:** Marzouk Ch.12; Sturdevant 2nd South Asia ed Ch.1, 19, 23; Summitt 4th ed Ch.11, 12; journal notes
+- **Sources consulted:** Marzouk Ch.12; Sturdevant 2nd South Asia ed Ch.1, 19, 23; Summitt 4th ed Ch.11, 12, 15; journal notes
 - **Existing evidence reused:** none
 - **Live literature search:** yes, PubMed abstract only
 - **Limitations:** none beyond those noted below
 
 ## Source locator ledger
 
-<!--LOC: a_three, a_1mm, a_sq, a_ov, a_tapemb, a_ovemb, a_distal, a_age, a_mrplane, n_junc, n_molar, n_cerv, n_mid, n_ling, n_same, h_broad, h_narrow, h_occl, h_ging, h_conc, k_open, n_over, d_contrast, d_dep, c_ring, c_tine, k_adv, o_remove, m_exact, w_more, s_obj1, m_copper, j_lo6-->
+<!--LOC: z_gicroot, a_three, a_1mm, a_sq, a_ov, a_tapemb, a_ovemb, a_distal, a_age, a_mrplane, n_junc, n_molar, n_cerv, n_mid, n_ling, n_same, h_broad, h_narrow, h_occl, h_ging, h_conc, k_open, n_over, d_contrast, d_dep, c_ring, c_tine, k_adv, o_remove, m_exact, w_more, s_obj1, m_copper, j_lo6-->
 
 <!--CHECK-->Checked by build_audit.py: LOC keys 33, missing 0; quotes not found 0; answer body 767 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['4', '7', '20'].<!--/CHECK-->
 

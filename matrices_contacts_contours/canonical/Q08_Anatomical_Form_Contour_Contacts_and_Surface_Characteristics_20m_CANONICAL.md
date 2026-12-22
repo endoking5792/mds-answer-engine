@@ -59,8 +59,10 @@ The finish of a restoration decides how much plaque it holds. No material equals
 |---|---|
 | Glazed porcelain, polished gold | Best tolerated by the gingiva |
 | Amalgam | Good when polished; difficult subgingivally |
-| Composite | Becomes rougher with time; needs careful polishing and review |
-| Glass ionomer | Loses surface with acid attack |
+| Composite | Rougher than the others even after polishing; avoid subgingival margins |
+| Glass ionomer | Degrades fairly quickly, more so with acidic food |
+
+(Marzouk et al, n.d.; Overton et al, 2013b)
 
 ## How these aims are achieved
 
@@ -86,3 +88,4 @@ Form directs food and force, contour and contact protect the tissues, and a smoo
 2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.1; Ch.12, Contacts and contours; Ch.15, Single tooth restorations and the periodontium.
 3. Miguez PA, Morelli T. Periodontology applied to operative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.10.
 4. Rose WF Jr, Haveman CW, Davis RD. Patient evaluation and problem-oriented treatment planning. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.2.
+5. Overton JD, Hilton TJ, LittleStar ML, Starr CB. Class 5 restorations. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.15. (2013b)

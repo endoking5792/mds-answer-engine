@@ -253,4 +253,8 @@ L = {
  'z_cone': ('hil', 'The cone is used to apply pressure to the matrix band and push it against the adjacent tooth during curing'),
  'z_inst': ('hil', 'precontoured to provide a wedging effect of a matrix band against the adjacent tooth'),
  'z_ball': ('hil', 'balls of prepolymerized resin composite'),
+ 'z_gicdeg': ('ov5', 'surface degradation rather rapidly, especially in the presence of acidic foods'),
+ 'z_gicroot': ('ov5', 'well served with either glass-ionomer or RMGI restorations on root surfaces'),
+ 'x_sil': ('puc', 'ring with soft silicon faces to improve the adaptation of the matrix'),
+ 'x_nonst': ('puc', 'matrices in several shapes covered with a nonstick material'),
 }

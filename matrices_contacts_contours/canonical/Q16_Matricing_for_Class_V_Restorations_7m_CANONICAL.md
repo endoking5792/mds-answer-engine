@@ -4,7 +4,7 @@
 
 ## Need
 
-Many Class V restorations need no matrix, because the operator can shape the surface directly. For composite, a matrix is optional (Ahmed et al, 2019b). It is helpful when:
+Many Class V restorations can be shaped directly without a matrix (Ahmed et al, 2019b). It is helpful when:
 
 - the cavity is very wide occlusogingivally or mesiodistally;
 - the cavity extends proximally;
@@ -26,7 +26,7 @@ Many Class V restorations need no matrix, because the operator can shape the sur
 | Preformed metal cervical matrix | Conventional glass ionomer |
 | Tin foil, 1 to 2 mm beyond the margins | Glass ionomer |
 | Aluminium or copper collar | Materials that are not light cured |
-| Plastic template from a corrected model | Light-cured or other materials; several teeth |
+| Plastic template from a corrected model | Light-cured or other materials |
 
 (Marzouk et al, n.d.; Singh, 2020; Torres and Zanatta, 2020)
 
