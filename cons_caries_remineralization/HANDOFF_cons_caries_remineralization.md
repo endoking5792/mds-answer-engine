@@ -6,7 +6,8 @@
 - [x] Q02 50m
 - [x] Q03 50m
 - [x] Q04 25m
-- [ ] Q05 25m define caries, prevention methods (next)
+- [x] Q05 25m
+- [ ] Q06 25m role of fluorides, critical (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
