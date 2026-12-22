@@ -1,0 +1,35 @@
+# Autoclave.
+
+**Marks:** 5 · Short note
+
+**Definition.** An autoclave sterilizes with saturated steam under pressure. It is the standard method in dental practice.
+
+**Principle.** Pressure raises the boiling point of water. Steam gives up its heat on the instrument and denatures microbial protein, killing spores and viruses.
+
+**Cycles**
+
+- 121°C (250°F), 15 lb, 15 minutes for a light load
+- 134°C (273°F), 30 lb, 7 minutes for wrapped instruments (Leonard and Crawford, 2019)
+- 134 to 137°C, minimum 3 minutes (Fenno et al, 2019)
+
+Heating-up time is extra. Follow the manufacturer's cycle.
+
+**Use.** Clean and dry the instruments. Pack them in steam-permeable wrap, open the hinges, load loosely and complete the drying cycle.
+
+**Advantages.** Rapid, reliable, penetrates cloth packs, non-toxic.
+
+**Disadvantages**
+
+- Rusts carbon steel. Burs can be protected with 2% sodium nitrite.
+- Damages heat-sensitive plastics and rubber.
+- May leave packs wet.
+
+**Monitoring.** Record time, temperature and pressure. Use a chemical strip in each pack and a weekly spore test with *Geobacillus stearothermophilus*.
+
+**Evidence.** In Norway in 1996, 1.8% of steam autoclaves failed spore tests, against 12.8% of dry heat ovens (Skaug et al, 1999).
+
+## References
+
+1. Leonard RH Jr, Crawford JJ. Infection control. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.4.
+2. Fenno JC, Stefanac SJ, Perry BK. Infection prevention and control in dentistry. In: Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF, editors. Oral Microbiology and Immunology. 3rd ed. Washington, DC: ASM Press; 2019. Ch.22.
+3. Skaug N, Lingaas E, Nielsen O, et al. Biological monitoring of sterilizers and sterilization failures in Norwegian dental offices in 1985 and 1996. Acta Odontol Scand. 1999;57(4):175-180. PMID 10540925.
