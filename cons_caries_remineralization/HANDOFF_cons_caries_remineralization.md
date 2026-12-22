@@ -26,7 +26,8 @@
 - [x] Q22 10m
 - [x] Q23 10m
 - [x] Q24 7m
-- [ ] Q25 radiation caries (next)
+- [x] Q25 5m
+- [ ] topic review (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
