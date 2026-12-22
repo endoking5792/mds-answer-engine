@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: g_def,g_revasc,g_revit,c_term,c_ger,c_700,s_1mm,s_1mmb,i_apex,i_1mg,c_b3,c_b8,v_2mm,c_91,c_98,c_149,c_61,c_282,i_000,i_50,i_var,v_predict,v_hist,v_bact,v_hers,v_mature,v_matureno,v_third,g_hist2,v_no,v_iw,v_bt,g_edta,g_clotgf,g_mech1,g_mech2,g_mech3,g_mech4,g_ind,g_ci,g_ci2,v_asa,c_b1,c_b2,c_b4,c_b5,c_b6,c_b7,c_b9,c_b10,g_clot15,v_apc,v_follow,g_goal1,g_goal2,g_goal3,g_noobt,g_alt,s_lim-->
+<!--LOC: g_def,g_revasc,g_revit,c_term,c_ger,c_700,s_1mm,s_1mmb,i_apex,i_1mg,c_b3,c_b8,v_2mm,c_91,c_98,c_149,c_61,c_282,i_000,i_50,i_var,v_predict,v_hist,v_bact,v_hers,v_mature,v_matureno,v_third,g_hist2,v_no,v_iw,v_bt,g_edta,g_clotgf,g_mech1,g_mech2,g_mech3,g_mech4,g_ind,g_ci,g_ci2,v_asa,c_b1,c_b2,c_b4,c_b5,c_b6,c_b7,c_b9,c_b10,g_clot15,v_apc,v_follow,g_goal1,g_goal2,g_goal3,g_noobt,g_alt,s_lim,r_anim-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 59, missing 0; quotes not found 0; answer body 996 words (calibration 850-1000 for 25m); cited surnames not in references: none; body numbers without a locator: ['17', '2001', '2004'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 60, missing 0; quotes not found 0; answer body 998 words (calibration 850-1000 for 25m); cited surnames not in references: none; body numbers without a locator: ['17', '2001', '2004'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -82,6 +82,7 @@
 | 57 | Gopikrishna, 2021 | 12_Chapter_12_Regenerative_Endodontics.md | PDF p.243 (printed p.218) | "Obturation of the canal is not required" | Verified |
 | 58 | Gopikrishna, 2021 | 12_Chapter_12_Regenerative_Endodontics.md | PDF p.243 (printed p.218) | "the clinician is recommended to attempt alternative endodontic procedures" | Verified |
 | 59 | Sikri, 2019 | 38_38_Regenerative_Endodontics.md | PDF p.658 (printed p.637) | "Hard tissue development in root canals may hinder future endodontic procedures" | Verified |
+| 60 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.213 (printed p.192) | "Animal studies have shown that persisting bacteria" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -102,6 +103,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader review | animal origin of the persisting-bacteria finding stated; "heals reliably" softened | locators and build_audit re-run |
 
 ## Final audit checklist
 

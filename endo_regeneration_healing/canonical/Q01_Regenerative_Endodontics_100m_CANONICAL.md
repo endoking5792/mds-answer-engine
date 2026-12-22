@@ -224,7 +224,7 @@ A tooth may succeed at the first level and fail at the third. That is the usual 
 | Root length | Increased 14.9% after revascularization and 6.1% after MTA apexification | Diogenes and Smith, 2019 |
 | Root width | Increased 28.2% after revascularization and 0.0% after MTA apexification | Diogenes and Smith, 2019 |
 | Vitality response | Positive in about 50% of published cases | Diogenes and Smith, 2019 |
-| Intracanal calcification | Present to some degree in 62% of cases | Diogenes, Botero and Kang, 2021 |
+| Intracanal calcification | Present to some degree in 62% of 29 cases | Diogenes, Botero and Kang, 2021 |
 
 These figures need care. The pooled healing and survival data came mostly from case series and retrospective studies (Diogenes, Simon and Law, 2021). Root growth is not dependable either: one retrospective study found it highly variable and no better than after MTA apexification (Diogenes and Smith, 2019). For the individual patient, root growth and return of sensation cannot be predicted (Widbiller and Galler, 2024). The fair conclusion is that **healing and survival equal those of apexification, and root growth is a likely but uncertain bonus**.
 
@@ -234,7 +234,7 @@ Histology of treated human teeth usually shows vascular, innervated connective t
 
 ### 9.4 Factors that influence outcome
 
-- **Infection.** Persisting bacteria are associated with reduced or absent hard-tissue deposition, even without a visible lesion (Widbiller and Galler, 2024).
+- **Infection.** In animal studies, persisting bacteria are associated with reduced or absent hard-tissue deposition, even without a visible lesion (Widbiller and Galler, 2024).
 - **Cause of necrosis.** Trauma may destroy the root sheath and apical papilla. It accounts for about 49% of published cases (Diogenes and Smith, 2019). Results appear better where the cause was a developmental anomaly.
 - **Stage and age.** A wide apex and a young patient favour cell entry. The supply of stem cells falls with age.
 - **Coronal seal.** Leakage reinfects the new tissue.

@@ -42,7 +42,7 @@ In Kim and Kratchman's classification, classes A to C heal well without a barrie
 
 ## Evidence
 
-- In 20 defects larger than 10 mm, sites with membranes healed faster and with better bone at 12 months.
+- In 20 defects larger than 10 mm, sites with nonresorbable membranes healed faster and with better bone at 12 months.
 - With graft and membrane, 86% of apicomarginal cases healed at 12 months.
 - With intact buccal bone, a resorbable membrane gave **no benefit** (Johnson, Fayad and Berman, 2021).
 
@@ -50,7 +50,7 @@ Sikri (2019) favours GTR with grafting for long-term results, but records that s
 
 ## Limitations
 
-Cost, longer wound care, membrane exposure and infection are concerns. The origin of the material must be discussed with the patient.
+Cost, longer wound care and postoperative complications are concerns. The origin of the material must be discussed with the patient (Johnson, Fayad and Berman, 2021).
 
 ## Conclusion
 

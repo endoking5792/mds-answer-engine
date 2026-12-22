@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: c_prp,c_prf,c_prpdraw,c_prpdraw2,s_prpideal,s_prpprep,s_prpclot,s_prpdis,s_prf,s_prfgf,g_prf,g_prfspin,g_prflay,v_apc,v_apcev,v_apcrep,k_nodiff,se_auto-->
+<!--LOC: c_prp,c_prf,c_prpdraw,c_prpdraw2,s_prpideal,s_prpprep,s_prpclot,s_prpdis,s_prf,s_prfgf,g_prf,g_prfspin,g_prflay,v_apc,v_apcev,v_apcrep,k_nodiff,se_auto,r_plate-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 18, missing 0; quotes not found 0; answer body 377 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['4'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 19, missing 0; quotes not found 0; answer body 391 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['4'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -41,11 +41,12 @@
 | 16 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.217 (printed p.196) | "emerging as biologi- cal repair rather than regeneration" | Verified |
 | 17 | Kim, 2016 | 11_12_pdf_p_297_306.md | PDF p.301 (printed p.275) | "No significant differences in histological outcomes were found among three experimental groups" | Verified |
 | 18 | Murray and García-Godoy, 2012 | Chapter_05_Stem_Cells_and_Regeneration_of_the_Pulp | PDF p.180 | "stem cells have the fewest problems with immune rejection and pathogen transmission" | Verified |
+| 19 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1390 | "the addition of autologous platelet concentrate to the surgical site decreased postsurgical pain and may accelerate the healing process" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
 
-- **[RECALL] / unverified:** use in periapical surgical defects is general knowledge, no locator.
+- **[RECALL] / unverified:** none in the answer
 - **Interpretation / synthesis:** clot as first choice is reasoning from the Kim and Widbiller statements.
 - **Conflicting sources:** PRF spin settings and the value of PRP, both shown with names.
 - **Numerical claims:** all have locators.
@@ -61,6 +62,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader review | unsourced use in periapical defects replaced by the finding in Cohen Ch.11 | locators and build_audit re-run |
 
 ## Final audit checklist
 

@@ -17,7 +17,7 @@ VPT was formerly limited to primary and immature permanent teeth, and symptoms o
 | Symptoms mean the whole pulp is lost | Inflammation is often confined to the coronal pulp, so the radicular pulp may be saved by removing the diseased part |
 | Root canal treatment is highly predictable | It is, but it sacrifices pulp defence and part of proprioception, and it is more complex |
 
-The evidence on age is not uniform. In one study of direct capping with MTA, success was 100% below 40 years and 80% above it (Bogen, Dammaschke and Chandler, 2021). Dammaschke (2024) considers biological age, meaning earlier trauma, restorations and mineralisation, more relevant than chronological age.
+The evidence on age is not uniform. Bogen, Dammaschke and Chandler (2021) note that most clinical investigations show success falling as age increases. In one study of direct capping with MTA, success was 100% below 40 years and 80% above it. Dammaschke (2024) considers biological age, meaning earlier trauma, restorations and mineralisation, more relevant than chronological age.
 
 ## Case selection
 
@@ -69,7 +69,7 @@ Obtain consent for a change of procedure before starting, because the final choi
 
 ### 1. Caries removal without exposure
 
-In adults, stepwise excavation exposed the pulp in 21% of teeth, compared with 36% after complete removal. At 5 years 60% and 46% respectively were successful (Fransson and Bjørndal, 2024).
+In adults, stepwise excavation exposed the pulp in 21% of teeth, compared with 36% after complete removal. Among teeth without exposure, 60% and 46% respectively were clinically and radiographically normal at 5 years (Fransson and Bjørndal, 2024).
 
 ### 2. Exposed pulp
 
@@ -103,7 +103,8 @@ In a review of 26 randomised trials, ProRoot MTA pulpotomy in permanent teeth su
 | Disinfection of the wound | With 2.5% sodium hypochlorite, direct capping survival was 89% at one year, against 55% with saline (Dammaschke, 2024) |
 | Bleeding | Profuse, lingering bleeding predicts a poorer result (Bogen, Dammaschke and Chandler, 2021) |
 | Timing of the restoration | Failure increases when a temporary filling remains for more than two days (Careddu et al, 2024) |
-| Size of exposure, age, sex and tooth type | Little or no consistent effect |
+| Size of exposure, sex and tooth type | Little or no consistent effect |
+| Age | Disputed, as noted above |
 
 The first three reflect how far infection has advanced; the fourth decides whether it returns. In practice, the operator controls disinfection, material and seal, while case selection deals with the rest. A haemostatic that hides bleeding, such as ferric sulphate, should be avoided in permanent teeth because it removes an important diagnostic sign (Dammaschke, 2024).
 

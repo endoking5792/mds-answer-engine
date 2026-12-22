@@ -30,7 +30,7 @@ Does this matter to the patient? Most patients and parents simply want a tooth t
 
 ## Weaknesses in the evidence
 
-1. **Study design.** Most pooled studies were case series or retrospective (Diogenes, Simon and Law, 2021), and successful cases are more likely to be published.
+1. **Study design.** Most pooled studies were case series or retrospective (Diogenes, Simon and Law, 2021), and successful cases are more likely to be published. A systematic review of controlled trials judged the evidence limited (Widbiller and Galler, 2024).
 2. **Short follow-up.** Long-term observations are lacking (Widbiller and Galler, 2024), yet root fracture, the event that matters most, takes years to appear.
 3. **Measurement.** Root growth is judged on two-dimensional films that are hard to standardise in children.
 4. **Mixed causes.** Trauma, which damages the root sheath and papilla, is grouped with caries and developmental anomalies.
@@ -41,7 +41,7 @@ Does this matter to the patient? Most patients and parents simply want a tooth t
 | Issue | Positions |
 |---|---|
 | **Antibiotic paste** | 1–10 mg/mL (Diogenes, Simon and Law, 2021); not more than 1 mg/mL (Diogenes and Smith, 2019); 0.1–1.0 mg/mL (Gopikrishna, 2021). Calcium hydroxide avoids both toxicity and minocycline staining |
-| **Disinfection against cell survival** | Strong agents kill stem cells, but persisting bacteria reduce hard-tissue formation (Widbiller and Galler, 2024) |
+| **Disinfection against cell survival** | Strong agents kill stem cells, but in animals persisting bacteria reduce hard-tissue formation (Widbiller and Galler, 2024) |
 | **Level of the clot** | At or above the cemento-enamel junction (Diogenes, Simon and Law, 2021), or about 2 mm below it (Widbiller and Galler, 2024) |
 | **Apical size** | More than 1.0 mm preferred, though 0.3 mm has succeeded (Sikri, 2019); no minimum is established (Diogenes and Smith, 2019) |
 | **Platelet concentrates** | A potentially ideal scaffold (Sikri, 2019), or a product with uncontrolled content and poor strength (Diogenes, Simon and Law, 2021) |

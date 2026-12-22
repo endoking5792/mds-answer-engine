@@ -1,20 +1,22 @@
 # HANDOFF — pulp_capping_vpt (Pulp Capping and Vital Pulp Therapy)
 
 ## Progress
+Second-reader review done 2026-12-23: see `audit/AUDIT_2026-12-23.md`. Next: Niranjan's review.
+
 All 15 answers drafted, each with a sidecar. The drafting agent committed and published nothing. Checkpoint commit cd3e8be (made elsewhere) holds the drafts up to Q06; Q02 and Q06 changed after it, and Q07-Q14 and P1 are uncommitted. canonical/QNN_Template_CANONICAL.md is the blank template: do not publish it.
 
 ## Files (canonical/ and audit/)
 | ID | Question | Marks | Words | Range | In range |
 |---|---|---|---|---|---|
-| Q01 | Pulpal response to caries, procedures and materials | 100 | 3379 | 3200-3500 | yes |
+| Q01 | Pulpal response to caries, procedures and materials | 100 | 3432 | 3200-3500 | yes |
 | Q02 | Current concepts in vital pulp therapy | 50 | 1783 | 1700-2000 | yes |
-| Q03 | VPT for mature teeth: effectiveness and guidelines | 50 | 1767 | 1700-2000 | yes |
-| Q04 | Pulpal reactions to materials and procedures | 50 | 1789 | 1700-2000 | yes |
+| Q03 | VPT for mature teeth: effectiveness and guidelines | 50 | 1789 | 1700-2000 | yes |
+| Q04 | Pulpal reactions to materials and procedures | 50 | 1817 | 1700-2000 | yes |
 | Q05 | Discuss vital pulp therapy | 25 | 871 | 850-1000 | yes |
 | Q06 | Materials used for pulp protection | 25 | 906 | 850-1000 | yes |
 | Q07 | Response to materials and pulp therapy procedures | 20 | 726 | 680-800 | yes |
 | Q08 | Deep caries management and pulp capping agents | 20 | 722 | 680-800 | yes |
-| Q09 | Calcium hydroxide v. recent materials | 15 | 561 | 510-600 | yes |
+| Q09 | Calcium hydroxide v. recent materials | 15 | 594 | 510-600 | yes |
 | Q10 | Newer pulp capping agents | 10 | 400 | 320-400 | yes, at the limit |
 | Q11 | Present day status of pulp capping and pulpotomy | 10 | 366 | 320-400 | yes |
 | Q12 | Dynamics of indirect pulp capping | 10 | 398 | 320-400 | yes |
@@ -23,7 +25,7 @@ All 15 answers drafted, each with a sidecar. The drafting agent committed and pu
 | P1 | Direct v. indirect pulp capping (PREDICTED) | 10 | 389 | 320-400 | yes |
 
 ## Checks
-- `python3 locators.py`: checked 427 missing 0.
+- `python3 locators.py`: checked 434 missing 0.
 - `build_audit.py`, all 15: missing 0, quotes not found 0, cited surnames not in references: none.
 - "Numbers without a locator" are years, marks or list numbers, except the PubMed figures in Q03 and Q10 (listed in those sidecars).
 

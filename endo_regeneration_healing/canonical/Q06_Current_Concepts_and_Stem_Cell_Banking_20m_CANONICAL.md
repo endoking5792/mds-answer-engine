@@ -58,7 +58,7 @@ According to their PubMed abstracts, five patients with pulpitis received their 
 
 **Definition.** Stem cell banking is the collection, processing, testing and frozen storage of stem cells for possible later use.
 
-**Why teeth?** Dental stem cells are easily obtained from extracted third molars (Hilkens et al., 2016). Exfoliated deciduous teeth and healthy premolars extracted for orthodontics are other possible sources. Duncan, Smith and Cooper (2017) see banks of cells from deciduous teeth as a possible source of the patient's own cells for later treatment.
+**Why teeth?** Dental stem cells are easily obtained from extracted third molars (Hilkens et al., 2016). Exfoliated deciduous teeth are another possible source. Duncan, Smith and Cooper (2017) see banks of cells from deciduous teeth as a possible source of the patient's own cells for later treatment.
 
 **Types of bank**
 

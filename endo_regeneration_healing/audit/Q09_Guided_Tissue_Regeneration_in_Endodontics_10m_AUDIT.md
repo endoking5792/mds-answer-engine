@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: g_op1,g_op2,gt_beat,gt_mot,gt_epi,gt_dog,a_deng,a_kk,a_def,gt_20,gt_15,gs_cls,gs_1b,gs_2,gs_3,gs_quest,gs_pred,gs_comb,gt_res,gt_ptfe,gt_graft,gt_2mm,gt_clos,gt_comp,gt_smk,gt_pec,gt_fast,gt_86,gt_no,gt_cost,h_gtr-->
+<!--LOC: g_op1,g_op2,gt_beat,gt_mot,gt_epi,gt_dog,a_deng,a_kk,a_def,gt_20,gt_15,gs_cls,gs_1b,gs_2,gs_3,gs_quest,gs_pred,gs_comb,gt_res,gt_ptfe,gt_graft,gt_2mm,gt_clos,gt_comp,gt_smk,gt_pec,gt_fast,gt_86,gt_no,gt_cost,h_gtr,r_gtnon,r_gtcomp-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 31, missing 0; quotes not found 0; answer body 373 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['4', '10', '12'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 33, missing 0; quotes not found 0; answer body 378 words (calibration 320-400 for 10m); cited surnames not in references: none; body numbers without a locator: ['4', '10', '12'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -54,11 +54,13 @@
 | 29 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1496 | "has no beneficial effect on healing" | Verified |
 | 30 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1498 | "the origin of the material (synthetic, animal, or human)" | Verified |
 | 31 | Lin and Huang, 2021 | 16_16_Pathobiology_of_apical_periodontitis.md | PDF p.2101 | "to prevent ingrowth of fibroblasts from periosteum or submucosa into the bony defect" | Verified |
+| 32 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1495 | "with and without the use of nonresorbable membrane" | Verified |
+| 33 | Cohen ch11 | 11_11_Periradicular_surgery.md | PDF p.1498 | "potential postoperative complications related specifically to these techniques and materials" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
 
-- **[RECALL] / unverified:** membrane exposure and infection as complications: Cohen's says only 'potential postoperative complications'; the two named are general knowledge.
+- **[RECALL] / unverified:** none in the answer
 - **Interpretation / synthesis:** 'It does not replace removal of infection' is reasoning.
 - **Conflicting sources:** Sikri favours GTR with graft for long-term outcome; Cohen's Ch.11 shows no benefit with intact buccal bone. Both shown.
 - **Numerical claims:** 10 mm and 12 months are in the Cohen's Ch.11 passage beside gt_pec and gt_86 (PDF p.1495-1496); read, not in the quoted phrase.
@@ -74,6 +76,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader review | membrane in the 20-defect study named as nonresorbable; unsourced membrane exposure/infection replaced by the wording of Cohen Ch.11 | locators and build_audit re-run |
 
 ## Final audit checklist
 

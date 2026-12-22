@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: w_obj,f_portal,k7_seat,f_inf,f_con,f_irr,f_sti,f_pig,f_1939,k7_zone,k7_scaf,f_site,f_repair,gu_red,gu_heal,gu_prev,gu_cure,gu_asep,gu_bio,gu_90,gu_norm,w_ph1,w_ph2,w_ph3,w_leg,w_deb,w_dam,w_wi,ha_tri,ha_cor,w_rest,k7_extra-->
+<!--LOC: w_obj,f_portal,k7_seat,f_inf,f_con,f_irr,f_sti,f_pig,f_1939,k7_zone,k7_scaf,f_site,f_repair,gu_red,gu_heal,gu_prev,gu_cure,gu_asep,gu_bio,gu_90,gu_norm,w_ph1,w_ph2,w_ph3,w_leg,w_deb,w_dam,w_wi,ha_tri,ha_cor,w_rest,k7_extra,r_entomb-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 32, missing 0; quotes not found 0; answer body 762 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['2', '4', '20'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 33, missing 0; quotes not found 0; answer body 767 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['2', '4', '20'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -55,11 +55,12 @@
 | 30 | Schäfer, 2017 | 07_7_Preparation_of_the_Root_Canal_System.md | PDF p.129 (printed p.113) | "adequate and timely coronal restoration" | Verified |
 | 31 | Weine, 2004 | 01_Chapter_1_History_of_endodontics.md | PDF p.33 (printed p.5) | "A greater number of endodontically treated teeth are lost because of fracture due to improper restorations" | Verified |
 | 32 | Sikri, 2019 | 07_7_Rationale_of_Endodontic_Treatment.md | PDF p.105 (printed p.84) | "Higher percentage of healing after retreatment proves that the main cause is located within the root canal spaces" | Verified |
+| 33 | Lin and Huang, 2021 | 16_16_Pathobiology_of_apical_periodontitis.md | PDF p.2038 | "effectively eliminated or entombed within the root canal by filling material" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
 
-- **[RECALL] / unverified:** entombment of remaining organisms by the root filling is general knowledge, no locator.
+- **[RECALL] / unverified:** none in the answer
 - **Interpretation / synthesis:** the bullet lists of clinical steps inside each phase, the statement that the filling does not make up for poor cleaning, 'a lesion is not by itself a reason for extraction', and retreatment before surgery are standard practice/reasoning.
 - **Conflicting sources:** three phases (Weine) versus triad plus coronal restoration (Schäfer), shown with names.
 - **Numerical claims:** 90-99% from Gulabivala and Ng p.76 area; Fish 1939 cited through Grossman's and Sikri, original not opened.
@@ -75,6 +76,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader review | entombment statement now sourced (Lin and Huang) and cited | locators and build_audit re-run |
 
 ## Final audit checklist
 

@@ -73,7 +73,7 @@ Instruments and materials should stay **within the canal**. Even large lesions u
 
 ### 3. Filling phase
 
-The canal is filled with an inert material as close as possible to the cementodentinal junction. The filling prevents reinfection and entombs remaining organisms; it does not make up for poor cleaning.
+The canal is filled with an inert material as close as possible to the cementodentinal junction. The filling prevents reinfection and entombs organisms that remain (Lin and Huang, 2021); it does not make up for poor cleaning.
 
 ## Restoration and recall
 
@@ -93,4 +93,5 @@ Endodontic treatment is based on removing the cause and allowing the host to hea
 2. Gopikrishna V, editor. Grossman's endodontic practice. 14th ed. Wolters Kluwer; 2021. Ch.3, Rationale of endodontic treatment.
 3. Sikri VK. Rationale of endodontic treatment. In: Essentials of endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.7.
 4. Gulabivala K, Ng YL. Biological and clinical rationale for root-canal treatment and management of its failure. In: Gulabivala K, Ng YL, editors. Endodontics. 4th ed. Edinburgh: Mosby; 2014. Ch.3.
-5. Schäfer E. Preparation of the root canal system. In: Chong BS, editor. Harty's endodontics in clinical practice. 7th ed. Elsevier; 2017. Ch.7.
+5. Lin LM, Huang GTJ. Pathobiology of apical periodontitis. In: Berman LH, Hargreaves KM, editors. Cohen's pathways of the pulp. 12th ed. St Louis: Elsevier; 2021. Ch.16.
+6. Schäfer E. Preparation of the root canal system. In: Chong BS, editor. Harty's endodontics in clinical practice. 7th ed. Elsevier; 2017. Ch.7.

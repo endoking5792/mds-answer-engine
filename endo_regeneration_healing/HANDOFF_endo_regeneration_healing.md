@@ -1,6 +1,7 @@
 # HANDOFF: endo_regeneration_healing
 
 ## Progress
+- [x] Second-reader review done 2026-12-23: see `audit/AUDIT_2026-12-23.md`. Next: Niranjan's review.
 - [x] _QUESTIONS.md, Q01 to Q15, locators, sidecars, second read. Nothing published; the drafting agent made no commit. Checkpoint commit cd3e8be, made by another session, holds a slightly earlier state of this folder, so the last edits are uncommitted.
 
 ## Files
@@ -9,23 +10,23 @@ Each answer is `canonical/<file>_CANONICAL.md` with `audit/<file>_AUDIT.md`. Eve
 
 | File | Marks | Words | Range | In range |
 |---|---|---|---|---|
-| Q01_Regenerative_Endodontics_100m | 100 | 3482 | 3200-3500 | yes |
+| Q01_Regenerative_Endodontics_100m | 100 | 3486 | 3200-3500 | yes |
 | Q02_Scaffolds_for_Regenerative_Endodontic_Therapy_50m | 50 | 1959 | 1700-2000 | yes |
-| Q03_Critical_Analysis_of_Regenerative_Endodontics_25m | 25 | 970 | 850-1000 | yes |
-| Q04_Concepts_of_Pulp_Revascularization_25m | 25 | 996 | 850-1000 | yes |
+| Q03_Critical_Analysis_of_Regenerative_Endodontics_25m | 25 | 986 | 850-1000 | yes |
+| Q04_Concepts_of_Pulp_Revascularization_25m | 25 | 998 | 850-1000 | yes |
 | Q05_Regenerative_Endodontic_Procedures_20m | 20 | 741 | 680-800 | yes |
-| Q06_Current_Concepts_and_Stem_Cell_Banking_20m | 20 | 744 | 680-800 | yes |
+| Q06_Current_Concepts_and_Stem_Cell_Banking_20m | 20 | 738 | 680-800 | yes |
 | Q07_Structure_of_Periapex_and_Healing_20m | 20 | 786 | 680-800 | yes |
-| Q08_Rationale_and_Phases_of_Endodontic_Treatment_20m | 20 | 762 | 680-800 | yes |
-| Q09_Guided_Tissue_Regeneration_in_Endodontics_10m | 10 | 373 | 320-400 | yes |
-| Q10_Platelet_Concentrates_10m | 10 | 377 | 320-400 | yes |
+| Q08_Rationale_and_Phases_of_Endodontic_Treatment_20m | 20 | 767 | 680-800 | yes |
+| Q09_Guided_Tissue_Regeneration_in_Endodontics_10m | 10 | 378 | 320-400 | yes |
+| Q10_Platelet_Concentrates_10m | 10 | 391 | 320-400 | yes |
 | Q11_Conservative_Attitudes_in_Endodontics_10m | 10 | 363 | 320-400 | yes |
 | Q12_Endodontics_as_Key_Stone_of_Modern_Dentistry_10m | 10 (proposed) | 398 | 320-400 | yes |
 | Q13_Stem_Cell_Therapy_5m | 5 | 191 | 160-200 | yes |
 | Q14_Factors_Influencing_Pulp_Revascularization_5m | 5 | 188 | 160-200 | yes |
 | Q15_Endogenous_and_Exogenous_Signalling_Molecules_5m | 5 | 197 | 160-200 | yes |
 
-`locators.py` loads `locset_a.py` to `locset_g.py`: checked 398, missing 0. Helper files `mkside.py` and `refs.py` can be deleted after review.
+`locators.py` loads `locset_a.py` to `locset_h.py`: checked 405, missing 0. Helper files `mkside.py` and `refs.py` can be deleted after review.
 
 ## Sources and page offsets (printed page = PDF page minus offset)
 
@@ -46,7 +47,7 @@ PubMed, abstract only: Nakashima 2017, Xuan 2018, Brizuela 2020, Hilkens 2016, T
 
 ## Open points
 
-- [RECALL], stated in the sidecars: stem cell banking steps 1, 2 and 6 (Q06); membrane exposure and infection (Q09); platelet concentrates in periapical defects (Q10); several rows of the table in Q12; the clinical step lists in Q08.
+- [RECALL], stated in the sidecars: stem cell banking steps 1, 2 and 6 (Q06); magnification and CBCT (Q11); the apexification row in Q12; the clinical step lists in Q08.
 - Q12 is an argument built on book facts. No book opened calls endodontics a keystone.
 - Indian regulatory position on dental stem cell banking left out: no source opened.
 - Vital Pulp Treatment PDF p.216 failed extraction.

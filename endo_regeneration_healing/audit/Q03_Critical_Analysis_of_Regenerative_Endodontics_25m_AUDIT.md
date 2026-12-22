@@ -16,9 +16,9 @@
 
 ## Source locator ledger
 
-<!--LOC: g_def,g_revasc,g_revit,c_term,c_ger,c_700,s_1mm,s_1mmb,i_apex,i_1mg,c_b3,c_b8,v_2mm,c_91,c_98,c_149,c_61,c_282,i_000,i_50,i_var,v_predict,v_hist,v_bact,v_hers,v_mature,v_matureno,c_23,i_implant,c_caseser,v_long,v_limited,i_mpat,g_tapc,c_caoh,s_prpideal,c_prpdraw,c_prpdraw2,t_62,s_lim,g_dis,g_alt,c_nak,c_naksdf,c_noinf,pm_n1,pm_x1,pm_x2-->
+<!--LOC: g_def,g_revasc,g_revit,c_term,c_ger,c_700,s_1mm,s_1mmb,i_apex,i_1mg,c_b3,c_b8,v_2mm,c_91,c_98,c_149,c_61,c_282,i_000,i_50,i_var,v_predict,v_hist,v_bact,v_hers,v_mature,v_matureno,c_23,i_implant,c_caseser,v_long,v_limited,i_mpat,g_tapc,c_caoh,s_prpideal,c_prpdraw,c_prpdraw2,t_62,s_lim,g_dis,g_alt,c_nak,c_naksdf,c_noinf,pm_n1,pm_x1,pm_x2,r_anim,v_limited-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 48, missing 0; quotes not found 0; answer body 970 words (calibration 850-1000 for 25m); cited surnames not in references: none; body numbers without a locator: ['25'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 50, missing 0; quotes not found 0; answer body 986 words (calibration 850-1000 for 25m); cited surnames not in references: none; body numbers without a locator: ['25'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -71,6 +71,7 @@
 | 46 | PubMed abstract | pubmed_abstract_phrases.md | PubMed abstract, PMID 28279187 | "Five patients with irreversible pulpitis were enrolled and monitored for up to 24 weeks" | Verified |
 | 47 | PubMed abstract | pubmed_abstract_phrases.md | PubMed abstract, PMID 30135248 | "We examined 26 patients (26 teeth) after hDPSC implantation and 10 patients (10 teeth)" | Verified |
 | 48 | PubMed abstract | pubmed_abstract_phrases.md | PubMed abstract, PMID 30135248 | "equipped with blood vessels and sensory nerves at 12 months" | Verified |
+| 49 | Widbiller and Galler, 2024 | 07_Pages_211_240.md | PDF p.213 (printed p.192) | "Animal studies have shown that persisting bacteria" | Verified |
 <!--LEDGER END-->
 
 ## Evidence and uncertainty notes
@@ -91,6 +92,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader review | animal origin of the persisting-bacteria finding stated; systematic review judging the evidence limited added | locators and build_audit re-run |
 
 ## Final audit checklist
 

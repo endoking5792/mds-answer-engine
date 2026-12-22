@@ -25,8 +25,8 @@ Question bank: `Question Paper Bank/*_MASTER_REPOSITORY.md` in the Vault repo. T
 <!--STATE-->
 | Topic | Answers with a file | Locator check | Audit check | Unfinished |
 |---|---|---|---|---|
-| `pulp_capping_vpt` | 15 (P1, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14) | checked 427 missing 0 | clean on 15; look at: none | all drafted; second-reader check and Niranjan review |
-| `endo_regeneration_healing` | 15 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15) | checked 398 missing 0 | clean on 15; look at: none | all drafted; second-reader check and Niranjan review |
+| `pulp_capping_vpt` | 15 (P1, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14) | checked 434 missing 0 | clean on 15; look at: none | second-reader review done 2026-12-23; Niranjan review next |
+| `endo_regeneration_healing` | 15 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15) | checked 405 missing 0 | clean on 15; look at: none | second-reader review done 2026-12-23; Niranjan review next |
 | `cons_caries_remineralization` | 3 (Q01, Q02, Q03) | checked 467 missing 0 | clean on 3; look at: none | Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25 |
 | All other topics below | 0 | - | - | not started |
 

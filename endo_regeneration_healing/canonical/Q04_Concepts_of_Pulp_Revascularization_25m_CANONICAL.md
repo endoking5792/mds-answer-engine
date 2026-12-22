@@ -96,7 +96,7 @@ Review at 6, 12, 18 and 24 months and then yearly for five years (Widbiller and 
 
 ## Factors influencing success
 
-- Degree of disinfection: persisting bacteria reduce hard-tissue formation.
+- Degree of disinfection: in animals, persisting bacteria reduce hard-tissue formation.
 - Cause: trauma may destroy the root sheath and papilla.
 - Stage of root development, apical width and age.
 - Adequate bleeding and a stable clot.
@@ -117,7 +117,7 @@ Revascularization is established for **immature** necrotic teeth. Its use in **m
 
 ## Conclusion
 
-Pulp revascularization turns a disinfected, empty canal into a space that living tissue can enter. It relies on apical stem cells, a blood clot, growth factors and a tight seal. It heals apical periodontitis reliably and may complete the root, but it gives guided repair and not a new pulp.
+Pulp revascularization turns a disinfected, empty canal into a space that living tissue can enter. It relies on apical stem cells, a blood clot, growth factors and a tight seal. It usually heals apical periodontitis and may complete the root, but it gives guided repair and not a new pulp.
 
 ## References
 

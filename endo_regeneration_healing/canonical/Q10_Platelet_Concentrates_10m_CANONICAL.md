@@ -38,7 +38,7 @@ Plasma rich in growth factors (PRGF) is a related product.
 ## Uses in endodontics
 
 - scaffold in revascularization, especially when bleeding cannot be provoked
-- filling of bony defects in periapical surgery, alone or with a graft.
+- addition to the surgical site in periradicular surgery. In one clinical study this reduced postoperative pain, and it may speed healing (Johnson, Fayad and Berman, 2021).
 
 ## Mode of action
 
@@ -69,6 +69,7 @@ Platelet concentrates are useful autologous alternatives to a blood clot. Superi
 
 1. Sikri VK. Regenerative endodontics. In: Essentials of endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.38.
 2. Gopikrishna V, editor. Grossman's endodontic practice. 14th ed. Wolters Kluwer; 2021. Ch.12, Regenerative endodontics.
-3. Diogenes A, Simon S, Law AS. Regenerative endodontics. In: Berman LH, Hargreaves KM, editors. Cohen's pathways of the pulp. 12th ed. St Louis: Elsevier; 2021. Ch.12.
-4. Widbiller M, Galler KM. Regenerative endodontics. In: Duncan HF, El-Karim IA, editors. Vital pulp treatment. Hoboken (NJ): Wiley Blackwell; 2024. Ch.9.
-5. Kim SG. Dental pulp regeneration. In: Jain P, editor. Current therapy in endodontics. Ames (IA): Wiley Blackwell; 2016. Ch.11.
+3. Johnson BR, Fayad MI, Berman LH. Periradicular surgery. In: Berman LH, Hargreaves KM, editors. Cohen's pathways of the pulp. 12th ed. St Louis: Elsevier; 2021. Ch.11.
+4. Diogenes A, Simon S, Law AS. Regenerative endodontics. In: Berman LH, Hargreaves KM, editors. Cohen's pathways of the pulp. 12th ed. St Louis: Elsevier; 2021. Ch.12.
+5. Widbiller M, Galler KM. Regenerative endodontics. In: Duncan HF, El-Karim IA, editors. Vital pulp treatment. Hoboken (NJ): Wiley Blackwell; 2024. Ch.9.
+6. Kim SG. Dental pulp regeneration. In: Jain P, editor. Current therapy in endodontics. Ames (IA): Wiley Blackwell; 2016. Ch.11.

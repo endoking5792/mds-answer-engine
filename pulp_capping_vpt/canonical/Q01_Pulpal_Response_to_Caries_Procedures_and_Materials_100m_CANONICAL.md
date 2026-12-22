@@ -70,7 +70,7 @@ The response begins early. Inflammatory cells can be seen beneath non-cavitated 
 
 **Neurovascular component.** Nerve sprouting and neuropeptide release accompany moderate to deep caries. With VEGF they increase vascular permeability, raise intrapulpal pressure and increase outward fluid flow, causing pain and, if sustained, irreversible damage (Tay, Messer and Schwartz, 2012).
 
-**Is inflammation harmful?** Not at low grade. Low-grade, resolving inflammation appears to favour regeneration, whereas chronic, high-grade inflammation impedes it (Duncan, Smith and Cooper, 2017). This explains why a treated deep lesion can heal and a neglected one cannot.
+**Is inflammation harmful?** Probably not at low grade. Work on bone, which Duncan, Smith and Cooper (2017) apply to the pulp, suggests that low-grade inflammation favours regeneration, whereas chronic, high-grade inflammation impedes it. This may explain why a treated deep lesion can heal and a neglected one cannot.
 
 ## 4. Response at each stage of the lesion
 
@@ -93,7 +93,7 @@ The more acute the decay, the more destructive the response (Marzouk et al, 1985
 
 ## 6. Symptoms and histology
 
-Older studies found that symptoms generally did not correlate with histology, and painless pulpitis makes up about 40% to 60% of all pulpitis (Fouad and Levin, 2021). A more recent study, cited by the same authors, found that clinical diagnosis matched histology in 96.6% of normal or reversibly inflamed pulps and 84.4% of irreversibly inflamed pulps. Absence of pain must therefore never be read as absence of disease, but careful diagnosis remains worthwhile.
+Older studies found that symptoms generally did not correlate with histology, and painless pulpitis makes up about 40% to 60% of all pulpitis (Fouad and Levin, 2021). A more recent retrospective study, cited by the same authors, found that clinical diagnosis matched histology in 96.6% of normal or reversibly inflamed pulps and 84.4% of irreversibly inflamed pulps. Absence of pain must therefore never be read as absence of disease, but careful diagnosis remains worthwhile.
 
 # B. Pulpal response to restorative procedures
 
@@ -127,8 +127,8 @@ The human study suggests that the pulp tolerates more heat than was believed. Si
 
 Air blast removes tubular fluid. Capillary forces then draw fluid outward and carry odontoblast nuclei into the tubules, the change traditionally called aspiration.
 
-- As little as 30 seconds of continuous air drying displaced nuclei and caused inflammation in human molars (Fouad and Levin, 2021).
-- The injury is usually reversible: within 7 to 30 days the displaced cells autolyse and reactionary dentin forms (Fouad and Levin, 2021).
+- As little as 30 seconds of continuous air drying displaced nuclei and caused inflammation, and even areas of necrosis, in human molars (Fouad and Levin, 2021).
+- Another study found the change transient: within 7 to 30 days the displaced cells autolyse and reactionary dentin forms (Fouad and Levin, 2021).
 - Desiccated dentin is, however, more permeable to the next irritant (Marzouk et al, 1985), and lost fluid may be replaced by harmful chemicals (Hilton and Summitt, 2013).
 
 ## 4. Depth and extent of preparation
@@ -154,7 +154,7 @@ Vibration may cause a rebound response, that is, a reaction in the pulp away fro
 
 ## 6. Crown preparation
 
-This combines a large area, great depth, heat, impression procedures, a leaking provisional and cementation. Over a mean of 14 years for crowns and 15.6 years for bridges, necrosis occurred in 15.6% of teeth with single crowns and 32.5% of bridge abutments, reaching 54.5% in anterior abutments (Fouad and Levin, 2021). Reported figures vary with the study: 10% to 15% over 10 years (Duncan, Smith and Cooper, 2017), 3% to 22% needing endodontic treatment (Hilton and Summitt, 2013), and 10% to 50% (Fouad and Levin, 2021).
+This combines a large area, great depth, heat, impression procedures, a leaking provisional and cementation. Over a mean of 14 years for crowns and 15.6 years for bridges, necrosis occurred in 15.6% of teeth with single crowns and 32.5% of bridge abutments, reaching 54.5% in anterior abutments (Fouad and Levin, 2021). Reported figures vary with the study: 10% to 15% over 10 years (Duncan, Smith and Cooper, 2017), 3% to 22% needing endodontic treatment (Hilton and Summitt, 2013), 4% to 33% (Tay, Messer and Schwartz, 2012), and 10% to 50% (Fouad and Levin, 2021).
 
 ## 7. Other operative procedures
 
@@ -197,7 +197,7 @@ The data below come from quantitative cavity studies summarised by Tay, Messer a
 | Polycarboxylate | Not listed | 81.1% |
 | Enamel bonding resin | Not listed | 48.3% |
 
-Two points emerge. At RDT between 0.5 and 3.0 mm the materials did not differ in odontoblast survival. In very deep cavities no single material is ideal: calcium hydroxide spares the odontoblasts but seals poorly, whereas RMGI seals best but is less kind to cells. This is the rationale for a small calcium hydroxide liner covered by RMGI.
+Two points emerge. At RDT between 0.5 and 3.0 mm the materials did not differ in odontoblast survival. In very deep cavities no single material is ideal: calcium hydroxide spares the odontoblasts but seals poorly, whereas RMGI seals best but is less kind to cells. This is the rationale for a small calcium hydroxide liner covered by RMGI. An RMGI liner alone is also accepted, because the inflammation beneath it did not differ from that beneath calcium hydroxide in deep human cavities (Tay, Messer and Schwartz, 2012).
 
 ## 3. Response to individual materials
 

@@ -18,7 +18,7 @@
 
 <!--LOC: g_def,g_goal1,g_goal2,g_goal3,g_scap,g_ipapc,g_edta,g_clotgf,c_foss,c_solub,c_noscap,c_chx,c_caoh,c_homing,c_homfree,v_hist,c_b1,c_b2,c_b4,c_b5,c_b6,c_b7,c_b8,c_b9,c_b10,c_fda,c_91,v_predict,pm_n1,pm_x1,pm_x2,ha_bank,pm_h1,pm_h2,pm_h3,pm_t1,se_auto,se_bank,s_ln2,s_iso,s_cult,i_gmp-->
 
-<!--CHECK-->Checked by build_audit.py: LOC keys 42, missing 0; quotes not found 0; answer body 744 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['17'].<!--/CHECK-->
+<!--CHECK-->Checked by build_audit.py: LOC keys 42, missing 0; quotes not found 0; answer body 738 words (calibration 680-800 for 20m); cited surnames not in references: none; body numbers without a locator: ['17'].<!--/CHECK-->
 
 <!--LEDGER START-->
 | # | Source (in-text citation) | Chapter file | PDF page (printed page) | Verbatim locator phrase | Status |
@@ -69,8 +69,8 @@
 
 ## Evidence and uncertainty notes
 
-- **[RECALL] / unverified:** [RECALL] in the banking note: the sequence of donor screening, transport and thaw testing, and orthodontic premolars as a source. Indian regulatory position on dental stem cell banking was left out because no source was opened; Niranjan may want to add it. Banking papers are abstract only (PMID 27837566, 20046678).
-- **Interpretation / synthesis:** the bank definition, banking steps 1, 2 and 6, premolars as a source, cost, and 'no routine dental treatment needs banked cells' are reasoning or general laboratory practice; Harty's 7e Ch.5 gives only a brief statement on banks; no book opened gives banking steps.
+- **[RECALL] / unverified:** [RECALL] in the banking note: the sequence of donor screening, transport and thaw testing. Indian regulatory position on dental stem cell banking was left out because no source was opened; Niranjan may want to add it. Banking papers are abstract only (PMID 27837566, 20046678).
+- **Interpretation / synthesis:** the bank definition, banking steps 1, 2 and 6, cost, and 'no routine dental treatment needs banked cells' are reasoning or general laboratory practice; Harty's 7e Ch.5 gives only a brief statement on banks; no book opened gives banking steps.
 - **Conflicting sources:** none that affects this answer.
 - **Numerical claims:** -196°C from Sikri p.630 area; see ledger.
 
@@ -85,6 +85,7 @@
 | Date | Answer version | Change | Audit action |
 |---|---|---|---|
 | 2026-12-23 | draft 1 | First draft and second read against the books | Locators checked with build_audit.py |
+| 2026-12-23 | second-reader review | unsourced premolar source of cells removed; banking steps 1, 2 and 6 remain [RECALL] for Niranjan | locators and build_audit re-run |
 
 ## Final audit checklist
 

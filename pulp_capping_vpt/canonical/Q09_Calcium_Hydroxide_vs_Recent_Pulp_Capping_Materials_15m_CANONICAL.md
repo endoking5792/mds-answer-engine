@@ -28,7 +28,7 @@ An agent should be antimicrobial without being toxic to the pulp, induce hard ti
 | Material | Composition | Advantages | Limitations |
 |---|---|---|---|
 | **Mineral trioxide aggregate (MTA)** | Tricalcium and dicalcium silicate with bismuth oxide | Good seal; sets in moisture; sustained alkalinity | Up to 228 minutes to set; staining; difficult handling |
-| **Biodentine** | Tricalcium silicate 80%, calcium carbonate 15%, zirconium oxide 5% | Sets in about 15 minutes; replaces dentine | Full hardening takes 85 minutes; radiopacity low (Careddu et al, 2024) or excellent (Gopikrishna, 2021) |
+| **Biodentine** | Tricalcium silicate 80%, calcium carbonate 15%, zirconium oxide 5% | Sets in about 15 minutes; replaces dentine | Setting of up to 45 minutes reported clinically (Careddu et al, 2024); full hardening takes 85 minutes; radiopacity low (Careddu et al, 2024) or excellent (Gopikrishna, 2021) |
 | **BioAggregate** | Calcium silicate with tantalum compound | No bismuth | Less clinical evidence |
 | **Premixed putties** | Ready-mixed calcium silicate | Easy placement | Setting time varies |
 | **TheraCal LC** | 45% Portland cement, 45% resin | Light-cured | Cytotoxic monomers; poorer pulpal response |
@@ -53,7 +53,7 @@ An agent should be antimicrobial without being toxic to the pulp, induce hard ti
 
 (Bogen, Dammaschke and Chandler, 2021; Dammaschke, 2024)
 
-In one comparison at three years, 85% of MTA-capped teeth survived against 52% with calcium hydroxide. Tunnel defects have, however, been reported beneath both groups (Bogen, Dammaschke and Chandler, 2021). No significant difference has been shown between the various calcium silicates (Dammaschke, 2024).
+The evidence is not unanimous: one study of young permanent molars judged MTA and calcium hydroxide comparable (Goodis et al, 2012). In another comparison at three years, however, 85% of MTA-capped teeth survived against 52% with calcium hydroxide. Tunnel defects have been reported beneath both groups (Bogen, Dammaschke and Chandler, 2021). No significant difference has been shown between the various calcium silicates (Dammaschke, 2024).
 
 ## Comment
 
@@ -73,3 +73,4 @@ Calcium hydroxide established vital pulp therapy, but its solubility and poor se
 3. Dal-Fabbro R, de Souza Araújo IJ, Bottino MC. Vital pulp treatment – material selection. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.7.
 4. Careddu R, Lappin M, Duncan HF, El-Karim IA. Vital pulp treatment modalities: pulpotomy – partial and complete. In: Duncan HF, El-Karim IA, editors. Vital Pulp Treatment. John Wiley & Sons; 2024. Ch.6.
 5. Gopikrishna V. Vital pulp therapy and apexification. In: Grossman's Endodontic Practice. 14th ed. Wolters Kluwer; 2021. Ch.11.
+6. Goodis HE, Marshall S, Tay FR, Marshall GW Jr. Repair of pulpal injury with dental materials. In: Hargreaves KM, Goodis HE, Tay FR, editors. Seltzer and Bender's Dental Pulp. 2nd ed. Quintessence; 2012. Ch.13.

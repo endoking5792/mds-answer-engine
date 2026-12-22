@@ -45,7 +45,7 @@ Vasoconstrictors reduce pulpal blood flow in experimental animals (Fouad and Lev
 
 ## 3. Desiccation
 
-Prolonged air drying, even for 30 seconds in Class V cavities, draws fluid outwards and displaces odontoblasts into the tubules. The displaced cells autolyse, and reactionary dentine forms within 7 to 30 days (Fouad and Levin, 2021). Drying alone causes no permanent damage (Duncan, Smith and Cooper, 2017), but it can make dentine more permeable to the next irritant (Marzouk et al, 1985).
+Prolonged air drying, even for 30 seconds in Class V cavities, draws fluid outwards and displaces odontoblasts into the tubules, sometimes with areas of necrosis. The displaced cells autolyse, and reactionary dentine forms within 7 to 30 days (Fouad and Levin, 2021). Duncan, Smith and Cooper (2017) hold that drying alone causes no permanent damage, but it can make dentine more permeable to the next irritant (Marzouk et al, 1985).
 
 ## 4. Depth of cutting
 
@@ -118,7 +118,7 @@ Mineral trioxide aggregate releases dentine matrix components (Tay, Messer and S
 
 ## 3. Interaction of procedure and material
 
-A material that is harmless in a shallow cavity may injure the pulp in a deep one. Between 0.5 and 3 mm RDT, the materials tested did not differ significantly in odontoblast survival. In deeper cavities, survival was 100% with calcium hydroxide but only 43.1% with RMGI (Tay, Messer and Schwartz, 2012). RMGI nevertheless sealed best against bacteria. The ideal deep-cavity restoration therefore combines a pulp-compatible lining over the deepest point with a material that seals the rest.
+A material that is harmless in a shallow cavity may injure the pulp in a deep one. Between 0.5 and 3 mm RDT, the materials tested did not differ significantly in odontoblast survival. In deeper cavities, survival was 100% with calcium hydroxide but only 43.1% with RMGI (Tay, Messer and Schwartz, 2012). RMGI nevertheless sealed best against bacteria, and as a liner in deep human cavities it caused no more inflammation than calcium hydroxide (Tay, Messer and Schwartz, 2012). The ideal deep-cavity restoration therefore combines a pulp-compatible lining over the deepest point with a material that seals the rest.
 
 ## 4. Summary comparison
 
