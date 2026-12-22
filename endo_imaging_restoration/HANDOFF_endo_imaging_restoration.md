@@ -9,6 +9,7 @@
 - [x] Q05 25m
 - [x] Q07 10m
 - [x] Q08 10m
-- [ ] Q09 Digital imaging systems (10m) (next)
+- [x] Q09 10m
+- [ ] Q10 Computed tomography (10m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
