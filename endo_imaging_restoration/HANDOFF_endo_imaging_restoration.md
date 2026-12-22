@@ -13,6 +13,7 @@
 - [x] Q06 25m
 - [x] Q10 10m
 - [x] Q11 10m
-- [ ] Q12 Imaging in restorative dentistry (10m) (next)
+- [x] Q12 10m
+- [ ] Q13 Advances in restoring root-filled teeth (100m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
