@@ -5,6 +5,8 @@ _o = lambda n: os.path.join(_T, 'Operative_and_Dental_Materials_Textbooks', n)
 F_EXTRA = {
  'yb_lit': (os.path.join(os.path.dirname(os.path.abspath(__file__)), 'audit', '_second_reader_b.md'), None, 'journal abstract notes'),
  'yb_bon': (_o('A_Clinical_Guide_to_Applied_Dental_Materials.md'), None, 'Bonsor and Pearson, 2013'),
+ 'yb_coh': (os.path.join(_T, 'Cohen_s_Pathways_of_the_Pulp_12th_edi_Louis_H_Berman_Chapterwise', '06_6_Pain_control.md'), None, 'Nusstein et al, 2021'),
+ 'yb_end': (os.path.join(_T, 'Endodontics_Principles_and_Practice_Chapterwise', '08_8_Local_Anesthesia.md'), 7, 'Reader et al, 2021'),
 }
 L = {
  # Q08
@@ -19,4 +21,14 @@ L = {
  # Q09
  'yb30': ('ana','(Divestment, Whip-Mix Corporation'), 'yb31': ('ana','is invested in a mixture of the investment and water'), 'yb32': ('ana','with a comparable composition'), 'yb33': ('bha','Special GBI (with type V die stone binder)'), 'yb34': ('bha','such as those for long-span bridges'),
  'yb35': ('ana','especially those selected for extracoronal'), 'yb36': ('ana','formulated for use in making ceramic prostheses'), 'yb37': ('bha','about 1.2% at about 850'), 'yb38': ('yb_lit','no ideal investment for it was available'), 'yb39': ('yb_lit','consistently accurate gold castings'),
+ # Q10, Q11
+ 'yb40': ('yb_coh','Profound lip numbness does not predict pulpal anesthesia'), 'yb41': ('yb_coh','the onset of pulpal anesthesia occurs within 10 to 15 minutes'), 'yb42': ('yb_coh','Pulpal anesthesia usually occurs within 3 to 5 minutes'), 'yb43': ('yb_coh','It is useful to repeat an initial injection only if'), 'yb44': ('yb_coh','Supplemental injections include the infiltration injection'),
+ 'yb45': ('yb_coh','patients with severe sulfite allergies'), 'yb46': ('yb_coh','given only after all other supplemental anesthetic techniques'), 'yb47': ('yb_coh','Application of cold or the EPT can be used to test the tooth'),
+ 'yb48': ('yb_end','in conjunction with a long buccal injection for the molars'), 'yb49': ('yb_end','even with conscious sedation, profound local anesthesia is required'),
+ 'yb50': ('rit','Bupivacaine 0.5% + epinephrine 1:200,000'), 'yb51': ('rit','necessary to prolong anesthesia by decreasing the rate'), 'yb52': ('rit','allergy is an absolute contraindication'), 'yb53': ('rit','tonic–clonic seizure activity may occur'), 'yb54': ('rit','blood pressure, heart rate and rhythm should be evaluated'), 'yb55': ('rit','to have the entry spot tissue slightly taut'),
+ 'yb56': ('rit','pain transmission through rapid movements of fluid within'), 'yb57': ('rit','by blocking the nerve pathways capable of conducting'), 'yb58': ('rit','commonly used in operative dentistry and is generally recommended'), 'yb59': ('rit','syringe and needle from the view of the patient'),
+ 'yb60': ('rit','that are dull or plugged with debris'), 'yb61': ('rit','do serve to remove it before it causes'), 'yb62': ('rit','removing excess moisture, leaving a glistening surface'), 'yb63': ('sik','Local anesthesia is not required; however'), 'yb64': ('gar','air abrasion do not need local anesthesia'), 'yb65': ('sik','Insert cord only after anesthetizing the area'),
+ 'yb66': ('rit','raising the threshold by inhalation sedation'), 'yb67': ('rit','Use of sharp needles'),
+ # Q12
+ 'yb70': ('cra','Metal dies can be made by copper-plating compound or silicone'), 'yb71': ('cra','silver forming was used to make metal dies'), 'yb72': ('cra','Silicone and polyether impressions can also be silver-formed'), 'yb73': ('cra','addition of acid to the solution produces hydrogen cyanide'), 'yb74': ('cra','finely divided copper powder is brushed'), 'yb75': ('ana','which is the cathode in the electroplating bath'), 'yb76': ('ana','Hydrocolloid impressions are extremely difficult to electroplate'), 'yb77': ('ana','excellent abrasion resistance. Detail reproduction'),
 }

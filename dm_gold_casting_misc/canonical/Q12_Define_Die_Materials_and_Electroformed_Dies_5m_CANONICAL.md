@@ -15,32 +15,33 @@ A die is a hard, accurate, positive replica of one or a few prepared teeth (Bhat
 
 ## Electroformed dies
 
-A thin metal layer is deposited on the impression by electrolysis, then backed with die stone.
+Metal is deposited on the impression by electrolysis, then backed with die stone.
 
 **Steps**
 
-1. Clean the impression and coat it with silver or graphite powder so that it conducts (**metallizing**).
-2. Make it the cathode, with a plate of the metal as the anode.
-3. Pass a low current, then wash and pour stone.
+1. Coat the impression with silver, copper or graphite powder so that it conducts (**metallizing**).
+2. Make it the cathode, with the plating metal as anode.
+3. Pass a low current, wash, pour stone and remove the impression.
 
 | | Copper | Silver |
 |---|---|---|
 | Bath | Acid copper sulphate | Alkaline silver cyanide |
 | Current | 15 to 50 mA | 5 to 10 mA |
 | Time | 8 to 10 hours | 12 to 15 hours |
-| Impression | Compound | Elastomers |
+| Impression | Compound, silicone | Polysulphide, other elastomers |
 
-(Bhat et al, 2019)
+(Bhat et al, 2019; Craig and Powers, 2002)
 
 Hydrocolloids cannot be plated.
 
-**Advantages:** hard, abrasion resistant, and reproduce a 4 µm line (Anusavice et al, 2013).
+**Advantages:** strong, abrasion resistant, fine detail (Anusavice et al, 2013).
 
-**Disadvantages:** slow, needs equipment, and slightly undersized. Acid must never touch the cyanide bath, because it releases **lethal cyanide gas**.
+**Disadvantages:** slow, needs equipment, slightly undersized. Acid releases **lethal cyanide gas** from the silver bath.
 
 They are now seldom used.
 
 ## References
 
 1. Bhat VS, Nandish BT, Jayaprakash K. Science of Dental Materials with Clinical Applications. 3rd ed. New Delhi: CBS Publishers; 2019.
-2. Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. St Louis: Elsevier Saunders; 2013.
+2. Craig RG, Powers JM, editors. Restorative Dental Materials. 11th ed. St Louis: Mosby; 2002.
+3. Anusavice KJ, Shen C, Rawls HR, editors. Phillips' Science of Dental Materials. 12th ed. St Louis: Elsevier Saunders; 2013.
