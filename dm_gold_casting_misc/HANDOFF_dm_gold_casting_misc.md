@@ -3,6 +3,7 @@
 ## Progress
 - [x] _QUESTIONS.md (14 answers planned)
 - [x] Q01 25m
-- [ ] Q02 25m (next)
+- [x] Q02 25m
+- [ ] Q03 20m (next)
 
 Same file layout and commands as cons_caries_remineralization. Shared book locators are in `locators_core.py`, journal notes in `audit/_lit_notes.md`.
