@@ -1,0 +1,23 @@
+# Locators first needed by Q20 (10m secondary caries).
+L = {
+ 'q20_def': ('kd', 'Recurrent caries is caries at the margins of restorations'),
+ 'q20_same': ('kd', 'the only difference between recurrent or secondary caries and primary caries is whether a filling is present lying adjacent to a lesion'),
+ 'q20_resid': ('kd', 'demineralized dentine that has been left behind before a filling is placed'),
+ 'q20_ging': ('kd', 'The lesions are most often at the gingival margins of restorations'),
+ 'q20_occ': ('kd', 'Margins of occlusal restorations are easier to clean'),
+ 'q20_ditch': ('kd', 'would admit the tip of a periodontal probe (over 0.4 mm)'),
+ 'q20_disc': ('kd', 'Staining around an amalgam restoration should not trigger its replacement or refurbishment'),
+ 'q20_50': ('q3sk', 'the risk for secondary caries is low'),
+ 'q20_leak': ('q3sk', 'secondary caries is marginal leakage around the restorations'),
+ 'q20_wall': ('q3sk', 'wall lesion is because of leakage at the'),
+ 'q20_outer': ('q3sk', 'The outer lesion is considered as a result of primary attack'),
+ 'q20_mic': ('q3sk', 'Lactobacilli and Actinomyces viscosus'),
+ 'q20_mjor': ('q3sk', 'amalgam showed 90% gingival caries'),
+ 'q20_radio': ('st', 'the radiolucency of CARS may be masked'),
+ 'q20_opal': ('st', 'localized opalescent area next to the restoration margins'),
+ 'q20_gifar': ('st', 'likely far below the therapeutic level essential to prevent secondary caries'),
+ 'q20_comp': ('lit4', 'a much higher risk of secondary caries; fracture risk not higher'),
+ 'q20_ge': ('lit4', 'glass ionomer v amalgam RR 0.20 (0.11 to 0.38); v composite RR 0.77 (0.39 to 1.51), similar'),
+ 'q20_rr': ('lit4', 'Secondary caries RR 2.14 (1.67 to 2.74)'),
+ 'q20_det': ('lit4', 'sensitivity 0.50 to 0.59, specificity 0.78 to 0.83'),
+}
