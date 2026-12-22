@@ -1,0 +1,60 @@
+# Infection control in dental operatory
+
+**Marks:** 10 · Short note
+
+**Answer blueprint:** Aim → routes → barriers → operatory asepsis before, during and after treatment → instruments → water and air → conclusion.
+
+**Aim.** To stop infection passing between patients, staff and the environment. **Standard precautions** apply: every patient is treated as potentially infectious, and the risk belongs to the procedure (Fenno et al, 2019).
+
+**Routes.** Aerosol and spatter, contaminated hands and surfaces, unsterile instruments, and sharps injury.
+
+**Personal protection**
+
+- Hepatitis B vaccination
+- Hand washing before gloving and after glove removal
+- New gloves and a new mask for each patient
+- Eyewear with side shields, a gown with cuffs, and a cap
+
+**Before treatment**
+
+1. Divide the operatory into clean and contaminated zones.
+2. Clean and disinfect surfaces.
+3. Cover the light handle, switches, syringe and curing light with disposable barriers.
+4. Set out sterile instruments and unit-dose materials.
+
+**During treatment**
+
+- Use a pre-treatment mouthrinse, rubber dam and high-velocity evacuation, which reduce microbial exposure (Leonard and Crawford, 2019).
+- Touch only what must be touched. Use an overglove or tongs for drawers.
+- Resheath needles with one hand only and remove burs after use.
+
+**After treatment**
+
+1. Wear utility gloves.
+2. Put sharps into a rigid, leak-proof, labelled container.
+3. Discard barriers and segregate clinical waste.
+4. Clean surfaces, then apply disinfectant. Disinfection does not work on a dirty surface and does not sterilize (Leonard and Crawford, 2019).
+5. Replace the barriers.
+
+**Instruments.** Presoak, clean ultrasonically for 5 minutes or longer, dry, pack and sterilize. The accepted methods are:
+
+- autoclave: 121°C, 15 lb, 15 minutes
+- chemiclave: 131°C, 20 lb, about 30 minutes
+- dry heat: above 160°C
+- ethylene oxide, for heat-sensitive items
+
+Check with load records, indicator strips and weekly spore tests (Leonard and Crawford, 2019). Heat sterilize handpieces after every patient.
+
+**Water and air**
+
+- Treatment water should contain fewer than 500 CFU/ml. Flush lines for 2 minutes at the start of the day and 20 to 30 seconds between patients (Fenno et al, 2019).
+- Provide about six air changes per hour (Fenno et al, 2019).
+
+**Impressions.** Rinse, disinfect, bag and label them before they go to the laboratory.
+
+**Conclusion.** Barriers, asepsis and proven sterilization form one chain. Written protocols and staff training keep it unbroken.
+
+## References
+
+1. Fenno JC, Stefanac SJ, Perry BK. Infection prevention and control in dentistry. In: Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF, editors. Oral Microbiology and Immunology. 3rd ed. Washington, DC: ASM Press; 2019. Ch.22.
+2. Leonard RH Jr, Crawford JJ. Infection control. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.4.
