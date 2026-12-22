@@ -13,6 +13,8 @@ L = {
  'z_qlf': ('dac', 'blue visible light with a wavelength of 405 nm induces fluorescence within the tooth structure'),
  'z_lat16': ('r4', '16,384'),
  'z_256': ('r4', '256'),
+ 'z_36': ('r4', '36 min/day for CCD/CMOS users'),
+ 'z_64': ('r4', '64 shades of gray'),
  'z_ai': ('lit', 'pooled sensitivity 0.94 and specificity 0.91'),
  'z_ppv': ('lit', 'positive predictive value ranged from 0.15 to 0.87'),
  'z_oct': ('lit', 'sensitivity 0.94 for OCT, near-infrared 0.58 and FOTI/DIFOTI 0.47'),
