@@ -1,3 +1,5 @@
+> **ROSELINE, CONTINUE HERE (2026-12-23):** Niranjan has handed over nine partly covered topics. Check out branch `partly-covered-answers` and follow `HANDOFF_ROSELINE_2026-12-23.md` there. Do not publish these to the site until Niranjan approves the drafts.
+
 > **NEW SESSION? (2026-11-07):** to start a topic in a fresh Claude session, paste "Read SESSION_PROMPT.md in endoking5792/mds-answer-engine and follow it. Topic: next unclaimed". `SESSION_PROMPT.md` holds the full standing method (permissions, rules, sources, checks, audit, publishing). Next unclaimed as of 2026-11-07: Dental Materials §11 Luting & Cementation Materials. tooth_bleaching (Roseline) done 2026-11-08.
 
 > **PUBLISHING MOVED (2026-11-04):** all answers from Niranjan, Medhinir and Roseline are now published to the private Answer Bank site https://mds-answer-bank.pages.dev (repo `endoking5792/mds-answer-bank`, `scripts/add_answers.py`, steps in WORKFLOW.md Rule 7 and the site repo's `PUBLISHING.md`). The claude.ai Answer Bank artifact is full and frozen at Version 65; do not publish to it.
