@@ -24,11 +24,11 @@ Composite cannot be condensed, so its contact depends on the matrix. A circumfer
 
 ## Digital and smart bands
 
-A shape memory polymer band has been designed by computer. It is inserted in a temporary shape, and warm saline or water returns it to the planned contour. In the laboratory it gave a better proximal profile than metal and sectional bands (Liu et al, 2025). It has not yet been shown to work in patients.
+A shape memory polymer band has been designed by computer. It is inserted in a temporary shape, and warm saline or water returns it to the planned contour. In the laboratory it gave a better proximal profile than metal and sectional bands (Liu et al, 2025). Clinical studies are still needed.
 
 ## Evidence
 
-- Sectional band with ring gave tighter contacts than circumferential bands in two systematic reviews of six studies each (Anantula et al, 2024; Kamble et al, 2025).
+- Sectional band with ring gave tighter contacts than other systems in two systematic reviews of six studies each (Anantula et al, 2024; Kamble et al, 2025).
 - The benefit was seen in two-surface cavities, but not in MOD cavities (Wirsching et al, 2011).
 - Trimax used with a sectional system gave the tightest contacts among the instruments tested. Tightness fell over 12 months (Abbassy et al, 2023).
 - In 62 patients, Bioclear Biofit HD scored better for contact and contour than Composi-Tight 3DXR (Volety et al, 2025).

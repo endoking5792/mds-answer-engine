@@ -60,7 +60,7 @@ A matrix is a temporary wall that replaces lost tooth structure while a plastic 
 | Light from all sides | Clear matrix, mainly for anterior teeth |
 | Closest anatomical contour | Anatomical matrix |
 
-Two systematic reviews found tighter Class II composite contacts with sectional matrices and rings than with circumferential systems (Anantula et al, 2024; Kamble et al, 2025).
+Two systematic reviews found tighter Class II composite contacts with sectional matrices and rings than with other systems (Anantula et al, 2024; Kamble et al, 2025).
 
 ## Conclusion
 
