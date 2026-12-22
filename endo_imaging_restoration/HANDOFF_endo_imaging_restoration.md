@@ -8,6 +8,7 @@
 - [x] Q04 50m
 - [x] Q05 25m
 - [x] Q07 10m
-- [ ] Q08 Recent advances in imaging technology (10m) (next)
+- [x] Q08 10m
+- [ ] Q09 Digital imaging systems (10m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
