@@ -79,7 +79,7 @@ Artificial intelligence can find facial landmarks, outline teeth and propose a s
 
 | Finding | Source |
 |---|---|
-| Automated designs were preferred to expert designs by patients in 69.7 per cent of cases, and design time was about 31 minutes against 63 | Almohareb et al, 2026; 33 patients |
+| Automated designs were rated higher by blinded prosthodontists, preferred by patients in 69.7 per cent of cases, and took about 31 minutes against 63 | Almohareb et al, 2026; 33 patients |
 | Artificial and manual designs were similar in esthetic perception | Baaj and Alangari, 2025; four articles |
 | Pooled satisfaction was 58 per cent, with high heterogeneity and publication bias | Saini et al, 2025; seven studies |
 

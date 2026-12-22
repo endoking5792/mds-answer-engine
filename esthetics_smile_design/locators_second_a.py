@@ -12,6 +12,8 @@ F_EXTRA = {
  'ya_k25': (_B + 'Textbook_of_Conservative_and_Restorative_Dentistry.md', 19, 'Sikri, 2020'),
  'ya_r3': (_B + 'Summitts_Fundamentals_of_Operative_Dentistry.md', None, 'Robbins, 2013'),
  'ya_g33': (_B + 'Esthetics_in_Dentistry_Goldstein.md', 31, 'Goldstein and Silva, 2018'),
+ 'ya_lit': (os.path.join(os.path.dirname(os.path.abspath(__file__)), 'audit', '_lit_notes_second_a.md'), None, 'journal notes (second reader a)'),
+ 'ya_g16': (_B + 'Esthetics_in_Dentistry_Goldstein.md', 11, 'Malament et al, 2018'),
 }
 L = {
  'ya1_part': ('ya_s3', 'restoration of large defects in low-stress areas when esthetics'),
@@ -83,4 +85,19 @@ L = {
  'ya4_cant': ('ya_g33', 'a 3.5° dental midline cant was easily detected'),
  'ya4_crit': ('ya_g33', 'was significantly more critical than its shifting'),
  'ya4_2mm': ('ya_g33', 'the 2 mm threshold studies used facial photographs evaluating the entire facial'),
+ # Q09 and journal rows
+ 'ya9_pms': ('ya_lit', 'restores the anterior guidance first and then mandibular occlusion plane'),
+ 'ya9_grp': ('ya_lit', 'uses group function occlusion scheme'),
+ 'ya9_eight': ('ya_lit', 'never a need for preparing more than eight teeth at a time'),
+ 'ya9_wax': ('ya_lit', 'can get distorted easily'),
+ 'ya9_disc': ('ya_lit', 'Disocclusion of 0.5 mm was achieved on the working side'),
+ 'ya9_mal': ('ya_lit', 'it cannot be used for malaligned occlusion'),
+ 'ya9_vas': ('ya_lit', 'Both expert and patient VAS ratings were significantly higher'),
+ 'ya9_mai': ('ya_lit', '0.53%(FT), 2.42%(PM), 6.11%(M)'),
+ 'ya9_ill': ('g22', 'This approach, however, may be ill advised'),
+ 'ya9_oj': ('ya_g33', 'approximately a 2 mm horizontal change'),
+ 'ya9_3mo': ('ya_g33', 'wear their temporary restorations for 3 months'),
+ 'ya9_tri': ('bar', 'can lead to unsightly interdental black triangles'),
+ 'ya9_red': ('bar', 'reduction to achieve interocclusal space would foreshorten the teeth'),
+ 'ya7_eye': ('ya_g16', 'should be erect and at your eye level'),
 }

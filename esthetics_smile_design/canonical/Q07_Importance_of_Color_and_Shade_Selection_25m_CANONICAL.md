@@ -47,7 +47,7 @@ Colour is a psychophysical sensation produced when light from a source is modifi
 ## Visual method of shade selection
 
 1. Select the shade at the start of the appointment, before isolation and preparation.
-2. Clean the tooth and place the patient upright, with the tooth at the operator's eye level.
+2. Clean the tooth and keep the patient's head erect, at the operator's eye level.
 3. Use a colour-corrected light, and look from 25 to 35 cm.
 4. Hold the tab in the same plane as the tooth. A tab in front looks lighter because it is nearer.
 5. Scan the guide quickly and remove tabs that clearly do not match. Compare the remaining few closely.
@@ -72,7 +72,7 @@ Colour difference is given as ΔE. In a review of 48 studies, more than half too
 
 - **Direct composite:** a dentin shade supplies chroma, and an enamel shade gives value and translucency.
 - **Ceramic veneers and crowns:** the target shade and the stump shade are both sent, because thin ceramic shows what lies beneath.
-- **Discoloured teeth:** bleaching first reduces the need for masking. Bonding waits at least one week.
+- **Discoloured teeth:** bleaching first reduces the need for masking. Bonding waits one to two weeks.
 - **Posterior teeth:** a slightly different shade can be useful, because it makes margins easier to identify during finishing and removal.
 
 ## Common errors

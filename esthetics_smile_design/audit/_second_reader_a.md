@@ -19,3 +19,30 @@ Every ledger row of each answer listed below was read in its place in the book, 
 - Q03: tetracycline degrees (Jordan and Boksman), inside-outside bleaching, resin infiltration steps.
 - Q04: midline cant, spontaneous against posed smile, printing, shade trends.
 - Q06: lip line frequencies and incisal display by sex (Summitt Ch.3).
+
+## Q07 to Q09
+| Answer | What changed | Basis |
+|---|---|---|
+| Q07 | Patient position sourced; bonding delay after bleaching now one to two weeks | Goldstein Ch.16, Ch.12; Sturdevant Ch.21 |
+| Q08 | Clark's guide no longer called "the first systematic approach" | Goldstein Ch.10 says only that it is among the most important historically |
+| Q09 | Pankey-Mann-Schuyler steps and the Hobo appraisal were from general knowledge. "No balancing contact" and "staged by quadrants" removed; steps, eight-teeth limit, wax distortion and the bar on malaligned teeth now sourced | Full text of Thimmappa et al 2021 (PMC8061435) |
+| Q09 | Crown lengthening "gives no interocclusal space" removed | Goldstein Ch.22 lists crown lengthening among ways to gain space |
+| Q09 | 3 mm opening gives about 2 mm overjet; 3-month trial shown against the systematic review; caution on raising the bite when posterior teeth are unworn | Goldstein Ch.33, Ch.22 |
+| Q09 | Milled composite molar failure of 2.93 per cent excludes small chips; 6.11 per cent with them, now stated | Maier abstract |
+| Q04 | Paired study row now says blinded prosthodontists also rated the automated designs higher | Almohareb abstract |
+
+## Journal records
+All 40 PubMed records cited in Q01 to Q09 were fetched again; titles and years were seen and the figures used in the answers agree with the abstracts. No PMID was wrong.
+
+## Ledger rows read
+Total before this check (sum over nine sidecars): 654 rows, 332 different locators. All 332 were read in place, except that rows shared between answers were read once.
+
+## For Niranjan to decide
+- Q09: the gnathological approach still has no textbook source. A prosthodontic text is needed.
+- Bonding after bleaching: 1 week (Sturdevant) or 2 weeks (Goldstein, Torres). Both are shown.
+- Midline tolerance: 4 mm (Hammond), 0 to 3 mm (Parrini), and 2 mm (Sikri Ch.25; Goldstein Ch.33 explains that whole-face photographs give the 2 mm figure).
+- VITA Classical hue names differ between Goldstein, Summitt and Chu (Q08 follows Goldstein).
+
+## Not done
+- Items marked [RECALL] in the sidecars that were searched for and not found remain marked.
+- For Q10 to Q19: "axial inclination increases distally" in Q12 and Q15 has the same ambiguity corrected in Q01 and Q06; Sikri Ch.25 (composition) and Summitt Ch.3 (lip line) may be useful there.

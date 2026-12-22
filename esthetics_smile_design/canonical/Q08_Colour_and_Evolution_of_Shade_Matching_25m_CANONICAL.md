@@ -18,7 +18,7 @@ Colour is a psychophysical sensation. It requires three elements: a light source
 
 | Period | Development | Significance |
 |---|---|---|
-| Early 20th century | Clark's Tooth Colour Indicator of 1931 with 60 ceramic tabs | First systematic approach to tooth colour |
+| Early 20th century | Clark's Tooth Colour Indicator of 1931 with 60 ceramic tabs | One of the most important early guides |
 | Middle period | Hayashi guide of 125 printed chips; VITA Classical of 1956 | Wide range against a simple guide that became the standard |
 | 1970s | Sproull brings colour science to dentists, 1973; CIELAB, 1976 | Three-dimensional thinking and numerical colour |
 | Early 1980s | Chromascan filter colorimeter | First instrument designed for clinical use; poor accuracy |

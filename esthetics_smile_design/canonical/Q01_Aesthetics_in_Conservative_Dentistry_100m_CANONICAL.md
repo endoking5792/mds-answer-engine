@@ -39,7 +39,7 @@ The width-to-length ratio matters more for a single tooth. Advised ratios are 0.
 
 ### Position and alignment
 
-Minor rotations can be corrected by reducing the prominent enamel and adding composite to the deficient area. Marked malposition should be treated orthodontically, because grinding teeth into line sacrifices tooth structure (Heymann and Ritter, 2019).
+Minor rotations can be corrected by reducing the prominent enamel and adding composite to the deficient area. Marked malposition needs orthodontics, because grinding teeth into line sacrifices tooth structure (Heymann and Ritter, 2019).
 
 ### Surface texture
 
@@ -117,7 +117,7 @@ The design is waxed on a model and transferred to the mouth with an index and bi
 Colour is a psychophysical sensation that needs a light source, an object and an observer. Munsell described three dimensions:
 
 - **Hue** is the name of the colour, such as red, orange or yellow.
-- **Value** is lightness on a scale from black to white. It is the dimension most readily noticed when wrong (Chu et al, 2010).
+- **Value** is lightness on a scale from black to white. Errors in it are seen most readily (Chu et al, 2010).
 - **Chroma** is the strength or intensity of the hue.
 
 Translucency, opalescence (a bluish look in reflected light) and fluorescence (mainly from dentin) also have to be copied.
