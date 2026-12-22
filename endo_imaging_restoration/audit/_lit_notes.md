@@ -37,3 +37,9 @@ Del Fabbro M, Taschieri S, Lodi G, Banfi G, Weinstein RL. Cochrane Database Syst
 Setzer FC, Kohli MR, Shah SB, Karabucak B, Kim S. J Endod 2012;38(1):1-10. doi 10.1016/j.joen.2011.09.021. PMID 22152611. Pooled success 88% without and 94% with high magnification; significant for molars, no difference for premolars or anteriors.
 <!-- PDF page 19 -->
 Kapoor A, Alagarsamy R, Lal B, et al. J Endod 2025;51(7):879-889.e2. doi 10.1016/j.joen.2025.04.010. PMID 40287086. Dynamic navigation in patients: Fourteen articles (12 case reports and 2 case series); mean follow-up 9.9 months; high initial investment and steep learning curve.
+<!-- PDF page 20 -->
+Carvalho BKG, Nolden EL, Wenning AS, et al. J Dent 2024;151:105388. doi 10.1016/j.jdent.2024.105388. PMID 39396775. AI for approximal caries on bitewings, 21 studies: pooled sensitivity 0.94 and specificity 0.91; positive predictive value ranged from 0.15 to 0.87; positive findings should be verified by dental experts.
+<!-- PDF page 21 -->
+Macey R, Walsh T, Riley P, et al. Cochrane Database Syst Rev 2021;1:CD013855. doi 10.1002/14651858.CD013855. PMID 33502759. Enamel caries: sensitivity 0.94 for OCT, near-infrared 0.58 and FOTI/DIFOTI 0.47; low certainty; OCT is not currently available to the general dental practitioner.
+<!-- PDF page 22 -->
+Revilla-Leon M, Alonso Perez-Barquero J, Barmak AB, et al. J Esthet Restor Dent 2025;37(3):727-755. doi 10.1111/jerd.13361. PMID 39663747. Intraoral scanners: reliable method for fabricating inlay and onlay restorations; impression method did not affect marginal discrepancy; accuracy for veneers remains uncertain.

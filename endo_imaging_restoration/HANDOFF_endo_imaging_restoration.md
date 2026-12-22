@@ -6,6 +6,7 @@
 - [x] Q02 75m
 - [x] Q03 50m
 - [x] Q04 50m
-- [ ] Q05 Digital diagnostic methods and CBCT (25m) (next)
+- [x] Q05 25m
+- [ ] Q06 Digital imaging systems, critical appraisal (25m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
