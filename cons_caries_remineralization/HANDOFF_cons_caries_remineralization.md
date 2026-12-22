@@ -22,7 +22,8 @@
 - [x] Q18 10m
 - [x] Q19 10m
 - [x] Q20 10m
-- [ ] Q21 diet and dental caries (next)
+- [x] Q21 10m
+- [ ] Q22 topical fluorides (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 

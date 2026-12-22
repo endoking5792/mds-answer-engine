@@ -1,0 +1,21 @@
+# Locators first needed by Q21 (10m diet and caries).
+L = {
+ 'q21_suc': ('q3om11', 'sucrose is the most cariogenic because it serves as substrate for the production of both extracellular polysaccharides and acids'),
+ 'q21_star': ('q3om11', 'combinations of starch and sugar are more cariogenic than sucrose alone'),
+ 'q21_star2': ('q3om11', 'starches on their own contribute little to the cariogenic process'),
+ 'q21_war': ('q3om11', 'when sugar was rationed or unavailable'),
+ 'q21_dur': ('q3om11', 'the fundamental problem is the duration for which sugars are present in the mouth'),
+ 'q21_hon': ('q3om11', 'it is highly cariogenic, as shown in experimental in vivo studies'),
+ 'q21_vip': ('q3sk', 'The famous Vipeholm Study was conducted on 436 adult inmates in a mental institution'),
+ 'q21_vip2': ('q3sk', 'if sugar is consumed between meals'),
+ 'q21_vip3': ('q3sk', 'if the sugar is consumed in a form that will be retained on the surfaces of the teeth'),
+ 'q21_vip4': ('q3sk', 'Upon withdrawal of sugar-rich foods, the increased caries activity rapidly disappears'),
+ 'q21_prot': ('q3sk', 'deficiency during dental development leads to smaller teeth, delayed eruption and a greater susceptibility to caries'),
+ 'q21_fat': ('q3sk', 'dietary fats have limiting effect on dental caries'),
+ 'q21_chee': ('q3om11', 'cheese is foremost among these'),
+ 'q21_irr': ('kd', 'is linked to caries is irrefutable'),
+ 'q21_xyl': ('q3om11', 'Xylitol is not readily metabolized by most bacteria'),
+ 'q21_moo': ('lit4', '64 of 78 studies found a positive association'),
+ 'q21_moo2': ('lit4', 'below 10% of energy (moderate quality) and below 5% (low quality)'),
+ 'q21_hid': ('kd', 'there is sugar ‘hidden’ in a variety of foods'),
+}
