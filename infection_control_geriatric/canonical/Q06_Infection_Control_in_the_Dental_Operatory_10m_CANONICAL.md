@@ -4,7 +4,7 @@
 
 **Answer blueprint:** Aim → routes → barriers → operatory asepsis before, during and after treatment → instruments → water and air → conclusion.
 
-**Aim.** To stop infection passing between patients, staff and the environment. **Standard precautions** apply: every patient is treated as potentially infectious, and the risk belongs to the procedure (Fenno et al, 2019).
+**Aim.** To stop infection passing between patients, staff and the environment. **Standard precautions** apply: every patient is treated as potentially infectious (Fenno et al, 2019).
 
 **Routes.** Aerosol and spatter, contaminated hands and surfaces, unsterile instruments, and sharps injury.
 
@@ -25,22 +25,22 @@
 **During treatment**
 
 - Use a pre-treatment mouthrinse, rubber dam and high-velocity evacuation, which reduce microbial exposure (Leonard and Crawford, 2019).
-- Touch only what must be touched. Use an overglove or tongs for drawers.
+- Use an overglove or tongs for drawers.
 - Resheath needles with one hand only and remove burs after use.
 
 **After treatment**
 
 1. Wear utility gloves.
 2. Put sharps into a rigid, leak-proof, labelled container.
-3. Discard barriers and segregate clinical waste.
+3. Discard barriers and segregate waste: yellow bag for soiled cotton and tissue, red bag for plastic and gloves, blue box for glass (Singh and Sroa, 2020).
 4. Clean surfaces, then apply disinfectant. Disinfection does not work on a dirty surface and does not sterilize (Leonard and Crawford, 2019).
 5. Replace the barriers.
 
-**Instruments.** Presoak, clean ultrasonically for 5 minutes or longer, dry, pack and sterilize. The accepted methods are:
+**Instruments.** Critical and semi-critical items are sterilized; non-critical items are disinfected (Singh and Sroa, 2020). Presoak, clean ultrasonically for 5 minutes or longer, dry, pack and sterilize. The accepted methods are:
 
 - autoclave: 121°C, 15 lb, 15 minutes
 - chemiclave: 131°C, 20 lb, about 30 minutes
-- dry heat: above 160°C
+- dry heat: above 160°C, 60 to 90 minutes for a medium load
 - ethylene oxide, for heat-sensitive items
 
 Check with load records, indicator strips and weekly spore tests (Leonard and Crawford, 2019). Heat sterilize handpieces after every patient.
@@ -52,9 +52,10 @@ Check with load records, indicator strips and weekly spore tests (Leonard and Cr
 
 **Impressions.** Rinse, disinfect, bag and label them before they go to the laboratory.
 
-**Conclusion.** Barriers, asepsis and proven sterilization form one chain. Written protocols and staff training keep it unbroken.
+**Conclusion.** Barriers, asepsis and proven sterilization form one chain.
 
 ## References
 
 1. Fenno JC, Stefanac SJ, Perry BK. Infection prevention and control in dentistry. In: Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF, editors. Oral Microbiology and Immunology. 3rd ed. Washington, DC: ASM Press; 2019. Ch.22.
 2. Leonard RH Jr, Crawford JJ. Infection control. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.4.
+3. Singh H, Sroa RB. Infection control. In: Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. New Delhi: Wolters Kluwer (India); 2020. Ch.9.

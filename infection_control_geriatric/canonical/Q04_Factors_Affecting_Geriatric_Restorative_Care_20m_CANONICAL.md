@@ -6,16 +6,16 @@
 
 ## 1. Introduction
 
-People are living longer and keeping more teeth, so older patients form a growing share of restorative practice. They are a mixed group. Biological age is far more important than chronological age when treatment is planned (Walls and Pretty, 2016).
+People are living longer and keeping more teeth, so older patients form a growing share of restorative practice. Biological age is far more important than chronological age when treatment is planned (Walls and Pretty, 2016).
 
 ## 2. General factors
 
 - **Functional status.** Independence, frailty or dependence decides where and how care is given.
 - **Medical disease.** Cardiovascular disease, diabetes, arthritis, osteoporosis, dementia, depression and cancer are common and affect both risk and tolerance of treatment (Eidson and Shugars, 2019).
 - **Medicines.** Older people in the community take an average of four medicines a day (Eidson and Shugars, 2019). Most patients who take three or more have reduced salivary flow (Walls and Pretty, 2016). Ask the physician about substitutes that dry the mouth less.
-- **Senses and memory.** Speak clearly, use large print and give written instructions.
+- **Senses and memory.** Speak clearly and give written instructions in large print.
 - **Dexterity.** Poor grip limits plaque control.
-- **Social and financial factors.** Transport, cost, residence and dependence on carers. Older people in residential care may have double the caries increment of those living at home (Walls and Pretty, 2016).
+- **Social and financial factors.** Transport, cost, residence and dependence on carers. Caries increment in residential care may be double that at home (Walls and Pretty, 2016).
 - **Diet.** Reduced taste, low fluid intake and soft, sugar-rich food raise the caries risk.
 
 ## 3. Oral and dental factors
@@ -24,7 +24,7 @@ People are living longer and keeping more teeth, so older patients form a growin
 |---|---|
 | Dry mouth | High caries risk; less buffering and remineralization |
 | Gingival recession | Exposed root, sensitivity, root caries |
-| Root caries | Main reason for tooth loss; margins are deep and hard to isolate |
+| Root caries | Main reason for tooth loss (Eidson and Shugars, 2019); margins hard to isolate |
 | Wear | Short crowns, exposed dentine, loss of vertical dimension |
 | Old, large restorations | Cuspal fracture and recurrent caries |
 | Reduced pulp space | Less sensitivity, less capacity for repair |
@@ -37,9 +37,9 @@ People are living longer and keeping more teeth, so older patients form a growin
 
 ## 4. Factors in the choice of treatment
 
-- **Need:** not every lesion is restored. A hard, inactive root lesion can be monitored. Invasive treatment is not always necessary unless there is major cavitation (Noack et al, 2001).
+- **Need:** not every lesion is restored. A hard, inactive root lesion can be monitored. Invasive treatment is usually needed only for major cavitation (Noack et al, 2001).
 - **Cavity design:** remove only the carious tissue, do not extend into sound dentine, and seal the surrounding early lesion (Noack et al, 2001).
-- **Material:** glass ionomer or resin-modified glass ionomer suits root lesions, a high caries rate and difficult moisture control. Composite suits visible areas that can be kept dry. Operator skill may matter more to survival than the material (Noack et al, 2001).
+- **Material:** glass ionomer or resin-modified glass ionomer suits root lesions, a high caries rate and difficult moisture control. Composite suits visible areas that can be kept dry. In patients at high caries risk, recurrent caries is at least twice as likely beside composite as beside amalgam (Eidson and Shugars, 2019). Operator skill may matter more to survival than the material (Noack et al, 2001).
 - **Technique:** atraumatic restorative treatment (ART) avoids drills and usually anaesthesia, which helps in home or residential care.
 - **Repair** of a failing restoration is often better than replacement.
 - **Strategic value:** aim for at least eight units of posterior support, counting a molar as two and a premolar as one (Walls and Pretty, 2016).
@@ -47,7 +47,7 @@ People are living longer and keeping more teeth, so older patients form a growin
 **Evidence**
 
 - In a randomized trial of 99 patients aged 65 to 90, 5-year survival was 85% for ART and 79% for conventional restorations, with no significant difference (da Mata et al, 2019). A meta-analysis of three trials found possibly higher failure with ART (Göstemeyer et al, 2019).
-- In patients with systemic disease, cervical glass ionomer and composite restorations had similar 48-month survival, 82.1% and 89.3% (Meral et al, 2025).
+- In patients with systemic disease, glass ionomer and composite in non-carious cervical lesions had similar 48-month survival, 82.1% and 89.3% (Meral et al, 2025).
 
 ## 5. Management according to dependency
 
@@ -63,16 +63,14 @@ People are living longer and keeping more teeth, so older patients form a growin
 
 ## 6. Prevention and maintenance
 
-Prevention starts while the patient is still independent.
-
 - Fluoride is the mainstay: water, toothpaste and professional application (Walls and Pretty, 2016).
 - For root caries, a review of 13 studies favoured yearly 38% silver diamine fluoride, or daily high-fluoride or 1.5% arginine toothpaste (Castelo et al, 2021). Warn about black staining with silver diamine fluoride.
 - Advise a large-handled or powered brush, diet control and xylitol gum.
-- Design cleansable margins and contours, and set recall by risk.
+- Design cleansable margins and set recall by risk.
 
 ## 7. Conclusion
 
-Geriatric restorative care is decided as much by health, function and support as by the cavity. The best plan is the simplest one that controls disease, keeps the strategic teeth and can be maintained by the patient or carer.
+Geriatric restorative care is decided as much by health, function and support as by the cavity. The best plan is the simplest one that controls disease and can be maintained by the patient or carer.
 
 ## References
 

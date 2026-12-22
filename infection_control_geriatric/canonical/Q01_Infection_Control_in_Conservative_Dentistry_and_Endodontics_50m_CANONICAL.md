@@ -6,7 +6,7 @@
 
 ## 1. Introduction and definitions
 
-Conservative and endodontic procedures combine rotary cutting, saliva, blood and very sharp instruments. Infection control is the set of measures that keeps micro-organisms from passing between patient, staff and environment. In endodontics it has a second purpose, because organisms carried into the canal can cause a new infection.
+Conservative and endodontic procedures combine rotary cutting, saliva, blood and very sharp instruments. Infection control is the set of measures that keeps micro-organisms from passing between patient, staff and environment. In endodontics it also keeps new organisms out of the canal.
 
 - **Sterilization:** destruction or removal of all living cells, spores, viruses and viroids (Fenno et al, 2019).
 - **Disinfection:** killing, inhibition or removal of organisms that may cause disease; some spores and organisms may survive (Fenno et al, 2019).
@@ -27,11 +27,11 @@ Aerosol particles stay suspended and can be breathed for hours, mists settle in 
 
 ## 3. Standard precautions
 
-All patients are treated as potential sources of infection. The risk is attached to the procedure and not to the patient, so there is one level of care for everyone (Fenno et al, 2019). Carriers often cannot be identified and may not know their own status (Weine, 2004). The Centers for Disease Control and Prevention (CDC) guideline of 2003 remains the basic dental document. It covers staff education, bloodborne pathogens, hand hygiene, protective equipment, sterilization, environmental control and waterlines (Kohn et al, 2003).
+All patients are treated as potential sources of infection. The risk lies in the procedure and not the patient, so everyone receives one level of care (Fenno et al, 2019). Carriers often cannot be identified and may not know their own status (Weine, 2004). The Centers for Disease Control and Prevention (CDC) guideline of 2003 remains the basic dental document. It covers staff education, bloodborne pathogens, hand hygiene, protective equipment, sterilization, environmental control and waterlines (Kohn et al, 2003). A CDC summary with a dental checklist followed in 2016 (Fenno et al, 2019).
 
 **Before treatment**
 
-- Take a medical history. It guides patient care but does not replace standard precautions.
+- Take a medical history. It does not replace standard precautions.
 - Postpone elective treatment during the infective period of an airborne disease (Fenno et al, 2019).
 - Immunise staff against hepatitis B, rubella and influenza (Fenno et al, 2019).
 - Keep written protocols, staff training and an incident record.
@@ -46,7 +46,7 @@ All patients are treated as potential sources of infection. The risk is attached
 - sterile gloves for surgical procedures
 - thick utility gloves for cleaning instruments and surfaces
 
-Latex can cause irritant dermatitis, delayed type IV allergy or immediate type I allergy. Nitrile is the usual alternative.
+Latex can cause irritant dermatitis, delayed type IV allergy or immediate type I allergy. Practice has therefore moved towards nitrile gloves (Fenno et al, 2019).
 
 **Mask and eyewear.** Change the mask for every patient and whenever it is moist. A mask is still needed under a face shield, because aerosol drifts behind the shield (Leonard and Crawford, 2019). Glasses need side shields and are cleaned between patients. The patient also wears eye protection.
 
@@ -58,10 +58,10 @@ Latex can cause irritant dermatitis, delayed type IV allergy or immediate type I
 
 - Do not recap with two hands. Use the one-handed scoop technique or a sheath holder.
 - Remove the bur from the handpiece when the procedure is finished (Leonard and Crawford, 2019). In a meta-analysis of 55 studies the bur was the instrument most often reported to cause percutaneous injury in dentists (Pereira et al, 2018).
-- Discard needles, blades and used files at the chairside in a rigid, leak-proof, labelled container. They should not travel to the sterilizing area (Weine, 2004).
-- Segregate blood-soaked waste, tissue and general waste, and follow local waste rules.
+- Discard needles, blades and used files at the chairside in a rigid, leak-proof, labelled container (Weine, 2004).
+- Segregate waste where it is produced. The Indian textbook of Singh and Sroa (2020) gives this colour code: yellow bag for tissue, soiled cotton and bandages; red bag for contaminated plastic and gloves; blue cardboard box for glass. Bags are filled to no more than 75%.
 
-**After an injury:** wash the area, report it, and test the source with consent. An unvaccinated worker exposed to an HBsAg-positive source receives hepatitis B immunoglobulin within 24 hours and starts the vaccine (Fenno et al, 2019). HIV prophylaxis is started promptly on medical advice and is given for 4 weeks (Fenno et al, 2019). Drug regimens change, so current national guidance is followed.
+**After an injury:** wash the wound with soap and warm water, report it, and test the source for hepatitis B, hepatitis C and HIV (Singh and Sroa, 2020), with consent. An unvaccinated worker exposed to an HBsAg-positive source receives hepatitis B immunoglobulin within 24 hours and starts the vaccine (Fenno et al, 2019). HIV prophylaxis is started promptly on medical advice and is given for 4 weeks (Fenno et al, 2019). There is no prophylaxis for hepatitis C, so the worker is monitored (Singh and Sroa, 2020). Follow current national guidance on drugs.
 
 ## 6. Reducing contamination in the operatory
 
@@ -70,11 +70,18 @@ Latex can cause irritant dermatitis, delayed type IV allergy or immediate type I
 - **Zoning:** separate clean and contaminated areas. Set out materials in unit doses before starting.
 - **Barriers:** single-use covers on the light handle, chair controls, curing light, syringe and X-ray head, changed after every patient.
 - **Surfaces that cannot be covered:** clean first, then apply fresh disinfectant and leave the surface damp. Disinfection fails on a dirty surface and does not sterilize (Leonard and Crawford, 2019).
+- **Choice of disinfectant:** diluted hypochlorite (1:10 to 1:100), iodophors and synthetic phenolics are tuberculocidal (Fenno et al, 2019). The books differ on alcohol. Leonard and Crawford (2019) rate products with 70 to 79% ethyl alcohol as the most effective on a cleaned surface, whereas Fenno et al (2019) do not recommend plain alcohol for environmental surfaces.
 - **Between patients:** discard covers and disposables, put on utility gloves, remove sharps, carry instruments in a closed container, disinfect, and re-cover.
 
 ## 7. Processing of instruments
 
-Instruments that penetrate tissue or contact mucosa are critical or semicritical. They need cleaning followed by heat or gas sterilization before reuse (Leonard and Crawford, 2019). The rule is that an instrument that can be sterilized is sterilized, and one that cannot is discarded (Gopikrishna, 2021).
+Items are grouped by risk (Singh and Sroa, 2020):
+
+- **Critical** items cut or penetrate tissue, such as burs and endodontic files. They are cleaned and sterilized.
+- **Semi-critical** items touch mucosa or saliva, such as mirrors and handpieces. They are covered, sterilized or discarded, and not merely disinfected.
+- **Non-critical** items, such as the chair and tables, are cleaned and disinfected.
+
+The rule is that an instrument that can be sterilized is sterilized, and one that cannot is discarded (Gopikrishna, 2021).
 
 **Cycle:** presoak → clean → rinse and dry → inspect → pack → sterilize → store → use. Work moves in one direction, from contaminated to sterile (Weine, 2004).
 
@@ -98,20 +105,20 @@ Glutaraldehyde needs 6 to 10 hours to kill spores and cannot process packed inst
 
 1. **Mechanical:** time, temperature and pressure for every load.
 2. **Chemical:** an indicator strip inside each pack and tape outside. A colour change shows exposure, not sterility.
-3. **Biological:** a spore test, weekly according to Leonard and Crawford (2019) and Weine (2004). Gopikrishna (2021) accepts monthly testing.
+3. **Biological:** a test with *Geobacillus stearothermophilus* spores for steam (Sikri, 2019a), weekly according to Leonard and Crawford (2019) and Weine (2004). Gopikrishna (2021) accepts monthly testing.
 4. **Records:** a dated log of strips and spore reports.
 
-Monitoring matters in practice. In 4,579 loads tested in Canada, 4.4% failed: 2.3% of steam, 4.9% of chemiclave and 7.9% of dry heat loads (McErlane et al, 1992).
+In 4,579 loads tested in Canada, 4.4% failed: 2.3% of steam, 4.9% of chemiclave and 7.9% of dry heat loads (McErlane et al, 1992).
 
 ## 9. Handpieces, waterlines and impressions
 
-- **Handpieces** are contaminated outside and inside the turbine chamber. Clean, lubricate, pack and heat sterilize them after every patient. Wiping is not enough.
-- **Waterlines** carry biofilm. Treatment water should contain fewer than 500 CFU/ml (Fenno et al, 2019). Flush for 2 minutes at the start of the day and for 20 to 30 seconds between patients. Flushing alone does not remove biofilm, so chemical treatment or an independent reservoir is also needed. Use sterile water or saline for surgery.
+- **Handpieces** are contaminated outside and inside the turbine chamber. Clean, lubricate, pack and heat sterilize them after every patient. The CDC, the American Dental Association and the Food and Drug Administration all require this (Weine, 2004). Wiping is not enough.
+- **Waterlines** carry biofilm. Treatment water should contain fewer than 500 CFU/ml (Fenno et al, 2019); Singh and Sroa (2020) quote a stricter limit of 200. Flush for 2 minutes at the start of the day and for 20 to 30 seconds between patients. Flushing alone does not remove biofilm, so chemical treatment or an independent reservoir is also needed. Use sterile water or saline for surgery (Sikri, 2019a).
 - **Impressions** are rinsed, disinfected, bagged and labelled. Tell the laboratory what has been done, because repeated disinfection should be avoided (Leonard and Crawford, 2019).
 
 ## 10. Special measures in endodontics
 
-Non-oral bacteria such as *Pseudomonas aeruginosa* and *Staphylococcus epidermidis* have been isolated from root canals, which is a clear sign of secondary infection (Rôças and Siqueira, 2022). The aseptic chain is as follows (Rôças and Siqueira, 2022):
+Non-oral bacteria such as *Pseudomonas aeruginosa* and *Staphylococcus epidermidis* have been isolated from root canals as a sign of secondary infection (Rôças and Siqueira, 2022). The aseptic chain is as follows (Rôças and Siqueira, 2022):
 
 1. Remove plaque and calculus from the tooth and its neighbours.
 2. Remove all caries and defective restorations before entering the canal.
@@ -122,19 +129,19 @@ Non-oral bacteria such as *Pseudomonas aeruginosa* and *Staphylococcus epidermid
 7. Use sterile solutions from small containers.
 8. Place a sound coronal seal between visits and at completion.
 
-**Files.** Debris collects in the flutes. Files are soaked, cleaned ultrasonically and autoclaved. They are hard to clean and they wear, so the CDC suggests considering them as single-use devices (Sikri, 2019a). The UK Department of Health advised single use as a precaution against prion transmission (Walker et al, 2007). Glass bead sterilizers treat only the working end and leave the handle contaminated (Weine, 2004). They are no longer recommended for clinical use (Gopikrishna, 2021).
+**Files.** New files are sterilized before first use unless they are supplied pre-sterilized (Gulabivala and Ng, 2014). Debris collects in the flutes. Files are soaked, cleaned ultrasonically and autoclaved. They are hard to clean and they wear, so the CDC suggests considering them as single-use devices (Sikri, 2019a). The UK Department of Health advised single use as a precaution against prion transmission (Walker et al, 2007). Its later guidance allowed reuse only on the same patient (Gulabivala and Ng, 2014). Glass bead sterilizers treat only the working end and leave the handle contaminated (Weine, 2004). They are no longer recommended for clinical use (Gopikrishna, 2021).
 
 ## 11. Evidence
 
 - High-volume evacuation is extremely effective against aerosol, but no single method gives complete cover. The dam, a rinse and evacuation should be combined (Samaranayake et al, 2021).
 - A Cochrane review found only very low certainty evidence, based on bacterial counts. No study had measured disease transmission (Kumbargere Nagraj et al, 2020).
-- In 517,234 root-treated teeth, survival was 90.3% with rubber dam and 88.8% without it (Lin et al, 2014). The difference is small, but the dam also protects the airway and the soft tissues.
+- In 517,234 root-treated teeth, survival was 90.3% with rubber dam and 88.8% without it (Lin et al, 2014). The dam also protects the airway.
 
-Much of infection control therefore rests on biological reasoning and on the seriousness of the harm prevented, not on clinical trials.
+Much of infection control therefore rests on biological reasoning, not on clinical trials.
 
 ## 12. Conclusion
 
-Infection control works as a chain: standard precautions for every patient, correct barriers, safe sharps handling, cleaning before heat sterilization, regular monitoring and written records. Endodontics adds strict asepsis inside the rubber dam. The whole team must apply every link at every visit, because one break undoes the rest.
+Infection control works as a chain: standard precautions for every patient, correct barriers, safe sharps handling, cleaning before heat sterilization, regular monitoring and written records. Endodontics adds strict asepsis inside the rubber dam. One break undoes the rest.
 
 ## References
 
@@ -143,11 +150,13 @@ Infection control works as a chain: standard precautions for every patient, corr
 3. Weine FS. Microbiology and sterilization in endodontics. In: Endodontic Therapy. 6th ed. St Louis: Mosby; 2004. Ch.13.
 4. Kohn WG, Collins AS, Cleveland JL, et al. Guidelines for infection control in dental health-care settings, 2003. MMWR Recomm Rep. 2003;52(RR-17):1-61. PMID 14685139.
 5. Pereira MC, Mello FW, Ribeiro DM, et al. Prevalence of reported percutaneous injuries on dentists: a meta-analysis. J Dent. 2018;76:9-18. PMID 29959061.
-6. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.10 Principles of endodontic treatment.
-7. McErlane B, Rosebush WJ, Waterfield JD. Assessment of the effectiveness of dental sterilizers using biological monitors. J Can Dent Assoc. 1992;58(6):481-483. PMID 1633580.
-8. Rôças IN, Siqueira JF Jr. Preventing endodontic infections. In: Siqueira JF Jr, Rôças IN, editors. Treatment of Endodontic Infections. 2nd ed. Berlin: Quintessence; 2022. Ch.10.
-9. Sikri VK. Sterilization of endodontic instruments. In: Essentials of Endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.12. (2019a)
-10. Walker JT, Dickinson J, Sutton JM, et al. Cleanability of dental instruments: implications of residual protein and risks from Creutzfeldt-Jakob disease. Br Dent J. 2007;203(7):395-401. PMID 17934424.
-11. Samaranayake LP, Fakhruddin KS, Buranawat B, et al. The efficacy of bio-aerosol reducing procedures used in dentistry: a systematic review. Acta Odontol Scand. 2021;79(1):69-80. PMID 33307917.
-12. Kumbargere Nagraj S, Eachempati P, Paisi M, et al. Interventions to reduce contaminated aerosols produced during dental procedures for preventing infectious diseases. Cochrane Database Syst Rev. 2020;10(10):CD013686. PMID 33047816.
-13. Lin PY, Huang SH, Chang HJ, et al. The effect of rubber dam usage on the survival rate of teeth receiving initial root canal treatment: a nationwide population-based study. J Endod. 2014;40(11):1733-1737. PMID 25175849.
+6. Singh H, Sroa RB. Infection control. In: Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. New Delhi: Wolters Kluwer (India); 2020. Ch.9.
+7. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.10 Principles of endodontic treatment.
+8. Sikri VK. Sterilization of endodontic instruments. In: Essentials of Endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.12. (2019a)
+9. McErlane B, Rosebush WJ, Waterfield JD. Assessment of the effectiveness of dental sterilizers using biological monitors. J Can Dent Assoc. 1992;58(6):481-483. PMID 1633580.
+10. Rôças IN, Siqueira JF Jr. Preventing endodontic infections. In: Siqueira JF Jr, Rôças IN, editors. Treatment of Endodontic Infections. 2nd ed. Berlin: Quintessence; 2022. Ch.10.
+11. Gulabivala K, Ng YL. Pre-endodontic management. In: Gulabivala K, Ng YL, editors. Endodontics. 4th ed. Edinburgh: Mosby Elsevier; 2014. Ch.6.
+12. Walker JT, Dickinson J, Sutton JM, et al. Cleanability of dental instruments: implications of residual protein and risks from Creutzfeldt-Jakob disease. Br Dent J. 2007;203(7):395-401. PMID 17934424.
+13. Samaranayake LP, Fakhruddin KS, Buranawat B, et al. The efficacy of bio-aerosol reducing procedures used in dentistry: a systematic review. Acta Odontol Scand. 2021;79(1):69-80. PMID 33307917.
+14. Kumbargere Nagraj S, Eachempati P, Paisi M, et al. Interventions to reduce contaminated aerosols produced during dental procedures for preventing infectious diseases. Cochrane Database Syst Rev. 2020;10(10):CD013686. PMID 33047816.
+15. Lin PY, Huang SH, Chang HJ, et al. The effect of rubber dam usage on the survival rate of teeth receiving initial root canal treatment: a nationwide population-based study. J Endod. 2014;40(11):1733-1737. PMID 25175849.
