@@ -12,6 +12,7 @@
 - [x] Q08 10m
 - [x] Q09 10m
 - [x] Q10 10m
-- [ ] Q11 10m (next)
+- [x] Q11 10m
+- [ ] Q12 10m (next)
 
 Same file layout and commands as cons_caries_remineralization. Shared book locators are in `locators_core.py`, journal notes in `audit/_lit_notes.md`.
