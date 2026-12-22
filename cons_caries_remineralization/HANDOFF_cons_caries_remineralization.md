@@ -13,7 +13,8 @@
 - [x] Q09 20m
 - [x] Q10 20m
 - [x] Q11 20m
-- [ ] Q12 concepts of remineralization and newer detection methods (next)
+- [x] Q12 15m
+- [ ] Q13 saliva in conservative dentistry (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
