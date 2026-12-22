@@ -94,7 +94,7 @@ Bleaching is the use of a chemical agent to oxidize the organic pigmentation of 
 3. Reduce the root filling to 1 to 2 mm apical to the clinical crown.
 4. Seal it with resin-modified glass ionomer.
 5. Place a paste of sodium perborate, leaving room for a sound temporary seal.
-6. Renew the paste weekly until the shade is slightly lighter than desired.
+6. Renew the paste weekly until the shade is satisfactory.
 7. Dress the chamber with calcium hydroxide for 2 weeks, and then restore it with composite.
 
 External cervical resorption is a potential complication in about 1 per cent of cases, and usually starts within 1 to 7 years. The cervical seal, avoidance of the thermocatalytic technique, and radiographic recall reduce the danger (Heymann and Ritter, 2019).

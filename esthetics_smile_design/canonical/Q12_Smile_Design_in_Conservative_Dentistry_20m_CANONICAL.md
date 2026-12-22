@@ -79,7 +79,7 @@ Treatment is sequenced as disease control, tooth movement and gingival correctio
 
 ## Limitations
 
-Ideal numbers are averages. A meta-analysis found no consistent support for one proportion system (Özdemir and Özdemir, 2024). A flat photograph hides thickness and occlusal movement. The patient may see the simulation as a promise, so the limits are explained and recorded.
+Ideal numbers are averages. A meta-analysis found no consistent support for one proportion system (Özdemir and Özdemir, 2024). A flat photograph hides thickness and occlusal movement. The patient may see the simulation as a promise, so its limits are explained before treatment and recorded in the notes.
 
 Occlusion must not be sacrificed. A lengthened incisor that interferes in protrusion will chip, however good it looks.
 

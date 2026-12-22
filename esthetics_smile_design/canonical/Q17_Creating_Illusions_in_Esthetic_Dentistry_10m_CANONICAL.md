@@ -49,7 +49,7 @@ Goldstein et al (2018a) group the techniques as shaping and contouring, arrangem
 
 ## Limitations
 
-Illusion cannot hide a gross discrepancy. Overcontouring for the sake of appearance harms the gingiva, and altered contacts must still prevent food impaction. Orthodontics is preferred for large spaces.
+Illusion cannot hide a gross discrepancy. Overcontouring for the sake of appearance harms the gingiva, and altered contacts must still prevent food impaction.
 
 ## Conclusion
 

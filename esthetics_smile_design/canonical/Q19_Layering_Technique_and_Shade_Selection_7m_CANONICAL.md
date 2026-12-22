@@ -6,7 +6,7 @@
 
 - Select at the start of the visit, on a clean, moist tooth, before isolation.
 - Use light of 5500 to 6500 K, and look for 5 to 7 seconds from 25 to 35 cm.
-- Choose value first, then chroma and hue (Ontiveros and Paravina, 2019).
+- Choose value, chroma, then hue (Ontiveros and Paravina, 2019).
 - Select dentin shade from the cervical or middle third, and enamel shade from the incisal third.
 - Cure small pieces of the actual composites on the unetched tooth, and check them under two lights.
 
@@ -37,7 +37,7 @@
 
 ## Conclusion
 
-Accurate shade mapping tells the operator what to place, and controlled layer thickness decides whether it looks natural.
+Accurate shade mapping and controlled layer thickness decide whether the result looks natural.
 
 ## References
 

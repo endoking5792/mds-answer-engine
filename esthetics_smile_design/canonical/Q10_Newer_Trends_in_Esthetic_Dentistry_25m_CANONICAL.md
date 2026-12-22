@@ -56,7 +56,7 @@ A review of 15 laboratory studies found that multi-shade composites matched bett
 
 ## 7. Trends in fabrication
 
-*Computer-aided design and manufacture.* The Duret concept of 1973 led to the first CEREC chairside system in 1985. Present systems record, design and mill an esthetic restoration in one appointment (Fasbinder and Neiva, 2019).
+*Computer-aided design and manufacture.* Duret described a chairside system in 1973, and the CEREC system followed in 1985. Present systems record, design and mill an esthetic restoration in one appointment (Fasbinder and Neiva, 2019).
 
 *Three-dimensional printing.* It is valuable for models, guides, mock-ups and provisional restorations. Printed veneers are accurate, but printed resins stain (Alghauli and Alqutaibi, 2024). Printed composite veneers were also the weakest group in a laboratory fatigue test (Rojas-Rueda et al, 2026).
 
