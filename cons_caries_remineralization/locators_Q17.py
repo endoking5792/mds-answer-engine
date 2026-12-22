@@ -1,7 +1,7 @@
 # Locators first needed by Q17 (10m chemomechanical caries removal). q17mt = Mount 3rd ed Ch.8.
 import os
 F_EXTRA = {
- 'q17mt': (os.path.join(os.environ.get('MDS_TEXTBOOKS', os.path.expanduser('~/mds-textbooks/')), 'Operative_and_Dental_Materials_Textbooks', 'Preservation_and_Restoration_of_Tooth_Structure_Mount.md'), 16, 'Mount Ch.8'),
+ 'q17mt': (os.path.join(os.environ.get('MDS_TEXTBOOKS', os.path.expanduser('~/mds-textbooks/')), 'Operative_and_Dental_Materials_Textbooks', 'Preservation_and_Restoration_of_Tooth_Structure_Mount.md'), 16, 'Mount, Walsh and Brostek, 2016'),
 }
 L = {
  'q17_early': ('q3sk', 'Earlier authors used 5.0% sodium hypochlorite to soften carious lesions'),
