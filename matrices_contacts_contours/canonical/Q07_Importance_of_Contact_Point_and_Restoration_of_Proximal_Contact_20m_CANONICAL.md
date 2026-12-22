@@ -31,7 +31,7 @@ The link with periodontal disease is mainly through food impaction. In one study
 |---|---|
 | Open or weak | Food impaction, drifting, change in occlusion, tissue damage |
 | Too broad | Wide col, reduced embrasures, plaque retention |
-| Too narrow | Food is forced past it vertically and horizontally |
+| Too narrow | Food is forced onto the col |
 | Too occlusal | Flattened ridge; food fills the space below |
 | Too gingival | Stringy food packs above it; pressure on the papilla |
 

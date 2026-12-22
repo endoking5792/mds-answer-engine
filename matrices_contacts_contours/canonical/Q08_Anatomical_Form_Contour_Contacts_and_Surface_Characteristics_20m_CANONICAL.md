@@ -39,7 +39,7 @@ A proper contact prevents food impaction, protects the papilla and keeps the arc
 |---|---|
 | Open | Food impaction, drifting |
 | Broad | Larger col and smaller embrasures |
-| Narrow | Food forced past the contact |
+| Narrow | Food forced onto the col |
 | High | Flat ridge |
 | Low | Pressure on the papilla |
 

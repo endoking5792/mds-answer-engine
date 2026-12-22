@@ -44,7 +44,7 @@ Evidence on open contacts is mixed. A study of 40 men linked them to food impact
 | Contact too low | Pressure on the papilla |
 | Uneven marginal ridges | Teeth are driven apart and food is wedged |
 | Overcontour | Plaque retention and chronic gingivitis |
-| Undercontour | Possible gingival injury; Marzouk et al (n.d.) found no apparent hazard |
+| Undercontour | Possible gingival injury; one chapter of Marzouk et al (n.d.) reports no hazard |
 
 Overcontour is the more serious error (Boushell and Sturdevant, 2019).
 
