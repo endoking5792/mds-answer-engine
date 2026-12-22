@@ -30,7 +30,7 @@ Question bank: `Question Paper Bank/*_MASTER_REPOSITORY.md` in the Vault repo. T
 | `cons_caries_remineralization` | 25 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25) | checked 859 missing 0 | clean on 25; look at: none | own-session review done 2026-12-23; Niranjan review next |
 | `endo_imaging_restoration` | 18 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18) | checked 413 missing 0 | clean on 18; look at: none | own-session review done 2026-12-23; Niranjan review next |
 | `matrices_contacts_contours` | 17 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17) | checked 278 missing 0 | clean on 17; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `esthetics_smile_design` | 2 (Q01, Q02) | checked 378 missing 0 | clean on 2; look at: none | Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19 |
+| `esthetics_smile_design` | 3 (Q01, Q02, Q03) | checked 383 missing 0 | clean on 3; look at: none | Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19 |
 | All other topics below | 0 | - | - | not started |
 
 These drafts have not been reviewed by Niranjan or by a second reader. "Clean" means the script found every quoted phrase and matched every citation; it does not prove every statement.

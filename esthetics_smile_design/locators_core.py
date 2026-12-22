@@ -377,4 +377,9 @@ L = {
  'h_sand': ('huh', 'restoration must receive sandblasting (air abrasion)'),
  'h_cents': ('huh', 'laminates of  both central incisors are simultaneously'),
  'h_fin': ('huh', 'The canine disocclusion guide'),
+ 'v_spot': ('s21', '2-mm circle of enamel should be etched on the'),
+ 'v_ptr': ('s21', 'Because of the more translucent nature of pressed ce'),
+ 'v_pfit': ('s21', 'of pressed veneers are the same as for etched por'),
+ 'm_dry': ('s21', 'exaggerates the appearance of white spots and makes'),
+ 'b_white': ('s21', 'ment, but white fluorosis stains may not be resolved ef'),
 }
