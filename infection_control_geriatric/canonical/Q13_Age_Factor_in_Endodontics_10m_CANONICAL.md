@@ -4,7 +4,7 @@
 
 **Answer blueprint:** Introduction → young and old compared → diagnosis → treatment → prognosis → conclusion.
 
-**Introduction.** Age alters the pulp, the canal and the patient. It changes technique more than success.
+**Introduction.** Age changes technique more than success.
 
 **Young and old compared**
 
@@ -34,12 +34,12 @@ Caries or restorations can also "age" a young pulp early (Walton, 2002).
 
 *Older teeth*
 
-- Pulp capping is less successful (Sikri, 2019b).
+- Pulp capping is said to be less successful (Sikri, 2019b), but pooled data on direct capping show no effect of age (Ng and Gulabivala, 2021).
 - Access is the main difficulty. Measure the depth, use magnification and ultrasonic tips, and avoid perforating the chamber floor.
 - Use small files, lubricant and early flaring.
 - The constriction may be 0.5 to 2.5 mm from the radiographic apex (Gorduysus, 2025).
 - Avoid heavy condensation.
-- Allow for medical history, medicines and posture.
+- Allow for medical history.
 
 **Effect on prognosis**
 
@@ -47,7 +47,7 @@ Caries or restorations can also "age" a young pulp early (Walton, 2002).
 - Healing speed is disputed. Gorduysus (2025) allows up to 2 years for healing that takes 6 months in an adolescent; Walton (2002) finds little difference.
 - Canals that cannot be negotiated and leaking large restorations lower success (Walton, 2002). So do apical periodontitis, a poor root filling and diabetes (Levy et al, 2019).
 
-**Conclusion.** In the young, keep the pulp alive and complete the root. In the old, find and clean a narrow canal. Age alone is not a contraindication.
+**Conclusion.** In the young, keep the pulp alive; in the old, find and clean a narrow canal. Age alone is not a contraindication.
 
 ## References
 
@@ -56,5 +56,6 @@ Caries or restorations can also "age" a young pulp early (Walton, 2002).
 3. Pitt Ford TR, Shabahang S. Management of incompletely formed roots. In: Walton RE, Torabinejad M, editors. Principles and Practice of Endodontics. 3rd ed. Philadelphia: WB Saunders; 2002. Ch.22.
 4. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.12 Regenerative endodontics.
 5. Sikri VK. Geriatric endodontics. In: Essentials of Endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.29. (2019b)
-6. Gorduysus MO. Endodontics in geriatric patient. In: Jain PR, editor. Common Complications in Endodontics. Cham: Springer Nature Switzerland; 2025. Ch.12.
-7. Shakiba B, Hamedy R, Pak JG, et al. Influence of increased patient age on longitudinal outcomes of root canal treatment: a systematic review. Gerodontology. 2017;34(1):101-109. PMID 27198169.
+6. Ng YL, Gulabivala K. Evaluation of outcomes. In: Berman LH, Hargreaves KM, Rotstein I, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.17.
+7. Gorduysus MO. Endodontics in geriatric patient. In: Jain PR, editor. Common Complications in Endodontics. Cham: Springer Nature Switzerland; 2025. Ch.12.
+8. Shakiba B, Hamedy R, Pak JG, et al. Influence of increased patient age on longitudinal outcomes of root canal treatment: a systematic review. Gerodontology. 2017;34(1):101-109. PMID 27198169.

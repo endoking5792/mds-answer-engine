@@ -40,7 +40,7 @@ There are few medical contraindications to root canal treatment (Gorduysus, 2025
 - **Symptoms** are often mild or absent. Many older patients are stoic, so pathosis must be looked for (Walton, 2002).
 - **Pulp tests:** test slowly, with more than one stimulus. A negative result does not prove necrosis. Electric testing is avoided with pacemakers (Gorduysus, 2025), although Walton (2002) thinks malfunction unlikely.
 - **Test cavity:** less useful, because dentine is poorly innervated.
-- **Discoloration** of one tooth may mean pulp death or only ageing.
+- **Discoloration** may mean pulp death or only ageing.
 - **Radiographs:** use film holders or small sensors. Take angled and bitewing views to judge chamber depth. A canal that disappears in mid-root may have divided and not calcified (Gorduysus, 2025). A pulp space is present even when it cannot be seen (Walton, 2002). CBCT is justified in severe calcification.
 - **Differential diagnosis:** periodontal disease, cracked tooth, temporomandibular disorder, neuralgia, herpes zoster and jaw tumours.
 
@@ -76,11 +76,11 @@ One longer visit suits a patient who depends on others for transport. Short visi
 
 ## 7. Outcome
 
-In a systematic review of 24 studies and over 17,430 teeth, increasing age did not reduce the success or survival of root canal treatment (Shakiba et al, 2017). Healing may take longer, so a lesion may need up to 2 years of recall (Gorduysus, 2025). Outcome depends on preoperative apical periodontitis, quality of the filling and the coronal restoration (Levy et al, 2019).
+In a systematic review of 24 studies and over 17,430 teeth, increasing age did not reduce the success or survival of root canal treatment (Shakiba et al, 2017). Healing speed is disputed: Gorduysus (2025) allows up to 2 years of recall, whereas Walton (2002) finds little difference. Outcome depends on preoperative apical periodontitis, quality of the filling and the coronal restoration (Levy et al, 2019).
 
 ## 8. Conclusion
 
-The biology of healing is much the same in old and young patients. What changes is the difficulty of diagnosis, access and patient management. With unhurried care, endodontic treatment is justified at any age.
+The biology of healing is much the same in old and young patients. What changes is the difficulty of diagnosis, access and patient management. Endodontic treatment is justified at any age.
 
 ## References
 

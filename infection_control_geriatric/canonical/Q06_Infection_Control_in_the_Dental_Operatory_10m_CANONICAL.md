@@ -40,17 +40,17 @@
 
 - autoclave: 121°C, 15 lb, 15 minutes
 - chemiclave: 131°C, 20 lb, about 30 minutes
-- dry heat: above 160°C, 60 to 90 minutes for a medium load
+- dry heat: 168 to 174°C, 60 to 90 minutes for a medium load
 - ethylene oxide, for heat-sensitive items
 
-Check with load records, indicator strips and weekly spore tests (Leonard and Crawford, 2019). Heat sterilize handpieces after every patient.
+Check with load records, indicator strips and spore tests, weekly (Leonard and Crawford, 2019) or monthly (Gopikrishna, 2021). Heat sterilize handpieces after every patient.
 
 **Water and air**
 
-- Treatment water should contain fewer than 500 CFU/ml. Flush lines for 2 minutes at the start of the day and 20 to 30 seconds between patients (Fenno et al, 2019).
+- Treatment water: fewer than 500 CFU/ml, or 200 (Singh and Sroa, 2020). Flush lines for 2 minutes at the start of the day and 20 to 30 seconds between patients (Fenno et al, 2019).
 - Provide about six air changes per hour (Fenno et al, 2019).
 
-**Impressions.** Rinse, disinfect, bag and label them before they go to the laboratory.
+**Impressions.** Rinse, disinfect, bag and label.
 
 **Conclusion.** Barriers, asepsis and proven sterilization form one chain.
 
@@ -59,3 +59,4 @@ Check with load records, indicator strips and weekly spore tests (Leonard and Cr
 1. Fenno JC, Stefanac SJ, Perry BK. Infection prevention and control in dentistry. In: Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF, editors. Oral Microbiology and Immunology. 3rd ed. Washington, DC: ASM Press; 2019. Ch.22.
 2. Leonard RH Jr, Crawford JJ. Infection control. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.4.
 3. Singh H, Sroa RB. Infection control. In: Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. New Delhi: Wolters Kluwer (India); 2020. Ch.9.
+4. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.10 Principles of endodontic treatment.

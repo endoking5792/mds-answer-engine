@@ -24,13 +24,13 @@
 - Keep sterile solutions in small containers, since large open bottles become contaminated.
 - Immerse gutta-percha cones in 2.5 to 5% sodium hypochlorite for 1 minute.
 
-**Instrument processing.** New files are sterilized before first use unless supplied pre-sterilized (Gulabivala and Ng, 2014). Presoak, clean ultrasonically, dry, pack and autoclave. Files are difficult to clean, and the CDC suggests considering them as single-use devices (Sikri, 2019a). Glass bead or hot salt sterilizers are no longer recommended (Gopikrishna, 2021).
+**Instrument processing.** New files are sterilized before first use unless supplied pre-sterilized (Gulabivala and Ng, 2014). Presoak, clean ultrasonically, dry, pack and autoclave. Files are difficult to clean, and the CDC suggests considering them as single-use devices (Sikri, 2019a). Gopikrishna (2021) no longer recommends glass bead or hot salt sterilizers; Singh and Sroa (2020) still call them indispensable.
 
 **Coronal seal.** Place a sound temporary restoration between visits and a permanent one early, to prevent reinfection by saliva.
 
 **Surgical endodontics.** Use sterile gloves, instruments that are sterile at the point of use, and sterile water or saline (Sikri, 2019a).
 
-**Conclusion.** Endodontic asepsis has two aims: to keep new organisms out of the canal and to protect the people in the room.
+**Conclusion.** Endodontic asepsis keeps new organisms out of the canal and protects everyone in the room.
 
 ## References
 
@@ -39,3 +39,4 @@
 3. Gulabivala K, Ng YL. Pre-endodontic management. In: Gulabivala K, Ng YL, editors. Endodontics. 4th ed. Edinburgh: Mosby Elsevier; 2014. Ch.6.
 4. Sikri VK. Sterilization of endodontic instruments. In: Essentials of Endodontics. 2nd ed. New Delhi: CBS Publishers; 2019. Ch.12. (2019a)
 5. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.10 Principles of endodontic treatment.
+6. Singh H, Sroa RB. Infection control. In: Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. New Delhi: Wolters Kluwer (India); 2020. Ch.9.

@@ -31,7 +31,7 @@ All patients are treated as potential sources of infection. The risk lies in the
 
 **Before treatment**
 
-- Take a medical history. It does not replace standard precautions.
+- Take a medical history, but do not rely on it.
 - Postpone elective treatment during the infective period of an airborne disease (Fenno et al, 2019).
 - Immunise staff against hepatitis B, rubella and influenza (Fenno et al, 2019).
 - Keep written protocols, staff training and an incident record.
@@ -46,7 +46,7 @@ All patients are treated as potential sources of infection. The risk lies in the
 - sterile gloves for surgical procedures
 - thick utility gloves for cleaning instruments and surfaces
 
-Latex can cause irritant dermatitis, delayed type IV allergy or immediate type I allergy. Practice has therefore moved towards nitrile gloves (Fenno et al, 2019).
+Latex can cause irritant dermatitis, delayed type IV allergy or immediate type I allergy. Practice has moved towards nitrile gloves (Fenno et al, 2019).
 
 **Mask and eyewear.** Change the mask for every patient and whenever it is moist. A mask is still needed under a face shield, because aerosol drifts behind the shield (Leonard and Crawford, 2019). Glasses need side shields and are cleaned between patients. The patient also wears eye protection.
 
@@ -61,7 +61,7 @@ Latex can cause irritant dermatitis, delayed type IV allergy or immediate type I
 - Discard needles, blades and used files at the chairside in a rigid, leak-proof, labelled container (Weine, 2004).
 - Segregate waste where it is produced. The Indian textbook of Singh and Sroa (2020) gives this colour code: yellow bag for tissue, soiled cotton and bandages; red bag for contaminated plastic and gloves; blue cardboard box for glass. Bags are filled to no more than 75%.
 
-**After an injury:** wash the wound with soap and warm water, report it, and test the source for hepatitis B, hepatitis C and HIV (Singh and Sroa, 2020), with consent. An unvaccinated worker exposed to an HBsAg-positive source receives hepatitis B immunoglobulin within 24 hours and starts the vaccine (Fenno et al, 2019). HIV prophylaxis is started promptly on medical advice and is given for 4 weeks (Fenno et al, 2019). There is no prophylaxis for hepatitis C, so the worker is monitored (Singh and Sroa, 2020). Follow current national guidance on drugs.
+**After an injury:** wash the wound with soap and warm water, report it, and test the source for hepatitis B, hepatitis C and HIV (Singh and Sroa, 2020), with consent. An unvaccinated worker exposed to an HBsAg-positive source receives hepatitis B immunoglobulin within 24 hours and starts the vaccine (Fenno et al, 2019). HIV prophylaxis is ideally started within an hour (Singh and Sroa, 2020) and is given for 4 weeks (Fenno et al, 2019). There is no prophylaxis for hepatitis C, so the worker is monitored (Singh and Sroa, 2020). Follow current national guidance.
 
 ## 6. Reducing contamination in the operatory
 
@@ -97,7 +97,7 @@ The rule is that an instrument that can be sterilized is sterilized, and one tha
 | Rapid dry heat | 190°C, 6 min unwrapped, 12 min wrapped | Fast | Needs careful calibration |
 | Ethylene oxide | Several hours below 100°C | Suits delicate items | Toxic; aeration for 24 h or more |
 
-The cycles are those of Leonard and Crawford (2019). Fenno et al (2019) give a shorter steam cycle of 3 minutes at 134 to 137°C, so the manufacturer's validated cycle should be used.
+The cycles are those of Leonard and Crawford (2019). Fenno et al (2019) give a shorter steam cycle of 3 minutes at 134 to 137°C, so follow the manufacturer's validated cycle. For dry heat, Singh and Sroa (2020) give 160°C for 1 hour, 2 hours being safer.
 
 Glutaraldehyde needs 6 to 10 hours to kill spores and cannot process packed instruments (Leonard and Crawford, 2019). It is kept for heat-sensitive items only.
 
@@ -129,7 +129,7 @@ Non-oral bacteria such as *Pseudomonas aeruginosa* and *Staphylococcus epidermid
 7. Use sterile solutions from small containers.
 8. Place a sound coronal seal between visits and at completion.
 
-**Files.** New files are sterilized before first use unless they are supplied pre-sterilized (Gulabivala and Ng, 2014). Debris collects in the flutes. Files are soaked, cleaned ultrasonically and autoclaved. They are hard to clean and they wear, so the CDC suggests considering them as single-use devices (Sikri, 2019a). The UK Department of Health advised single use as a precaution against prion transmission (Walker et al, 2007). Its later guidance allowed reuse only on the same patient (Gulabivala and Ng, 2014). Glass bead sterilizers treat only the working end and leave the handle contaminated (Weine, 2004). They are no longer recommended for clinical use (Gopikrishna, 2021).
+**Files.** New files are sterilized before first use unless they are supplied pre-sterilized (Gulabivala and Ng, 2014). Debris collects in the flutes. Files are soaked, cleaned ultrasonically and autoclaved. They are hard to clean and they wear, so the CDC suggests considering them as single-use devices (Sikri, 2019a). The UK Department of Health advised single use as a precaution against prion transmission (Walker et al, 2007). Its later guidance allowed reuse only on the same patient (Gulabivala and Ng, 2014). Glass bead sterilizers treat only the working end and leave the handle contaminated (Weine, 2004). Gopikrishna (2021) no longer recommends them, although Singh and Sroa (2020) call them indispensable.
 
 ## 11. Evidence
 
@@ -137,11 +137,9 @@ Non-oral bacteria such as *Pseudomonas aeruginosa* and *Staphylococcus epidermid
 - A Cochrane review found only very low certainty evidence, based on bacterial counts. No study had measured disease transmission (Kumbargere Nagraj et al, 2020).
 - In 517,234 root-treated teeth, survival was 90.3% with rubber dam and 88.8% without it (Lin et al, 2014). The dam also protects the airway.
 
-Much of infection control therefore rests on biological reasoning, not on clinical trials.
-
 ## 12. Conclusion
 
-Infection control works as a chain: standard precautions for every patient, correct barriers, safe sharps handling, cleaning before heat sterilization, regular monitoring and written records. Endodontics adds strict asepsis inside the rubber dam. One break undoes the rest.
+Infection control works as a chain: standard precautions for every patient, correct barriers, safe sharps handling, cleaning before heat sterilization, regular monitoring and written records. Endodontics adds strict asepsis inside the rubber dam.
 
 ## References
 

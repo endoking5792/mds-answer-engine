@@ -6,7 +6,7 @@
 
 ## 1. Aim and principle
 
-Infection control aims to prevent the passage of infection between patients, staff and the environment. It is based on **standard precautions**: every patient is treated as a possible source of infection, and precautions follow the risk of the procedure (Fenno et al, 2019).
+Infection control aims to prevent the passage of infection between patients, staff and the environment. It rests on **standard precautions**: every patient is a possible source of infection, and the procedure decides the precautions (Fenno et al, 2019).
 
 ## 2. Why conservative dentistry carries risk
 
@@ -49,7 +49,7 @@ Mask and eyewear go on before hand washing and gloving. Gloves come off first (L
 **Critical** items (burs, cutting instruments) and **semi-critical** items (mirrors, matrix retainers, clamps, handpieces) must be cleaned and heat sterilized. **Non-critical** items, such as the chair, are cleaned and disinfected (Singh and Sroa, 2020).
 
 1. **Presoak**, so that blood and cement do not dry on.
-2. **Clean** in an ultrasonic bath for 5 minutes or longer. This is safer and more effective than hand scrubbing.
+2. **Clean** in an ultrasonic bath for 5 minutes or longer. It is safer than scrubbing.
 3. **Rinse, dry and inspect.**
 4. **Pack** in pouches or perforated cassettes.
 5. **Sterilize.**
@@ -59,7 +59,7 @@ Mask and eyewear go on before hand washing and gloving. Gloves come off first (L
 |---|---|---|
 | Autoclave | 121°C, 15 lb, 15 min; 134°C, 30 lb, 7 min wrapped | Routine method; rusts carbon steel |
 | Chemiclave | 131°C, 20 lb, about 30 min | Carbon steel burs and pliers |
-| Dry heat | 160°C or more; 60 to 90 min for a medium load | Cutting instruments; keeps edges sharp |
+| Dry heat | 168 to 174°C; 60 to 90 min for a medium load | Cutting instruments; keeps edges sharp |
 | Ethylene oxide | Hours, plus aeration of 24 h or more | Heat-sensitive items |
 
 Carbon steel burs can be protected in the autoclave with 2% sodium nitrite. Single-use items such as suction tips, polishing cups and needles are discarded.
@@ -68,13 +68,13 @@ Carbon steel burs can be protected in the autoclave with 2% sodium nitrite. Sing
 
 - **Mechanical:** record time, temperature and pressure of each load.
 - **Chemical:** strip inside and tape outside each pack.
-- **Biological:** spore test, weekly.
+- **Biological:** spore test, weekly (Leonard and Crawford, 2019) or monthly (Gopikrishna, 2021).
 - **Log:** keep dated records.
 
 ## 8. Special items
 
 - **Handpieces:** flush, clean, lubricate, pack and heat sterilize after every patient.
-- **Waterlines:** fewer than 500 CFU/ml. Flush for 2 minutes at the start of the day and 20 to 30 seconds between patients (Fenno et al, 2019). Biofilm also needs chemical treatment.
+- **Waterlines:** fewer than 500 CFU/ml, or 200 according to Singh and Sroa (2020). Flush for 2 minutes at the start of the day and 20 to 30 seconds between patients (Fenno et al, 2019). Biofilm also needs chemical treatment.
 - **Impressions:** rinse, disinfect, bag and label. Stock trays are used once only (Leonard and Crawford, 2019).
 - **Curing light, shade guide and composite syringe:** cover or disinfect, and dispense composite before treatment starts.
 
@@ -88,3 +88,4 @@ Infection control in conservative dentistry rests on four habits: treat all pati
 2. Leonard RH Jr, Crawford JJ. Infection control. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.4.
 3. Singh H, Sroa RB. Infection control. In: Singh H. Essentials of Preclinical Conservative Dentistry. 2nd ed. New Delhi: Wolters Kluwer (India); 2020. Ch.9.
 4. Samaranayake LP, Fakhruddin KS, Buranawat B, et al. The efficacy of bio-aerosol reducing procedures used in dentistry: a systematic review. Acta Odontol Scand. 2021;79(1):69-80. PMID 33307917.
+5. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.10 Principles of endodontic treatment.

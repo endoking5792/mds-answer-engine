@@ -91,3 +91,9 @@ L = {
  # journal
  'yb_nsp': ('yblit', 'employee input, and a sharps injury log'),
 }
+# reconciliation of the two readers (2026-12-23)
+L.update({
+ 'yb_tet': ('ybsin', 'Spores of non-toxic strain of Clostridium tetani are used'),
+ 'yb_stm': ('ybsin', '106 spores of Bacillus stearothermophilus'),
+ 'yb_dry': ('ybsin', 'A holding period of 160°C for 1 hour is used'),
+})

@@ -22,11 +22,11 @@ Heating-up time is extra.
 
 **Disadvantages**
 
-- Rusts carbon steel. Burs can be protected with 2% sodium nitrite.
+- Rusts carbon steel; 2% sodium nitrite protects burs.
 - Damages plastics and rubber.
-- May leave packs wet.
+- Wet packs.
 
-**Monitoring.** Record time, temperature and pressure. Use a chemical strip in each pack and a weekly *Geobacillus stearothermophilus* spore test.
+**Monitoring.** Record time, temperature and pressure. Use a chemical strip in each pack and a *Geobacillus stearothermophilus* spore test, weekly (Weine, 2004) or monthly (Gopikrishna, 2021).
 
 **Evidence.** In Norway in 1996, 1.8% of steam autoclaves failed spore tests, against 12.8% of dry heat ovens (Skaug et al, 1999).
 
@@ -36,4 +36,5 @@ Heating-up time is extra.
 2. Leonard RH Jr, Crawford JJ. Infection control. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.4.
 3. Weine FS. Microbiology and sterilization in endodontics. In: Endodontic Therapy. 6th ed. St Louis: Mosby; 2004. Ch.13.
 4. Fenno JC, Stefanac SJ, Perry BK. Infection prevention and control in dentistry. In: Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF, editors. Oral Microbiology and Immunology. 3rd ed. Washington, DC: ASM Press; 2019. Ch.22.
-5. Skaug N, Lingaas E, Nielsen O, et al. Biological monitoring of sterilizers and sterilization failures in Norwegian dental offices in 1985 and 1996. Acta Odontol Scand. 1999;57(4):175-180. PMID 10540925.
+5. Gopikrishna V, editor. Grossman's Endodontic Practice. 14th ed. New Delhi: Wolters Kluwer; 2021. Ch.10 Principles of endodontic treatment.
+6. Skaug N, Lingaas E, Nielsen O, et al. Biological monitoring of sterilizers and sterilization failures in Norwegian dental offices in 1985 and 1996. Acta Odontol Scand. 1999;57(4):175-180. PMID 10540925.
