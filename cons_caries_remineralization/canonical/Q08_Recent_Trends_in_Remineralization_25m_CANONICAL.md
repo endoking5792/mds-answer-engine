@@ -46,15 +46,15 @@ Casein phosphopeptide from milk stabilises calcium and phosphate as amorphous na
 
 ### Nano-hydroxyapatite
 
-The particles fill surface micropores and act as a template that attracts more calcium and phosphate (Fontana et al, 2016). In an 18-month trial in adults, a hydroxyapatite paste was not inferior to a fluoride paste (Paszynska et al, 2023). It is attractive where swallowing fluoride is a concern. Mixed in one paste, however, it can lower the available fluoride.
+The particles fill surface micropores and act as a template that attracts more calcium and phosphate (Fontana et al, 2016). In an 18-month trial in adults, a hydroxyapatite paste was not inferior to a fluoride paste, though some authors worked for its maker (Paszynska et al, 2023). It is attractive where swallowing fluoride is a concern. Mixed in one paste, however, it can lower the available fluoride.
 
 ### Bioactive glass (calcium sodium phosphosilicate)
 
-It releases sodium, calcium and phosphate in saliva and forms a hydroxycarbonate apatite layer similar to tooth mineral. It is well suited to occluding tubules in hypersensitivity. Fontana et al (2016) found no clinical data to support its use for caries.
+It releases sodium, calcium and phosphate in saliva and forms a hydroxycarbonate apatite layer similar to tooth mineral. It is also used for hypersensitivity. Fontana et al (2016) found no clinical data to support its use for caries.
 
 ### Self-assembling peptide P11-4
 
-A low-viscosity monomer diffuses into the lesion after the surface is cleaned and briefly etched. It then assembles into a fibrous scaffold on which apatite forms, an approach called **guided enamel regeneration**. In erupting molars, P11-4 with fluoride varnish gave more regression than varnish alone at 6 months (odds ratio 5.1) and more conversion from active to inactive lesions (12.2) (Alkilzy et al, 2018). Studies are short, and the cost is high.
+The surface is cleaned with 3% sodium hypochlorite and etched with 35% phosphoric acid. The monomer solution is left 3–5 minutes to diffuse in, where it assembles into a 3D scaffold on which apatite forms. Varnish follows (Alkilzy et al, 2023). In erupting molars, P11-4 with fluoride varnish gave more regression than varnish alone at 6 months (odds ratio 5.1) and more conversion from active to inactive lesions (12.2) (Alkilzy et al, 2018). Studies are short.
 
 ### Biomimetic remineralisation of dentine
 
@@ -93,22 +93,9 @@ Remineralisation is moving from surface precipitation towards biomimetic repair 
 4. Slayton RL, Urquhart O, Araujo MWB, Fontana M, Guzmán-Armstrong S, Nascimento MM, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions: a report from the American Dental Association. J Am Dent Assoc. 2018;149(10):837-849.e19. https://doi.org/10.1016/j.adaj.2018.07.002. PMID 30261951.
 5. Amaechi BT, van Amerongen JP, van Loveren C, Kidd EAM. Caries management: diagnosis and treatment strategies. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.5.
 6. Paszynska E, Pawinska M, Enax J, Meyer F, Schulze Zur Wiesche E, May TW, et al. Caries-preventing effect of a hydroxyapatite-toothpaste in adults: a 18-month double-blinded randomized clinical trial. Front Public Health. 2023;11:1199728. https://doi.org/10.3389/fpubh.2023.1199728. PMID 37533523.
-7. Alkilzy M, Tarabaih A, Santamaria RM, Splieth CH. Self-assembling peptide P11-4 and fluoride for regenerating enamel. J Dent Res. 2018;97(2):148-154. https://doi.org/10.1177/0022034517730531. PMID 28892645.
-8. Krishnan A, Raghu S, Somasundaram J, Manobharathi G. Role of aspartic acid and glutamic acid in dentin remineralization: a systematic review of emerging therapeutic approaches. J Conserv Dent Endod. 2025;28(11):1077-1085. https://doi.org/10.4103/JCDE.JCDE_627_25. PMID 41322329.
-9. Urquhart O, Tampi MP, Pilcher L, Slayton RL, Araujo MWB, Fontana M, et al. Nonrestorative treatments for caries: systematic review and network meta-analysis. J Dent Res. 2019;98(1):14-26. https://doi.org/10.1177/0022034518800014. PMID 30290130.
-10. Xie Z, Yu L, Li S, Li J, Liu Y. Comparison of therapies of white spot lesions: a systematic review and network meta-analysis. BMC Oral Health. 2023;23:346. https://doi.org/10.1186/s12903-023-03076-x. PMID 37264364.
-11. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
-
-## References
-
-1. Fontana M, Walsh LJ, Amaechi BT, Ngo HC. Aids to remineralization. In: Mount GJ, Hume WR, Ngo HC, Wolff MS, editors. Preservation and Restoration of Tooth Structure. 3rd ed. Chichester: John Wiley & Sons; 2016. Ch.5.
-2. Borges AB, Torres CRG, Schlueter N. Preventive measures and minimally invasive restorative procedures. In: Torres CRG, editor. Modern Operative Dentistry: Principles for Clinical Practice. Cham: Springer Nature Switzerland; 2020. Ch.16.
-3. Quritum M, Abdella A, Amer H, El Desouky LM, El Tantawi M. Effectiveness of nanosilver fluoride and silver diamine fluoride in arresting early childhood caries: a randomized controlled clinical trial. BMC Oral Health. 2024;24:701. https://doi.org/10.1186/s12903-024-04406-3. PMID 38890627.
-4. Slayton RL, Urquhart O, Araujo MWB, Fontana M, Guzmán-Armstrong S, Nascimento MM, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions: a report from the American Dental Association. J Am Dent Assoc. 2018;149(10):837-849.e19. https://doi.org/10.1016/j.adaj.2018.07.002. PMID 30261951.
-5. Amaechi BT, van Amerongen JP, van Loveren C, Kidd EAM. Caries management: diagnosis and treatment strategies. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.5.
-6. Paszynska E, Pawinska M, Enax J, Meyer F, Schulze Zur Wiesche E, May TW, et al. Caries-preventing effect of a hydroxyapatite-toothpaste in adults: a 18-month double-blinded randomized clinical trial. Front Public Health. 2023;11:1199728. https://doi.org/10.3389/fpubh.2023.1199728. PMID 37533523.
-7. Alkilzy M, Tarabaih A, Santamaria RM, Splieth CH. Self-assembling peptide P11-4 and fluoride for regenerating enamel. J Dent Res. 2018;97(2):148-154. https://doi.org/10.1177/0022034517730531. PMID 28892645.
-8. Krishnan A, Raghu S, Somasundaram J, Manobharathi G. Role of aspartic acid and glutamic acid in dentin remineralization: a systematic review of emerging therapeutic approaches. J Conserv Dent Endod. 2025;28(11):1077-1085. https://doi.org/10.4103/JCDE.JCDE_627_25. PMID 41322329.
-9. Urquhart O, Tampi MP, Pilcher L, Slayton RL, Araujo MWB, Fontana M, et al. Nonrestorative treatments for caries: systematic review and network meta-analysis. J Dent Res. 2019;98(1):14-26. https://doi.org/10.1177/0022034518800014. PMID 30290130.
-10. Xie Z, Yu L, Li S, Li J, Liu Y. Comparison of therapies of white spot lesions: a systematic review and network meta-analysis. BMC Oral Health. 2023;23:346. https://doi.org/10.1186/s12903-023-03076-x. PMID 37264364.
-11. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
+7. Alkilzy M, Qadri G, Splieth CH, Santamaría RM. Biomimetic enamel regeneration using self-assembling peptide P11-4. Biomimetics (Basel). 2023;8(3):290. https://doi.org/10.3390/biomimetics8030290. PMID 37504178.
+8. Alkilzy M, Tarabaih A, Santamaria RM, Splieth CH. Self-assembling peptide P11-4 and fluoride for regenerating enamel. J Dent Res. 2018;97(2):148-154. https://doi.org/10.1177/0022034517730531. PMID 28892645.
+9. Krishnan A, Raghu S, Somasundaram J, Manobharathi G. Role of aspartic acid and glutamic acid in dentin remineralization: a systematic review of emerging therapeutic approaches. J Conserv Dent Endod. 2025;28(11):1077-1085. https://doi.org/10.4103/JCDE.JCDE_627_25. PMID 41322329.
+10. Urquhart O, Tampi MP, Pilcher L, Slayton RL, Araujo MWB, Fontana M, et al. Nonrestorative treatments for caries: systematic review and network meta-analysis. J Dent Res. 2019;98(1):14-26. https://doi.org/10.1177/0022034518800014. PMID 30290130.
+11. Xie Z, Yu L, Li S, Li J, Liu Y. Comparison of therapies of white spot lesions: a systematic review and network meta-analysis. BMC Oral Health. 2023;23:346. https://doi.org/10.1186/s12903-023-03076-x. PMID 37264364.
+12. Kidd E, Fejerskov O. Essentials of Dental Caries. 4th ed. Oxford: Oxford University Press; 2016.
