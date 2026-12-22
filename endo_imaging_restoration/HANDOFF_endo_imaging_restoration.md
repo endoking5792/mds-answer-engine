@@ -16,6 +16,7 @@
 - [x] Q12 10m
 - [x] Q13 100m
 - [x] Q14 20m
-- [ ] Q15 Badly mutilated teeth (20m) (next)
+- [x] Q15 20m
+- [ ] Q16 Custom posts (7m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
