@@ -14,6 +14,7 @@ F_EXTRA = {
  'cra': (_o('Restorative_Dental_Materials_Craig_Michigan_11th.md'), None, 'Craig and Powers, 2002'),
  'hil': (_o('Summitts_Fundamentals_of_Operative_Dentistry.md'), None, 'Fan et al, 2013'),
  'adv': (_o('Advanced_Operative_Dentistry.md'), 2, 'Bartlett and Ricketts, 2011'),
+ 'rud': (_o('Advanced_Dental_Metallic_Materials.md'), 16, 'Rudolf et al, 2024'),
  'mou': (_o('Preservation_and_Restoration_of_Tooth_Structure_Mount.md'), 16, 'Mount et al, 2016'),
 }
 L = {
