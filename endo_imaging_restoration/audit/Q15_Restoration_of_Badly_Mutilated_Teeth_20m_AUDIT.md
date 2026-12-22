@@ -10,7 +10,7 @@
 ## Retrieval record
 
 - **Sources consulted:** Cohen 12th ed Ch.23; Sturdevant 2nd South Asia ed Ch.14; Advanced Operative Dentistry Ch.7 (cores); Restoration of Root Canal-Treated Teeth Ch.11; Ingle 7th ed Ch.35
-- **Existing evidence reused:** published Post and Core Q06 (restorability) checked for overlap; it does not cover vital teeth, pins and slots
+- **Existing evidence reused:** published Post and Core Q06 (restorability) checked for overlap; it does not cover vital teeth, pins and slots. Published Miscellaneous Topics in Conservative Dentistry Q07 (25m, grossly mutilated VITAL posterior tooth) overlaps the vital-teeth section; Q15 is kept because it is the 20m endodontics wording and also covers root-filled teeth
 - **Live literature search:** none
 - **Limitations:** none beyond those noted below
 
