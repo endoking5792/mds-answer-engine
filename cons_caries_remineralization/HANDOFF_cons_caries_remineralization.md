@@ -11,7 +11,8 @@
 - [x] Q07 25m
 - [x] Q08 25m
 - [x] Q09 20m
-- [ ] Q10 saliva and remineralising agents (next)
+- [x] Q10 20m
+- [ ] Q11 pathogenesis of dental caries (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
