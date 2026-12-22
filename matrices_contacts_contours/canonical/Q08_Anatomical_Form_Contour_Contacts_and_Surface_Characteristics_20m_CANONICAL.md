@@ -83,6 +83,6 @@ Form directs food and force, contour and contact protect the tissues, and a smoo
 ## References
 
 1. Boushell LW, Sturdevant JR. Clinical significance of dental anatomy, histology, physiology and occlusion. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.1.
-2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.12, Contacts and contours.
+2. Marzouk MA, Simonton AL, Gross RD. Operative Dentistry: Modern Theory and Practice. St Louis: Ishiyaku EuroAmerica; publication year not printed. Ch.1; Ch.12, Contacts and contours; Ch.15, Single tooth restorations and the periodontium.
 3. Miguez PA, Morelli T. Periodontology applied to operative dentistry. In: Ritter AV, Boushell LW, Walter R, editors; Gopikrishna V, adaptation editor. Sturdevant's Art and Science of Operative Dentistry. 2nd South Asia ed. New Delhi: RELX India (Elsevier); 2019. Ch.10.
 4. Rose WF Jr, Haveman CW, Davis RD. Patient evaluation and problem-oriented treatment planning. In: Hilton TJ, Ferracane JL, Broome JC, editors. Summitt's Fundamentals of Operative Dentistry: A Contemporary Approach. 4th ed. Hanover Park, IL: Quintessence; 2013. Ch.2.

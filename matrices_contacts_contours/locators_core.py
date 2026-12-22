@@ -4,6 +4,9 @@ _T = os.path.join(os.environ.get('MDS_TEXTBOOKS', os.path.expanduser('~/mds-text
 _f = lambda n: os.path.join(_T, n)
 F_EXTRA = {
  'mar': (_f('Operative_Dentistry_Marzouk.md'), 0, 'Marzouk et al, n.d.'),
+ 'm01': (_f('Operative_Dentistry_Marzouk.md'), 4, 'Marzouk et al, n.d.'),
+ 'm15': (_f('Operative_Dentistry_Marzouk.md'), -1, 'Marzouk et al, n.d.'),
+ 'm20': (_f('Operative_Dentistry_Marzouk.md'), -3, 'Marzouk et al, n.d.'),
  'st1': (_f('Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md'), 19, 'Boushell and Sturdevant, 2019'),
  's13': (_f('Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md'), 19, 'Ahmed et al, 2019a'),
  's19': (_f('Sturdevants_Art_and_Science_of_Operative_Dentistry_2e_South_Asian.md'), 19, 'Ahmed et al, 2019b'),
@@ -232,13 +235,13 @@ L = {
  # extraoral / floss check
  'e_floss': ('mar', 'Use dental floss around the contact area with its ends pulled'),
  # extra sources: periodontal effects, surface finish, contact repair
- 'z_solder': ('mar', 'floss through the contact areas. If present, contact solder can'),
- 'z_porc': ('mar', 'stage is solder or porcelain added to the contact as a result of'),
- 'z_finish': ('mar', 'its capacity to retain plaque. At this time, there is no restorative'),
- 'z_bact': ('mar', 'imity to rough surfaces is a function of bacterial, rather than'),
- 'z_comp': ('mar', 'have the highest surface roughness of all'),
- 'z_glaze': ('mar', 'Glazed porcelain and well polished gold and alloy restorations are better tolerated'),
- 'z_sub': ('mar', 'subgingivally, particularly with resin and silicate restorations'),
+ 'z_solder': ('m20', 'floss through the contact areas. If present, contact solder can'),
+ 'z_porc': ('m20', 'stage is solder or porcelain added to the contact as a result of'),
+ 'z_finish': ('m15', 'its capacity to retain plaque. At this time, there is no restorative'),
+ 'z_bact': ('m15', 'imity to rough surfaces is a function of bacterial, rather than'),
+ 'z_comp': ('m15', 'have the highest surface roughness of all'),
+ 'z_glaze': ('m01', 'Glazed porcelain and well polished gold and alloy restorations are better tolerated'),
+ 'z_sub': ('m01', 'subgingivally, particularly with resin and silicate restorations'),
  'z_hanc': ('sp10', 'analyzed 40 males with open proximal contacts'),
  'z_imp': ('sp10', 'open contacts were significantly related to food impaction'),
  'z_jern': ('sp10', 'A total of 104 adults were evaluated'),
