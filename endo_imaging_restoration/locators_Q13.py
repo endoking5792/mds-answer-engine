@@ -1,0 +1,98 @@
+# Locators first needed by Q13 (100m advances in restoring root-filled teeth). Shared by Q14 to Q18.
+import os, glob
+_T = os.environ.get('MDS_TEXTBOOKS', os.path.expanduser('~/mds-textbooks/'))
+F_EXTRA = {
+ 'die': (glob.glob(_T + '/Cohen*/23_*.md')[0], None, 'Dietschi et al, 2021'),
+ 'lep': (glob.glob(_T + '/The_Guide*/08_*.md')[0], 18, 'Leprince et al, 2025'),
+ 'bab': (glob.glob(_T + '/Ingles*/35_*.md')[0], -143, 'Baba and Goodacre, 2019'),
+}
+L = {
+ # biomechanics
+ 'b_9': ('die', 'This loss of moisture (9%)'),
+ 'b_brit': ('die', 'the literature does not support a widely held belief that attributes particular weakness or brittleness to nonvital dentin'),
+ 'b_5': ('die', 'affects tooth stiffness by only 5%'),
+ 'b_reeh': ('lep', '95% after access cavity only, 80% after occlusal cavity preparation, 54% after two-surface cavity preparation, 37% after MOD'),
+ 'b_reeh2': ('lep', 'only 32% after root canal obturation'),
+ 'b_30vol': ('lep', 'teeth with less than 30% remaining coronal volume had a reduced survival rate at 4 years (80%)'),
+ 'b_3aims': ('die', 'protect the remaining tooth from fracture, (2) prevent reinfection'),
+ 'b_amount': ('die', 'dictated by the amount of remaining tooth structure'),
+ 'b_trend': ('die', 'to diminish invasiveness, to use adhesion rather than macromechanical anchorage, and to eliminate intraradicular components'),
+ 'b_mod': ('lep', 'determined to be about 19 GPa for dentin and 80–94 GPa for enamel'),
+ 'b_modm': ('lep', '110 GPa for titanium, 200 GPa for stainless steel, 200 GPa for zirconium'),
+ 'b_modf': ('lep', 'fiber posts ranges between 10 and 25 GPa'),
+ # seal
+ 's_layer': ('lep', 'adhesive resin-based composite layer at the entrance'),
+ 's_ids': ('lep', 'IDS is indicated first to reduce the risk of contamination'),
+ # direct
+ 'd_third': ('die', 'contraindicated when more than a third of coronal tissue has been lost'),
+ 'd_dirind': ('lep', 'unable to identify any difference in tooth survival or restoration quality between direct and indirect'),
+ 'd_2mm': ('lep', 'composites be placed in 2 mm increments'),
+ # cusp and partial
+ 'p_cusp2': ('lep', '2 mm can be considered a reasonable minimum guideline'),
+ 'p_94': ('lep', '94% of respondents recommended crowns'),
+ 'p_exag': ('lep', 'certainly a large exaggeration of the true need'),
+ 'p_4_11_21': ('lep', 'increasing to 11% at 7 years and up to 21% beyond'),
+ 'p_15': ('lep', 'only a minority of these failures (approximately 15%) resulted in tooth loss'),
+ 'p_space': ('die', 'require about 1.5 to 2 mm occlusal space'),
+ # endocrown
+ 'e_def': ('lep', 'Endocrowns are monolithic restorations that extend into the pulp chamber'),
+ 'e_interf': ('lep', 'a single high-performance material (indirect composite or ceramics) and a single interface'),
+ 'e_bindl': ('lep', '92% (reduced), and 87% (endo)'),
+ 'e_fages': ('lep', '212 full crowns and 235 endocrowns'),
+ 'e_belle': ('lep', 'the estimated success rate declined to 55%'),
+ 'e_zirc': ('lep', 'may also complicate future retreatment'),
+ 'e_ese': ('lep', 'as stated in the 2021 consensus statement by the ESE'),
+ 'e_mat': ('lep', 'no clinical evidence that ceramics perform better than composites for onlay restorations'),
+ 'e_ld': ('lep', 'elastic modulus of lithium disilicate (around 70 GPa)'),
+ 'e_picn': ('lep', 'intermediate properties between dentin and enamel'),
+ # posts
+ 'o_nost': ('die', 'a post does not strengthen or reinforce a tooth'),
+ 'o_exc': ('die', 'the post has become the exception rather than the rule'),
+ 'o_wall34': ('die', 'more than 3 to 4 mm height (from the pulpal chamber floor) and 1.5 to 2 mm thickness'),
+ 'o_half': ('die', 'When less than half the core height is present'),
+ 'o_flex': ('die', 'excessive post flexion can be detrimental to the marginal seal'),
+ 'o_quartz': ('die', 'quartz-fiber posts are currently preferred'),
+ 'o_1000': ('die', 'approximates 1000 MPa and that flexural modulus is about 23 GPa'),
+ 'o_32': ('die', '3.2% failure of 1306 fiber posts'),
+ 'o_thread': ('die', 'the use of threaded posts should be avoided'),
+ 'o_len': ('die', 'One-third to one half the length of the canal, maximum'),
+ 'o_cfac': ('lep', 'C-factor values in root canals are expected to be much higher'),
+ 'o_worst': ('lep', 'bonding posts in the root canal is probably the worst-case scenario'),
+ 'o_molar': ('lep', 'endodontically treated molars rarely, if ever, require a post for retention purposes'),
+ 'o_zir': ('die', 'Zirconia posts are aesthetic, partially adhesive, rigid, but also brittle'),
+ 'o_ribb': ('bab', 'ultra high molecular weight polyethylene woven'),
+ 'o_5gp': ('bab', '5 mm of gutta-percha should be retained apically'),
+ 'o_third': ('bab', 'not to exceed one-third the root'),
+ 'o_7mm': ('bab', 'should not be extended more than 7 mm apical to the origin of the root canal'),
+ # ferrule
+ 'f_2': ('die', 'The ferrule (dentin axial wall height) must be at least 2 to 3 mm'),
+ 'f_enc': ('bab', '2 mm of tooth structure around the entire circumference of a tooth'),
+ 'f_skup': ('lep', 'statistically significant only for premolars'),
+ 'f_inv': ('lep', 'could be considered to provide an inverted ferrule'),
+ 'f_alone': ('lep', 'it is questionable to make the decision to extract a molar based solely on the lack of ferrule'),
+ # adhesion
+ 'a_3step': ('lep', 'gold standard adhesive strategies should be preferred'),
+ 'a_hf': ('lep', 'etched with 5% hydrofluoric acid for ceramics'),
+ 'a_naocl': ('lep', 'any residue of endodontic sealer, sodium hypochlorite, or temporary filling agent'),
+ 'a_repair': ('lep', 'restoration longevity'),
+ # digital
+ 'g_cad': ('lep', 'placing a permanent indirect restoration immediately after completion of endodontic treatment'),
+ 'g_fea': ('lep', 'individualized FEA'),
+ # strategy table
+ 'r_ant': ('die', 'They generally do not require a crown, core, or post'),
+ 'r_ext': ('die', 'short roots or conical anatomy are contraindications to orthodontic extrusion'),
+ 'r_cast': ('die', 'cast gold post and core are still considered feasible options'),
+ 'r_heroic': ('die', 'it might be better to extract the tooth than to pursue heroic efforts'),
+ # literature
+ 'l_jar': ('lit', 'posts lowered failure overall (risk ratio 0.61)'),
+ 'l_yue': ('lit', 'Twelve studies with 829 teeth'),
+ 'l_haj': ('lit', 'Ferrule presence increased clinical survival (RR 1.34)'),
+ 'l_gio': ('lit', 'metal posts ranked higher than fiber posts in the outcome of debonding'),
+ 'l_cam': ('lit', '18 laboratory studies: CAD-CAM milled glass fibre posts stronger'),
+ 'l_fou': ('lit', 'eight in vitro studies; evidence limited'),
+ 'l_gib': ('lit', 'failed at a median value of 950 000 cycles'),
+ 'l_nia': ('lit', 'pooled risk ratio for success rates was 0.96'),
+ 'l_mor': ('lit', 'Loss of retention was the main cause of failure'),
+ 'l_seq': ('lit', 'insufficient evidence to assess the effects of crowns compared to conventional fillings'),
+ 'l_ferr': ('lit', 'preservation of at least one coronal wall significantly reduced failure risk'),
+}

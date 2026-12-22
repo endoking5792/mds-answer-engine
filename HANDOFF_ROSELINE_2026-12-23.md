@@ -28,7 +28,7 @@ Question bank: `Question Paper Bank/*_MASTER_REPOSITORY.md` in the Vault repo. T
 | `pulp_capping_vpt` | 15 (P1, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14) | checked 434 missing 0 | clean on 15; look at: none | second-reader review done 2026-12-23; Niranjan review next |
 | `endo_regeneration_healing` | 15 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15) | checked 405 missing 0 | clean on 15; look at: none | second-reader review done 2026-12-23; Niranjan review next |
 | `cons_caries_remineralization` | 25 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25) | checked 859 missing 0 | clean on 25; look at: none | own-session review done 2026-12-23; Niranjan review next |
-| `endo_imaging_restoration` | 12 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12) | checked 274 missing 0 | clean on 12; look at: none | Q13, Q14, Q15, Q16, Q17, Q18 |
+| `endo_imaging_restoration` | 13 (Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13) | checked 351 missing 0 | clean on 13; look at: none | Q14, Q15, Q16, Q17, Q18 |
 | All other topics below | 0 | - | - | not started |
 
 These drafts have not been reviewed by Niranjan or by a second reader. "Clean" means the script found every quoted phrase and matched every citation; it does not prove every statement.

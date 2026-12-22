@@ -43,3 +43,27 @@ Carvalho BKG, Nolden EL, Wenning AS, et al. J Dent 2024;151:105388. doi 10.1016/
 Macey R, Walsh T, Riley P, et al. Cochrane Database Syst Rev 2021;1:CD013855. doi 10.1002/14651858.CD013855. PMID 33502759. Enamel caries: sensitivity 0.94 for OCT, near-infrared 0.58 and FOTI/DIFOTI 0.47; low certainty; OCT is not currently available to the general dental practitioner.
 <!-- PDF page 22 -->
 Revilla-Leon M, Alonso Perez-Barquero J, Barmak AB, et al. J Esthet Restor Dent 2025;37(3):727-755. doi 10.1111/jerd.13361. PMID 39663747. Intraoral scanners: reliable method for fabricating inlay and onlay restorations; impression method did not affect marginal discrepancy; accuracy for veneers remains uncertain.
+<!-- PDF page 23 -->
+Jardim JS, Ferreira VMF, Fernandes E Oliveira HF, Fae DS, Lemos CAA. J Dent 2025;159:105739. doi 10.1016/j.jdent.2025.105739. PMID 40216072. 13 randomized trials: posts lowered failure overall (risk ratio 0.61); indirect restorations 0.44; direct restorations no difference (1.10); benefit only for fibre posts; cast post and core 0.84, not significant; low certainty.
+<!-- PDF page 24 -->
+Yuen JJX, Beh YH, Saw ZK, Chua HS. J Endod 2026;52(4):525-537. doi 10.1016/j.joen.2025.11.015. PMID 41276246. Nonmetallic customized post-and-cores, Twelve studies with 829 teeth: milled zirconia comparable with cast posts; PEEK and PEKK lower survival with debonding; individually formed fibre systems favourable failure patterns.
+<!-- PDF page 25 -->
+Hajeer O, Hasan A, Kanout C, Morad ML. J Prosthodont 2026;35(4):450-459. doi 10.1111/jopr.70099. PMID 41601347. Ferrule presence increased clinical survival (RR 1.34); height 1.5-2.0 mm and dentin thickness of 1 mm or more; partial ferrules with two opposing walls still beneficial; 6 clinical, 18 in vitro, 9 finite-element studies.
+<!-- PDF page 26 -->
+Giok KC, Veettil SK, Menon RK. J Prosthet Dent 2025;134(3):597-615. doi 10.1016/j.prosdent.2023.08.022. PMID 37827970. Network meta-analysis: fibre posts lower tooth fracture v no post; metal posts ranked higher than fiber posts in the outcome of debonding.
+<!-- PDF page 27 -->
+Campos GB, Pellizzer EP, de Carvalho RF, et al. J Prosthet Dent 2025;134(5):1542-1554. doi 10.1016/j.prosdent.2024.03.041. PMID 38724337. 18 laboratory studies: CAD-CAM milled glass fibre posts stronger, better bonded and with a thinner cement layer than prefabricated; similar to custom glass fibre posts.
+<!-- PDF page 28 -->
+Fousekis E, Lolis A, Marinakis E, et al. J Prosthet Dent 2025;134(1):61-71. doi 10.1016/j.prosdent.2023.09.026. PMID 37919126. Short fibre-reinforced composite as post and core: eight in vitro studies; evidence limited; about 300 N lower fracture force than intact teeth.
+<!-- PDF page 29 -->
+Gibson T, Alsahafi T, Clark W, et al. J Prosthet Dent 2023;130(6):858.e1-858.e6. doi 10.1016/j.prosdent.2023.09.010. PMID 37802733. In vitro, maxillary premolars, 1.2 million cycles: no cast metal failures; printed resin post and core failed at a median value of 950 000 cycles; no post 222 500.
+<!-- PDF page 30 -->
+European Society of Endodontology (Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K). Position statement: the restoration of root filled teeth. Int Endod J 2021;54(11):1974-1981. doi 10.1111/iej.13607. PMID 34378217. Abstract gives no individual recommendations; those used are as reported by Leprince et al 2025.
+<!-- PDF page 31 -->
+Niakou A, Stratos A, Pissadakis M, et al. Int J Prosthodont 2025 Oct 15 (online ahead of print). doi 10.11607/ijp.9498. PMID 41100150. Endocrowns v crowns: 5-year pooled risk ratio for success rates was 0.96 (95% CI 0.67-1.39), 420 endocrowns and 458 crowns; 7-year 0.93; no significant difference.
+<!-- PDF page 32 -->
+Morimoto S, Arakaki Y, Raggio DP, Ozcan M. J Prosthet Dent 2025;134(6):2103-2116. doi 10.1016/j.prosdent.2024.09.001. PMID 39384464. Overview of 9 systematic reviews: endocrown survival high at 5 years; Loss of retention was the main cause of failure; firm conclusions not possible.
+<!-- PDF page 33 -->
+Sequeira-Byron P, Fedorowicz Z, Carter B, et al. Cochrane Database Syst Rev 2015;(9):CD009109. doi 10.1002/14651858.CD009109.pub3. PMID 26403154. One trial, 117 participants, premolars with carbon fibre posts: insufficient evidence to assess the effects of crowns compared to conventional fillings.
+<!-- PDF page 34 -->
+Ferrari M, Vichi A, Fadda GM, et al. J Dent Res 2012;91(7 Suppl):72S-78S. doi 10.1177/0022034512447949. PMID 22699672. Randomised trial, 345 patients, crowned premolars, six years: fibre posts improved survival; preservation of at least one coronal wall significantly reduced failure risk.
