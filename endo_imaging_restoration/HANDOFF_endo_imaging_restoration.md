@@ -12,6 +12,7 @@
 - [x] Q09 10m
 - [x] Q06 25m
 - [x] Q10 10m
-- [ ] Q11 Role of CBCT (10m) (next)
+- [x] Q11 10m
+- [ ] Q12 Imaging in restorative dentistry (10m) (next)
 
 Same file layout and commands as cons_caries_remineralization. One `locators_Qnn.py` per answer.
