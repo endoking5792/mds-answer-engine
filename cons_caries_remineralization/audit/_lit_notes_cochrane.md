@@ -54,3 +54,5 @@ Krishnan A, Raghu S, Somasundaram J, Manobharathi G. Role of aspartic acid and g
 <!-- PDF page 27 -->
 Alkilzy M, Qadri G, Splieth CH, Santamaría RM. Biomimetic enamel regeneration using self-assembling peptide P11-4. Biomimetics (Basel) 2023;8(3):290. doi 10.3390/biomimetics8030290. PMID 37504178. Full text (PMC10807035) opened for the technique: clean with 3% sodium hypochlorite, etch with 35% phosphoric acid, apply P11-4 and wait 3-5 min, then fluoride varnish. Monomers diffuse in and assemble into a 3D scaffold in the acidic lesion.
 Note to entry 12: three authors of the Paszynska trial were employees of the paste manufacturer (conflict-of-interest statement).
+<!-- PDF page 28 -->
+Chan AKY, Tamrakar M, Jiang CM, Tsang YC, Leung KCM, Chu CH. Clinical evidence for professionally applied fluoride therapy to prevent and arrest dental caries in older adults: A systematic review. J Dent 2022;125:104273. doi 10.1016/j.jdent.2022.104273. PMID 36058347. Seven trials, adults 60 years or older. Prevented fraction for root caries: 38% SDF 25-71%, 5% NaF varnish 64%, 1.23% APF gel 32%. Arrested root caries 42% (95% CI 33 to 49) at 24 months after 38% SDF.

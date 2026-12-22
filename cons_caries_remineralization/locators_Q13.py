@@ -15,4 +15,6 @@ L = {
  'q13_erop': ('q13dh', 'it forms a protective salivary pellicle on the tooth surface'),
  'q13_girec': ('q13gi', 'fluoride ions can be taken up into the cement again'),
  'q13_gidry': ('q13gi', 'Severe impairment of salivary flow will damage glass‐ionomer'),
+ 'q13_corr': ('st', 'chemical corrosion of occlusal surface with sulphide ions in saliva'),
+ 'q13_seal': ('q13gi', 'apply a waterproof seal over the restoration immediately after removal of the matrix to maintain the water balance'),
 }

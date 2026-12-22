@@ -15,7 +15,8 @@
 - [x] Q11 20m
 - [x] Q12 15m
 - [x] Q13 10m
-- [ ] Q14 root caries (next)
+- [x] Q14 10m
+- [ ] Q15 senile caries (next)
 
 How to work: `locators_core.py` + one `locators_Qnn.py` per answer (merged by `locators.py`); write canonical file; write a small JSON and run `python3 audit/_mk.py Qnn file.json` to create the sidecar; run `python3 build_audit.py audit/Qnn_*_AUDIT.md`.
 
