@@ -16,7 +16,6 @@ High or ultra-high speed means more than 200,000 rpm (Ritter et al, 2019). Marzo
 4. Better control, as the bur does not roll out of the preparation.
 5. Smaller and fewer instruments, which last longer.
 6. Several teeth can be treated in one visit.
-7. Old restorations and crowns are removed easily.
 
 ## Demerits and control
 
@@ -35,7 +34,7 @@ Mafrici et al (2024) confirmed that water coolant reduces the change in pulp tem
 
 ## Where low speed is better
 
-Removal of soft caries, retention grooves, pin holes, finishing and polishing. The operator can feel the tissue. However, cutting enamel at low speed is slow, needs force and lets the bur run out of the cavity.
+Low speed gives better feel for soft caries, retention grooves, pin holes, finishing and polishing. In enamel it is slow and needs force.
 
 ## Evaluation
 
@@ -48,7 +47,7 @@ Removal of soft caries, retention grooves, pin holes, finishing and polishing. T
 
 ## Conclusion
 
-High speed is the greatest single advance in cutting tooth structure. Its dangers come from heat, lost tactile sense and exhaust air, and they are controllable. It should be used for bulk removal and joined with low speed and hand instruments for precision.
+High speed is the greatest single advance in cutting tooth structure. Its dangers are controllable. It should be used for bulk removal and joined with low speed and hand instruments for precision.
 
 ## References
 

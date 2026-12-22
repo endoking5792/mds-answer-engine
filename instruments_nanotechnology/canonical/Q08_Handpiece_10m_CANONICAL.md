@@ -6,7 +6,7 @@
 
 ## Definition
 
-A handpiece is the device that holds a rotary instrument, passes rotation to it and places it at the working site.
+A handpiece holds a rotary instrument, passes rotation to it and places it at the working site.
 
 ## Classification
 

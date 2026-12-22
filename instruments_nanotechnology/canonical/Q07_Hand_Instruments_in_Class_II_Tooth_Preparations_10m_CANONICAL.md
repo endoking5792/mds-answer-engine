@@ -25,7 +25,7 @@ The bur makes the access and the proximal ditch, but it should not finish the pr
 ## Choosing the trimmer
 
 - **Mesial box:** 13-85-10-14. **Distal box:** 13-95-10-14.
-- For amalgam the gingival enamel is given a slight slope of about 6 centigrades (20°), so that full-length rods remain. It is not needed when the margin is on cementum.
+- For amalgam the gingival enamel is given a slight slope of about 6 centigrades (20°), so that full-length rods remain.
 - For an inlay, the 100 and 75 pairs give the steeper gingival bevel.
 
 (Ritter et al, 2019; Singh, 2020)
@@ -43,8 +43,7 @@ The bur makes the access and the proximal ditch, but it should not finish the pr
 1. Use sharp instruments with a modified pen grasp and a firm rest on teeth.
 2. Use the correct right or left, mesial or distal instrument.
 3. Cleave parallel to the enamel rods, in thin slices.
-4. Keep the wedge and rubber dam in place.
-5. Do not lever against the adjacent tooth.
+4. Do not lever against the adjacent tooth.
 
 ## Conclusion
 
