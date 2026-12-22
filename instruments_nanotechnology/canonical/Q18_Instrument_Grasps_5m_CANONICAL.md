@@ -8,7 +8,7 @@ A grasp is the way an instrument is held for control, access and low fatigue. Th
 |---|---|---|
 | Modified pen | Thumb, index and middle finger pads on the instrument; ring and little fingers rest on teeth | Most procedures; greatest control |
 | Inverted pen | Same, but palm turned towards the operator | Lingual surfaces of upper anterior teeth |
-| Palm-and-thumb | Handle in the palm, like a knife paring an apple; thumb rests | Bench work, not in the mouth |
+| Palm-and-thumb | Handle in the palm, like a knife paring an apple; thumb rests on a nearby tooth of the same arch | Handpiece, as in cutting incisal retention for a class III in an upper incisor |
 | Modified palm-and-thumb | Handle held by four fingers, thumb rests on the tooth or its neighbour | Upper arch |
 
 ## Rests and guards
@@ -22,7 +22,6 @@ A grasp is the way an instrument is held for control, access and low fatigue. Th
 
 1. Establish the rest before the edge touches the tooth.
 2. Keep a light grip and a sharp edge.
-3. Move from the wrist and arm for force, and from the fingers for fine work.
 
 A correct grasp and a firm rest prevent most slips.
 

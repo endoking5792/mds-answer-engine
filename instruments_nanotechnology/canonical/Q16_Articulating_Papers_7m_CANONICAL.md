@@ -14,7 +14,7 @@ Articulating paper is a thin strip or horseshoe coated with coloured ink or wax.
 | Silk | Varies | Tear-resistant, follows cusps |
 | Foil | 8 to 12 µm | Pinpoint, accurate |
 
-Shimstock foil of 8 µm is not for marking. It is pulled between the teeth to test whether a contact holds (Banerjee and Watson, 2015).
+Shimstock is an 8 µm foil for fine occlusal adjustment (Banerjee and Watson, 2015). It is held between the teeth and pulled to test whether a contact grips.
 
 ## Choice
 
