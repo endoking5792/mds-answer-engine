@@ -64,5 +64,5 @@ Digital systems are valued for speed, lower dose per image and easy records rath
 ## References
 
 1. Kfir A, Basrani B. General principles of radiology in endodontics. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.1.
-2. Lam EWN. Introduction to cone beam computed tomography. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.20.
+2. Lam EWN. Intraoral digital imaging. In: Basrani B, editor. Endodontic Radiology. 2nd ed. Chichester: Wiley-Blackwell; 2012. Ch.4.
 3. Nair MK, Levin MD, Nair UP. Radiographic interpretation. In: Berman LH, Hargreaves KM, editors. Cohen's Pathways of the Pulp. 12th ed. St Louis: Elsevier; 2021. Ch.2.
