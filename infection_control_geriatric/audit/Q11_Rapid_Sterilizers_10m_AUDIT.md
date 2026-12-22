@@ -9,7 +9,7 @@
 
 ## Retrieval record
 
-- **Sources consulted:** Sturdevant 2nd South Asia ed Ch.4; Weine 6th ed Ch.13; Oral Microbiology and Immunology 3rd ed Ch.22; Sikri Ch.12; Grossman 14th ed Ch.10
+- **Sources consulted:** Sturdevant 2nd South Asia ed Ch.4; Weine 6th ed Ch.13; Oral Microbiology and Immunology 3rd ed Ch.22; Sikri Ch.12; Grossman 14th ed Ch.10; added at the second-reader check: Singh and Sroa (Singh 2nd ed) Ch.9
 - **Existing evidence reused:** none
 - **Live literature search:** Venkatasubramanian et al (2010), abstract level
 - **Limitations:** none beyond those noted below

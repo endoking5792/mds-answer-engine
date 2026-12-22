@@ -9,7 +9,7 @@
 
 ## Retrieval record
 
-- **Sources consulted:** Treatment of Endodontic Infections 2nd ed Ch.11; Weine 6th ed Ch.13; Sturdevant 2nd South Asia ed Ch.4 (definition)
+- **Sources consulted:** Treatment of Endodontic Infections 2nd ed Ch.11; Weine 6th ed Ch.13; Sturdevant 2nd South Asia ed Ch.4 (definition); added at the second-reader check: Treatment of Endodontic Infections Ch.14, Grossman Ch.2 and Ch.15
 - **Existing evidence reused:** none
 - **Live literature search:** PubMed, 2026-12-23: Kakehashi et al (1965, title only), Byström and Sundqvist (1981), Sjögren et al (1997), Nair et al (2005), Barbosa et al (2022), abstract level
 - **Limitations:** none beyond those noted below

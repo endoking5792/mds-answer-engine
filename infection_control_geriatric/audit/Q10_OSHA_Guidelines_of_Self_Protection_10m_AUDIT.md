@@ -9,7 +9,7 @@
 
 ## Retrieval record
 
-- **Sources consulted:** Weine 6th ed Ch.13; Sturdevant 2nd South Asia ed Ch.4 and Ch.5; Oral Microbiology and Immunology 3rd ed Ch.22
+- **Sources consulted:** Weine 6th ed Ch.13; Sturdevant 2nd South Asia ed Ch.4 and Ch.5; Oral Microbiology and Immunology 3rd ed Ch.22; added at the second-reader check: Singh and Sroa (Singh 2nd ed) Ch.9, Tatelbaum (2001, abstract)
 - **Existing evidence reused:** none
 - **Live literature search:** Boyce and Mull (2008), Daley et al (2026, date of the standard only), abstract level; the OSHA web page refused download, so the regulation text itself was not read
 - **Limitations:** none beyond those noted below

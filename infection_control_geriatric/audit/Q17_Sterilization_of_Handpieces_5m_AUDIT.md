@@ -9,7 +9,7 @@
 
 ## Retrieval record
 
-- **Sources consulted:** Sikri Ch.12; Sturdevant 2nd South Asia ed Ch.4; Weine 6th ed Ch.13
+- **Sources consulted:** Sikri Ch.12; Sturdevant 2nd South Asia ed Ch.4; Weine 6th ed Ch.13; added at the second-reader check: Singh and Sroa (Singh 2nd ed) Ch.9, Pickard's Guide 10th ed Ch.5
 - **Existing evidence reused:** none
 - **Live literature search:** Kolstad (1998), Deasy et al (2022), abstract level
 - **Limitations:** none beyond those noted below

@@ -9,7 +9,7 @@
 
 ## Retrieval record
 
-- **Sources consulted:** Sturdevant 2nd South Asia ed Ch.4; Oral Microbiology and Immunology 3rd ed Ch.22
+- **Sources consulted:** Sturdevant 2nd South Asia ed Ch.4; Oral Microbiology and Immunology 3rd ed Ch.22; added at the second-reader check: Singh and Sroa (Singh 2nd ed) Ch.9, Pickard's Guide 10th ed Ch.5
 - **Existing evidence reused:** none
 - **Live literature search:** PubMed, 2026-12-23: Kohn et al (2003), Yin et al (2021), Samaranayake et al (2021), Pereira et al (2018), abstract level
 - **Limitations:** none beyond those noted below

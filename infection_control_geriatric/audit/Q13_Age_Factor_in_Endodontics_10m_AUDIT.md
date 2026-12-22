@@ -9,7 +9,7 @@
 
 ## Retrieval record
 
-- **Sources consulted:** Common Complications in Endodontics Ch.12; Ingle 7th ed Ch.37; Walton and Torabinejad 3rd ed Ch.31; Sikri Ch.29
+- **Sources consulted:** Common Complications in Endodontics Ch.12; Ingle 7th ed Ch.37; Walton and Torabinejad 3rd ed Ch.31; Sikri Ch.29; added at the second-reader check: Walton and Torabinejad Ch.22, Grossman Ch.12
 - **Existing evidence reused:** none
 - **Live literature search:** Shakiba et al (2017), abstract level
 - **Limitations:** none beyond those noted below
