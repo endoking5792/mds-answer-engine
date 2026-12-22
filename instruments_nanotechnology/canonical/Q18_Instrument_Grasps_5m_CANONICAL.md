@@ -2,7 +2,7 @@
 
 **Marks:** 5 · short note
 
-A grasp is the way an instrument is held for control, access and low fatigue. The conventional pen grasp is not acceptable for operative work (Ritter et al, 2019).
+The conventional pen grasp is not acceptable for operative work (Ritter et al, 2019).
 
 | Grasp | How it is held | Use |
 |---|---|---|
@@ -16,7 +16,7 @@ A grasp is the way an instrument is held for control, access and low fatigue. Th
 - Rest on teeth of the same arch, as close to the working area as possible.
 - Soft tissue and distant rests are not reliable.
 - An indirect rest places the opposite forefinger on the shank.
-- The thumb or a finger of the other hand acts as a guard against slipping.
+- The thumb guards against slipping.
 
 ## Rules
 
